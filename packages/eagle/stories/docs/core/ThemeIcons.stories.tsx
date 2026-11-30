@@ -1,4 +1,12 @@
-import * as icons from "@cloudtower/icons-react";
+import {
+  AdjustConfig16GradientGrayIcon,
+  ArrowChevronLeft16BoldSuperIcon,
+  CalendarClockDateTime16SecondaryIcon,
+  CaretTriangleDown16Icon,
+  CheckmarkAddedCircleFill24PrimaryIcon,
+  DownIcon,
+  HierarchyTriangleRight16PrimaryIcon,
+} from "@cloudtower/icons-react";
 import Alert from "@src/core/Alert";
 import Breadcrumb from "@src/core/Breadcrumb";
 import Button from "@src/core/Button";
@@ -8,8 +16,6 @@ import Pagination from "@src/core/Pagination";
 import { SmallDialog } from "@src/core/SmallDialog";
 import Tooltip from "@src/core/Tooltip";
 import React, { Fragment, useEffect, useState } from "react";
-
-import manifest from "../../../../icons-react/scripts/theme-icon-manifest.json";
 
 const meta = {
   title: "Core/ThemeIcons | 主题图标",
@@ -37,6 +43,16 @@ const fallback = Object.fromEntries(
 ) as React.CSSProperties;
 const darkSurface = "#121b27";
 const darkPopup = "#182332";
+const paletteIcons = {
+  "arrow-chevron-left-16-bold-super": ArrowChevronLeft16BoldSuperIcon,
+  "hierarchy-triangle-right-16-primary": HierarchyTriangleRight16PrimaryIcon,
+  "calendar-clock-date-time-16-secondary": CalendarClockDateTime16SecondaryIcon,
+  "caret-triangle-down-16": CaretTriangleDown16Icon,
+  "adjust-config-16-gradient-gray": AdjustConfig16GradientGrayIcon,
+  "checkmark-added-circle-fill-24-primary":
+    CheckmarkAddedCircleFill24PrimaryIcon,
+  down: DownIcon,
+};
 
 export const Palette = () => (
   <div
@@ -50,26 +66,23 @@ export const Palette = () => (
     <strong>原色回退</strong>
     <strong>浅色</strong>
     <strong>暗色</strong>
-    {Object.entries(manifest).map(([file, [componentName]]) => {
-      const Glyph = icons[componentName as keyof typeof icons];
-      return (
-        <Fragment key={file}>
-          <code style={{ padding: 8 }}>{file.slice(0, -4)}</code>
-          <div data-theme="light" style={{ ...fallback, padding: 8 }}>
-            <Glyph />
-          </div>
-          <div style={{ background: "#ffffff", padding: 8 }}>
-            <Glyph />
-          </div>
-          <div
-            data-theme="dark"
-            style={{ ...darkTokens, background: darkSurface, padding: 8 }}
-          >
-            <Glyph />
-          </div>
-        </Fragment>
-      );
-    })}
+    {Object.entries(paletteIcons).map(([name, Glyph]) => (
+      <Fragment key={name}>
+        <code style={{ padding: 8 }}>{name}</code>
+        <div data-theme="light" style={{ ...fallback, padding: 8 }}>
+          <Glyph />
+        </div>
+        <div style={{ background: "#ffffff", padding: 8 }}>
+          <Glyph />
+        </div>
+        <div
+          data-theme="dark"
+          style={{ ...darkTokens, background: darkSurface, padding: 8 }}
+        >
+          <Glyph />
+        </div>
+      </Fragment>
+    ))}
   </div>
 );
 
@@ -82,7 +95,7 @@ const OpenDialog = () => {
           component: () => (
             <SmallDialog title="弹窗图标">
               <div data-testid="theme-icon-modal">
-                <icons.CaretTriangleDown16Icon />
+                <CaretTriangleDown16Icon />
               </div>
             </SmallDialog>
           ),
@@ -137,7 +150,7 @@ export const Components = () => {
           data-theme={localDark ? "dark" : undefined}
           style={localDark ? { ...darkTokens, background: darkSurface } : {}}
         >
-          <icons.CaretTriangleDown16Icon />
+          <CaretTriangleDown16Icon />
         </div>
         <Alert
           type="info"
@@ -162,7 +175,7 @@ export const Components = () => {
         <Tooltip
           title={
             <div data-testid="theme-icon-tooltip">
-              <icons.CaretTriangleDown16Icon />
+              <CaretTriangleDown16Icon />
             </div>
           }
         >

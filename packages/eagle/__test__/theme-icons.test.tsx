@@ -13,10 +13,9 @@ const normalize = (paint: string, file = "test.svg") =>
 
 describe("themed icon SVG normalization", () => {
   it("replaces inherited fill and paired stroke and preserves overall opacity", () => {
-    const { svg, token } = normalize(
+    const { svg } = normalize(
       '<g fill="#2C3852" fill-opacity=".6"><path stroke="#2c3852" stroke-opacity="0.6"/></g>',
     );
-    expect(token).toBe("--text-neutral-tertiary");
     expect(svg).toContain(
       '<g fill="var(--text-neutral-tertiary, rgba(44, 56, 82, 0.6))">',
     );
