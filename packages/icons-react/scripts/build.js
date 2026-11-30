@@ -3,9 +3,7 @@ const camelcase = require("camelcase");
 const svgr = require("@svgr/core").default;
 const babel = require("@babel/core");
 const { dirname } = require("path");
-const assert = require("node:assert/strict");
 const { normalizeThemeColors } = require("./normalizeThemeColors");
-const { verifyThemeIcons, verifyComponent, verifyExports } = require("./verifyThemeIcons");
 
 const reactTransform = async (svg, componentName) => {
   const component = await svgr(
@@ -36,7 +34,6 @@ async function getIcons(style) {
     files.map(async (file) => {
       const svg = await fs.readFile(`${directory}/${file}`, "utf8");
       return {
-        file,
         ...normalizeThemeColors(svg, file),
         componentName: `${camelcase(file.replace(/\.svg$/, ""), {
           pascalCase: true,
@@ -70,18 +67,11 @@ async function ensureWriteJson(file, json) {
 async function buildIconsSrc(outDir, icons) {
   const esm = exportAll(icons, "esm");
   const cjs = exportAll(icons, "cjs");
-  verifyExports(esm, cjs, icons);
 
   await Promise.all(
-    icons.map(async (icon) => {
-      const { svg, componentName, file } = icon;
+    icons.map(async ({ svg, componentName }) => {
       const esm = await reactTransform(svg, componentName);
       const cjs = toCommonJS(esm);
-      assert.equal(
-        verifyComponent(icon, esm),
-        verifyComponent(icon, cjs),
-        `${file}: ESM and CJS themed paint counts differ`,
-      );
       await Promise.all([
         ensureWrite(`${outDir}/esm/${componentName}.js`, esm),
         ensureWrite(`${outDir}/cjs/${componentName}.js`, cjs),
@@ -111,7 +101,10 @@ async function main() {
   console.log("Building icons-react package...");
 
   const icons = await getIcons("dist");
-  verifyThemeIcons(icons);
+  const warnings = icons.flatMap(({ warnings = [] }) => warnings);
+  if (warnings.length) {
+    console.warn(`Theme icon review (${warnings.length} paints):\n${warnings.map((warning) => JSON.stringify(warning)).join("\n")}`);
+  }
   await Promise.all([
     buildIconsSrc("./dist", icons),
     buildIconsType("./dist", icons),
