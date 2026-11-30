@@ -49,11 +49,10 @@ function paintRule(name, color, opacity) {
     return;
   }
   const { level, fallback, alias } = rule;
-  const token = `--text-neutral-${level}`;
+  const group = alias || `--text-neutral-${level}`;
   return {
-    token,
-    group: alias || token,
-    value: `var(${alias || token}, ${hexAlphaRule ? color.toUpperCase() : fallback})`,
+    group,
+    value: `var(${group}, ${hexAlphaRule ? color.toUpperCase() : fallback})`,
   };
 }
 
@@ -161,7 +160,7 @@ function normalizeThemeColors(svg, file) {
     owner.attrs[attribute].value = rule.value;
     delete owner.attrs[opacityAttribute];
   }
-  return { svg: js2svg(root).data, token: first.rule.token };
+  return { svg: js2svg(root).data };
 }
 
 module.exports = { normalizeThemeColors };
