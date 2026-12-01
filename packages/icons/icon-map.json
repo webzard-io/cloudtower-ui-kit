@@ -2525,15 +2525,15 @@
     "componentSetName": "Icon / alert.webhook.notification",
     "name": "Size=24, Fill=Ontint",
     "svgFileName": "alert-webhook-notification-24-ontint.svg",
-    "hash": "8bd3e8c5b022fb3c19dac7f7bdc029cc",
-    "lastUpdated": "2026-01-12T08:10:23.837Z"
+    "hash": "d9cfa190077db2b26b044bdbb4f569b4",
+    "lastUpdated": "2026-12-01T05:32:04.379Z"
   },
   "13395:28": {
     "componentSetName": "Icon / alert.webhook.notification",
     "name": "Size=24, Fill=Gradient - Blue",
     "svgFileName": "alert-webhook-notification-24-gradient-blue.svg",
-    "hash": "2320e17e01775a97003a2cff9f09e4da",
-    "lastUpdated": "2026-01-12T08:10:23.837Z"
+    "hash": "6bfeacee961b3ba7c078044d8475baa7",
+    "lastUpdated": "2026-12-01T05:32:04.380Z"
   },
   "878:23838": {
     "componentSetName": "Icon / minus.unmount.remove.circle",
