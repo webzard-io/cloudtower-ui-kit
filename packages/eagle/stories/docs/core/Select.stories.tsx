@@ -2,10 +2,11 @@ import {
   DisconnectedCluster16GrayIcon,
   Filter16BlueSolidIcon,
 } from "@cloudtower/icons-react";
-import { Icon, Tag, Typo } from "@src/core";
+import { Icon, Tag, Token, Typo } from "@src/core";
 import Select from "@src/core/Select";
 import { getOptions } from "@src/core/Select/select.widgets";
 import { LeftEndSelectStyle, RightEndSelectStyle } from "@src/core/Styled";
+import OverflowTooltip from "@src/coreX/OverflowTooltip";
 import { CoreMeta } from "@stories/types";
 import type { StoryObj } from "@storybook/react";
 import React from "react";
@@ -184,6 +185,45 @@ export const Multiple: Story = {
           placeholder="请选择多个选项"
         />
       </div>
+    );
+  },
+};
+
+/**
+ * 通过 tagRender 自定义已选项时，给 Token 设置 `maxWidth: "100%"` 并配合 OverflowTooltip，
+ * 超长内容会在选择框内省略，悬停时展示完整内容。
+ */
+export const MultipleLongTag: Story = {
+  name: "多选超长标签",
+  render: () => {
+    const longName =
+      "cluster-with-a-very-long-name-that-exceeds-the-width-of-select";
+    const [value, setValue] = React.useState<string | string[]>([longName]);
+
+    return (
+      <Select
+        input={{ value, onChange: (newValue) => setValue(newValue) }}
+        multiple
+        optionLabelProp="value"
+        style={{ width: 300 }}
+        tagRender={({ label, closable, onClose }) => (
+          <Token
+            style={{ maxWidth: "100%" }}
+            color="blue"
+            size="medium"
+            closable={closable}
+            onClose={onClose}
+          >
+            <OverflowTooltip content={label} />
+          </Token>
+        )}
+      >
+        {getOptions([
+          { value: longName, children: longName },
+          { value: "cluster-1", children: "cluster-1" },
+          { value: `${longName}-2`, children: `${longName}-2` },
+        ])}
+      </Select>
     );
   },
 };

@@ -89,6 +89,10 @@ describe("InputGroup h5_css", () => {
           border-radius: 6px;
         }
 
+        &.ant-select-multiple .ant-select-selector > span {
+          max-width: 100%;
+        }
+
         &.ant-select {
           &.ant-select-single {
             width: 100%;

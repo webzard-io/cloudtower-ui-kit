@@ -1,9 +1,15 @@
 import { css } from "@linaria/core";
 
+// .ant-select-multiple：antd 会用 span 包裹 tagRender 的结果，不限制宽度时会被长内容撑出选择框。
+// 刻意保持低优先级（不嵌套在 .ant-select 下、不用 :not()），避免盖过使用方自定义的宽度。
 export const SelectStyle = css`
   &.ant-select,
   &.ant-select div.ant-select-selector {
     border-radius: 6px;
+  }
+
+  &.ant-select-multiple .ant-select-selector > span {
+    max-width: 100%;
   }
 
   &.ant-select {
