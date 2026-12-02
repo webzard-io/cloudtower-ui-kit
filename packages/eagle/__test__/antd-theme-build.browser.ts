@@ -1,5 +1,6 @@
 import { chromium } from "@playwright/test";
 import fs from "fs";
+import path from "path";
 import postcss from "postcss";
 import { gzipSync } from "zlib";
 
@@ -8,7 +9,10 @@ import { mergeScopedThemes } from "../tools/scope-antd-theme";
 
 it("preserves real Antd styles and matches Island-prefixed dark rules", async () => {
   const lightTokens = JSON.parse(
-    fs.readFileSync("src/styles/token/light.json", "utf8"),
+    fs.readFileSync(
+      path.resolve(__dirname, "../src/styles/token/light.json"),
+      "utf8",
+    ),
   );
   const darkTokens = {
     ...lightTokens,
@@ -28,15 +32,17 @@ it("preserves real Antd styles and matches Island-prefixed dark rules", async ()
   try {
     const page = await browser.newPage();
     const markup =
-      '<div class="island"><button class="ant-btn ant-btn-primary">Button</button><ul class="ant-menu"><li class="ant-menu-item">Menu</li></ul><input class="ant-input" placeholder="Placeholder"><div class="ant-select ant-select-single"><div class="ant-select-selector">Select</div></div></div>';
-    const read = async (css: string, theme?: string) => {
+      '<div class="rem-probe" style="width:1rem"></div><div class="island"><button class="ant-btn ant-btn-primary">Button</button><ul class="ant-menu"><li class="ant-menu-item">Menu</li></ul><input class="ant-input" placeholder="Placeholder"><div class="ant-select ant-select-single"><div class="ant-select-selector">Select</div></div></div>';
+    const read = async (css: string, theme?: string, hostCss = "") => {
       await page.setContent(
-        `<html${theme ? ` data-theme="${theme}"` : ""}><head><style>${css}</style></head><body>${markup}</body></html>`,
+        `<html${theme ? ` data-theme="${theme}"` : ""}><head><style>${hostCss}</style><style>${css}</style></head><body>${markup}</body></html>`,
       );
       return page.evaluate(() => {
         const result: Record<string, string[]> = {};
         for (const selector of [
+          "html",
           "body",
+          ".rem-probe",
           ".ant-btn",
           ".ant-menu",
           ".ant-input",
@@ -49,6 +55,10 @@ it("preserves real Antd styles and matches Island-prefixed dark rules", async ()
             style.borderColor,
             style.lineHeight,
             style.boxShadow,
+            style.fontSize,
+            style.fontFamily,
+            style.margin,
+            style.width,
           ];
         }
         result.wave = [
@@ -62,6 +72,15 @@ it("preserves real Antd styles and matches Island-prefixed dark rules", async ()
     expect(await read(merged)).toEqual(await read(light));
     expect(await read(merged, "light")).toEqual(await read(light, "light"));
     expect(await read(merged, "dark")).toEqual(await read(dark, "dark"));
+    for (const theme of ["light", "dark"]) {
+      expect(await read(merged, theme, "html { font-size: 20px; }")).toEqual(
+        await read(
+          theme === "dark" ? dark : light,
+          theme,
+          "html { font-size: 20px; }",
+        ),
+      );
+    }
 
     // 沿用 SRE Island 的前缀契约，包括对裸 :root 的特殊处理。
     const prefixed = postcss.parse(merged);
@@ -89,6 +108,7 @@ it("preserves real Antd styles and matches Island-prefixed dark rules", async ()
     const expected = await read(merged, "dark");
     const scoped = await read(prefixed.toString(), "dark");
     for (const selector of [
+      "html",
       ".ant-btn",
       ".ant-menu",
       ".ant-input",
@@ -97,7 +117,38 @@ it("preserves real Antd styles and matches Island-prefixed dark rules", async ()
     ]) {
       expect(scoped[selector]).toEqual(expected[selector]);
     }
+    expect(scoped[".rem-probe"][8]).toBe(expected[".rem-probe"][8]);
   } finally {
     await browser.close();
   }
 }, 30000);
+
+it("matches conditional root selectors without changing their specificity", async () => {
+  const light =
+    'html[dir="rtl"] { --direction-color: red; } :root.foo { --class-color: green; } html::before { content: "light"; }';
+  const dark =
+    'html[dir="rtl"] { --direction-color: blue; } :root.foo { --class-color: yellow; } html::before { content: "dark"; }';
+  const merged = mergeScopedThemes({ light, dark });
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage();
+    const read = async (css: string, theme: string) => {
+      await page.setContent(
+        `<html dir="rtl" class="foo" data-theme="${theme}"><head><style>${css}</style></head><body></body></html>`,
+      );
+      return page.evaluate(() => {
+        const root = document.documentElement;
+        const style = getComputedStyle(root);
+        return [
+          style.getPropertyValue("--direction-color"),
+          style.getPropertyValue("--class-color"),
+          getComputedStyle(root, "::before").content,
+        ];
+      });
+    };
+    expect(await read(merged, "light")).toEqual(await read(light, "light"));
+    expect(await read(merged, "dark")).toEqual(await read(dark, "dark"));
+  } finally {
+    await browser.close();
+  }
+});
