@@ -1,0 +1,103 @@
+import { chromium } from "@playwright/test";
+import fs from "fs";
+import postcss from "postcss";
+import { gzipSync } from "zlib";
+
+import { compileAntd4Raw } from "../tools/antd-theme";
+import { mergeScopedThemes } from "../tools/scope-antd-theme";
+
+it("preserves real Antd styles and matches Island-prefixed dark rules", async () => {
+  const lightTokens = JSON.parse(
+    fs.readFileSync("src/styles/token/light.json", "utf8"),
+  );
+  const darkTokens = {
+    ...lightTokens,
+    "fill-outstanding-base": "#4d9aff",
+    "link-outstandingnormal": "#80bcff",
+    "pagebackground-primary": "#101722",
+    "fill-neutral-white": "#182230",
+  };
+  const light = await compileAntd4Raw(lightTokens, "light");
+  const dark = await compileAntd4Raw(darkTokens, "dark");
+  const merged = mergeScopedThemes({ light, dark });
+  expect(gzipSync(merged).length).toBeLessThan(
+    gzipSync(light + dark).length * 0.8,
+  );
+
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage();
+    const markup =
+      '<div class="island"><button class="ant-btn ant-btn-primary">Button</button><ul class="ant-menu"><li class="ant-menu-item">Menu</li></ul><input class="ant-input" placeholder="Placeholder"><div class="ant-select ant-select-single"><div class="ant-select-selector">Select</div></div></div>';
+    const read = async (css: string, theme?: string) => {
+      await page.setContent(
+        `<html${theme ? ` data-theme="${theme}"` : ""}><head><style>${css}</style></head><body>${markup}</body></html>`,
+      );
+      return page.evaluate(() => {
+        const result: Record<string, string[]> = {};
+        for (const selector of [
+          "body",
+          ".ant-btn",
+          ".ant-menu",
+          ".ant-input",
+          ".ant-select-selector",
+        ]) {
+          const style = getComputedStyle(document.querySelector(selector)!);
+          result[selector] = [
+            style.color,
+            style.backgroundColor,
+            style.borderColor,
+            style.lineHeight,
+            style.boxShadow,
+          ];
+        }
+        result.wave = [
+          getComputedStyle(document.querySelector(".island")!)
+            .getPropertyValue("--antd-wave-shadow-color")
+            .trim(),
+        ];
+        return result;
+      });
+    };
+    expect(await read(merged)).toEqual(await read(light));
+    expect(await read(merged, "light")).toEqual(await read(light, "light"));
+    expect(await read(merged, "dark")).toEqual(await read(dark, "dark"));
+
+    // 沿用 SRE Island 的前缀契约，包括对裸 :root 的特殊处理。
+    const prefixed = postcss.parse(merged);
+    prefixed.walkRules((rule) => {
+      if (rule.parent.type === "atrule" && /keyframes$/.test(rule.parent.name))
+        return;
+      rule.selectors = rule.selectors.map((selector) => {
+        const root =
+          /^(:root(?:\[data-theme=["'](?:light|dark)["']\])?)(.*)$/s.exec(
+            selector,
+          );
+        if (root) {
+          if (root[2]) return `:where(${root[1]}) .island${root[2]}`;
+          return root[1] === ":root"
+            ? ":where(.island)"
+            : `:where(${root[1]}) :where(.island)`;
+        }
+        return [".", "#", ":", ">"].every(
+          (symbol) => !selector.includes(symbol),
+        )
+          ? selector
+          : `.island ${selector}`;
+      });
+    });
+    const expected = await read(merged, "dark");
+    const scoped = await read(prefixed.toString(), "dark");
+    for (const selector of [
+      ".ant-btn",
+      ".ant-menu",
+      ".ant-input",
+      ".ant-select-selector",
+      "wave",
+    ]) {
+      expect(scoped[selector]).toEqual(expected[selector]);
+    }
+  } finally {
+    await browser.close();
+  }
+}, 30000);
