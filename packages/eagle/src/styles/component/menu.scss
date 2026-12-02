@@ -8,11 +8,8 @@
   border: none;
 
   > .ant-dropdown-menu {
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    border: 1px solid #dfe4eb;
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    box-shadow: 0px 8px 16px rgba(129, 138, 153, 0.18),
-      0px 0px 4px rgba(235, 239, 245, 0.6);
+    border: 1px solid var(--stroke-neutral-opaque-2);
+    box-shadow: var(--effect-shadow-menu-default);
 
     .ant-dropdown-menu-item-group-title {
       @include Inter();
@@ -20,8 +17,7 @@
       font-size: 12px;
       line-height: 18px;
       padding: 4px 16px;
-      /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-      color: rgba(129, 138, 153, 0.6);
+      color: var(--text-neutral-tertiary);
     }
 
     .ant-dropdown-menu-item-group-list {
@@ -42,9 +38,8 @@
       color: var(--gray-gray-80);
 
       &:not(.ant-dropdown-menu-item-disabled):hover {
-        /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-        background-color: rgba(#0080ff, 0.1);
-        color: var(--blue-blue-60);
+        background-color: var(--fill-outstanding-light);
+        color: var(--text-colorful-outstanding);
       }
 
       &.ant-dropdown-menu-item-disabled {
@@ -53,11 +48,18 @@
 
       &.ant-dropdown-menu-item-danger {
         color: var(--text-colorful-serious);
-        &:hover {
-          /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-          background-color: rgba(#f0483e, 0.1);
+        &:not(.ant-dropdown-menu-item-disabled):hover {
+          background-color: var(--fill-serious-light);
           color: var(--text-colorful-serious);
         }
+      }
+
+      &:not(.ant-dropdown-menu-item-disabled):has(
+        img[alt$='-red'],
+        [data-testid*='RedIcon']
+      ):hover {
+        background-color: var(--fill-serious-light);
+        color: var(--text-colorful-serious);
       }
 
       &.item-danger-disabled {
@@ -70,8 +72,7 @@
     .ant-dropdown-menu-submenu-title-divider {
       margin-left: 0;
       margin-right: 0;
-      /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-      background: rgba(213, 219, 227, 0.6);
+      background: var(--fill-neutral-trans-3);
     }
 
     .icon-wrapper {

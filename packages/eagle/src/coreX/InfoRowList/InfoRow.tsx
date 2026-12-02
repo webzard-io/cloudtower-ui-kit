@@ -22,8 +22,7 @@ const Col = styled.div`
   font-size: 12px;
   line-height: 18px;
   padding: 8px 0;
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  box-shadow: inset 0px -1px 0px rgba(213, 219, 227, 0.6);
+  box-shadow: inset 0px -1px 0px var(--stroke-neutral-trans-1);
 
   &:last-of-type {
     box-shadow: none;

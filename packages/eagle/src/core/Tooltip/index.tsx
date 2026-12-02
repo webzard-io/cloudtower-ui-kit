@@ -12,7 +12,7 @@ const TooltipDefaultClass = css`
     display: none;
   }
   .ant-tooltip-inner {
-    background: var(--fill-neutral-trans-8);
+    background: var(--fill-neutral-tooltip);
     border-radius: 4px;
     &:has(.eagle-ellipsis-content) {
       visibility: hidden;

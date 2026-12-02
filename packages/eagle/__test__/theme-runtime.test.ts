@@ -16,10 +16,12 @@ afterEach(() => {
 
 it("resolves terminal and search colors again after the theme tokens change", () => {
   const colors = [
+    Color.fill.neutral.tooltip,
     Color.gray["gray-120"],
     Color.text.neutral.ontint,
     Color.text.neutral.primary,
     Color.chart.yellow["yellow-5"],
+    Color.chart.yellow["yellow-3"],
     Color.chart.yellow["yellow-1"],
   ];
   for (const value of ["#112233", "#ddeeff"]) {
@@ -32,8 +34,8 @@ it("resolves terminal and search colors again after the theme tokens change", ()
       cursor: value,
     });
     expect(getLogViewSearchOptions().decorations).toEqual({
-      activeMatchColorOverviewRuler: "#000000",
-      matchOverviewRuler: "#000000",
+      activeMatchColorOverviewRuler: value,
+      matchOverviewRuler: value,
       activeMatchBackground: value,
       matchBackground: value,
     });

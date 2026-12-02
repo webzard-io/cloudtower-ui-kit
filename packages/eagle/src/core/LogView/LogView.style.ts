@@ -4,7 +4,7 @@ import { Typo } from "@src/core/Typo";
 import { Color } from "@src/styles/token/color";
 
 export const LogViewContainer = styled.div`
-  background-color: var(--gray-gray-120);
+  background-color: var(--fill-neutral-tooltip);
   border-radius: 8px;
   width: 100%;
   height: 100%;
@@ -15,7 +15,7 @@ export const LogViewContainer = styled.div`
   position: relative;
   span.xterm-decoration-top,
   span[style*="background-color: rgb(254, 168, 25)"] {
-    color: var(--gray-gray-120);
+    color: var(--fill-neutral-tooltip);
   }
   margin-bottom: 10px;
 `;
@@ -36,7 +36,7 @@ export const LogTerminal = styled.div`
   overflow: hidden;
   padding-left: 8px;
   border-radius: 8px;
-  background-color: var(--gray-gray-120);
+  background-color: var(--fill-neutral-tooltip);
   font-family: "Roboto Mono", monospace;
   .xterm .xterm-viewport {
     overflow-y: auto;
@@ -48,7 +48,7 @@ export const LogTerminal = styled.div`
     }
 
     &::-webkit-scrollbar-track {
-      background: var(--gray-gray-120); /* 滚动条轨道的背景色 */
+      background: var(--fill-neutral-tooltip); /* 滚动条轨道的背景色 */
       border-radius: 10px;
     }
 
@@ -58,8 +58,7 @@ export const LogTerminal = styled.div`
     }
 
     &::-webkit-scrollbar-thumb:hover {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      background-color: #4a607a; /* 滚动条悬停时的颜色 */
+      background-color: var(--fill-neutral-trans-8); /* 滚动条悬停时的颜色 */
     }
   }
   .xterm .xterm-selection {
@@ -87,16 +86,16 @@ export const CustomContentOverlay = styled.div`
     position: absolute;
     inset: 0;
     z-index: -1;
-    background-color: var(--gray-gray-120);
+    background-color: var(--fill-neutral-tooltip);
     opacity: 0.7;
   }
 `;
 
 export const SearchInputStyle = css`
-  background-color: var(--gray-gray-120);
+  background-color: var(--fill-neutral-tooltip);
   border-radius: 5px 0 0 5px;
   .ant-input {
-    background-color: var(--gray-gray-120);
+    background-color: var(--fill-neutral-tooltip);
     color: var(--text-neutral-ontint);
     border: none;
   }
@@ -118,8 +117,8 @@ export const LoadingOverlayStyle = cx(
     display: grid;
     place-items: center;
     padding: 20px;
-    background-color: ${Color.gray["gray-120"]};
-    color: ${Color.fill.neutral.lightwhite};
+    background-color: ${Color.fill.neutral.tooltip};
+    color: color-mix(in srgb, ${Color.text.neutral.ontint} 60%, transparent);
     /* 保留页面的中文字体回退，避免 Inter 未加载时退回衬线字体。 */
     font-family: inherit;
   `,
