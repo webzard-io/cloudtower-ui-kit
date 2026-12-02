@@ -11,30 +11,35 @@ function themeRoot(name, names) {
     : `:root[data-theme="${name}"]`;
 }
 
-function scopeSelectors(selector, name, names) {
+function scopeSelectors(selector, name, names, rootDefault) {
   const condition = themeRoot(name, names);
   return selectorParser((root) => {
     root.nodes.slice().forEach((item) => {
       const first = item.first;
-      const isRoot =
+      const isDocumentSelector =
         first &&
         ((first.type === "tag" && /^(html|body)$/.test(first.value)) ||
           (first.type === "pseudo" && first.value === ":root"));
-      if (isRoot && item.nodes.length === 1) {
+      const targetsRoot =
+        isDocumentSelector &&
+        first.value !== "body" &&
+        !item.nodes.some((node) => node.type === "combinator");
+      if (targetsRoot && item.nodes.length === 1) {
+        if (name === "light" && !rootDefault) {
+          // 浅色根默认值必须先与暗色声明配对校验，不能作为单边规则泄漏。
+          throw new Error(
+            `Light-only root declarations cannot be scoped safely: ${selector}`,
+          );
+        }
         // 根节点沿用 token.css：浅色默认值，再由显式主题覆盖。
         item.replaceWith(
           selectorParser().astSync(name === "light" ? ":root" : condition)
             .first,
         );
-        if (first.value === "body") {
-          root.append(
-            selectorParser().astSync(`body:where(${condition} *)`).first,
-          );
-        }
         return;
       }
       if (
-        isRoot &&
+        isDocumentSelector &&
         item.nodes[1]?.type === "combinator" &&
         item.nodes[1].value.trim() === ""
       ) {
@@ -42,8 +47,9 @@ function scopeSelectors(selector, name, names) {
         first.remove();
       }
       // 主题条件绑定目标元素，避免 Island 前缀把 :root 变成后代节点。
-      const guard = selectorParser().astSync(`:where(${condition} *)`).first
-        .first;
+      const guard = selectorParser().astSync(
+        `:where(${condition}${targetsRoot ? "" : " *"})`,
+      ).first.first;
       const pseudoElement = item.nodes.find(
         (node) =>
           node.type === "pseudo" &&
@@ -55,12 +61,12 @@ function scopeSelectors(selector, name, names) {
   }).processSync(selector);
 }
 
-function scopeNode(node, name, names) {
+function scopeNode(node, name, names, rootDefault = false) {
   const clone = node.clone();
   const scopeRule = (rule) => {
     if (rule.parent?.type === "atrule" && /keyframes$/.test(rule.parent.name))
       return;
-    rule.selector = scopeSelectors(rule.selector, name, names);
+    rule.selector = scopeSelectors(rule.selector, name, names, rootDefault);
   };
   if (clone.type === "rule") scopeRule(clone);
   else if (clone.nodes && !/keyframes$/.test(clone.name))
@@ -87,7 +93,7 @@ function nodeKey(node) {
   return node.toString();
 }
 
-function mergeNodes(light, dark, names, parentRule) {
+function mergeNodes(light, dark, names, parentRule, rootDefault = false) {
   const nodes = [];
   let lightIndex = 0;
   let darkIndex = 0;
@@ -138,7 +144,7 @@ function mergeNodes(light, dark, names, parentRule) {
         const rule = parentRule.clone({
           nodes: part.value.map((node) => node.clone()),
         });
-        nodes.push(scopeNode(rule, theme, names));
+        nodes.push(scopeNode(rule, theme, names, rootDefault));
       } else {
         nodes.push(...part.value.map((node) => scopeNode(node, theme, names)));
       }
@@ -159,9 +165,9 @@ function mergeNodes(light, dark, names, parentRule) {
       const b = dark[darkIndex++];
       if (a.type === "rule") {
         const rootRule = a.selectors.some((selector) =>
-          /^(html|body|:root)$/.test(selector.trim()),
+          /^(html|:root)$/.test(selector.trim()),
         );
-        if (rootRule && a.toString() !== b.toString()) {
+        if (rootRule) {
           const properties = (rule) =>
             rule.nodes
               .filter((node) => node.type === "decl")
@@ -172,10 +178,8 @@ function mergeNodes(light, dark, names, parentRule) {
               `Root theme declarations must have matching properties and importance: ${a.selector}`,
             );
           }
-          nodes.push(scopeNode(a, "light", names), scopeNode(b, "dark", names));
-        } else {
-          nodes.push(...mergeNodes(a.nodes, b.nodes, names, a));
         }
+        nodes.push(...mergeNodes(a.nodes, b.nodes, names, a, rootRule));
       } else if (a.type === "atrule" && a.nodes && !/keyframes$/.test(a.name)) {
         nodes.push(a.clone({ nodes: mergeNodes(a.nodes, b.nodes, names) }));
       } else {
@@ -188,7 +192,11 @@ function mergeNodes(light, dark, names, parentRule) {
 
 function mergeScopedThemes(themes) {
   const names = Object.keys(themes);
-  if (names.length !== 2 || !themes.light || !themes.dark) {
+  if (
+    names.length !== 2 ||
+    !names.includes("light") ||
+    !names.includes("dark")
+  ) {
     return names
       .map((name) => scopeTheme(themes[name], name, names))
       .join("\n");

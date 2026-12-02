@@ -29,6 +29,11 @@ describe("Ant Design theme CSS", () => {
     ".ant-btn::before",
     ".ant-btn:after",
     '.ant-input:not([type="search"]):is(:hover, :focus)',
+    "body",
+    'html[dir="rtl"]',
+    ":root.foo",
+    "html:not(.no-theme)",
+    "html::before",
   ])("keeps the original specificity of %s", (selector) => {
     const css = scopeTheme(`${selector} { color: blue; }`, "dark", [
       "light",
@@ -96,6 +101,83 @@ describe("Ant Design theme CSS", () => {
     });
     expect(css).toContain(":root {");
     expect(css).toContain(':root[data-theme="dark"] {');
+  });
+
+  it("keeps body declarations on body and shares unchanged declarations", () => {
+    const css = mergeScopedThemes({
+      light: "body { font-size: 14px; color: red; }",
+      dark: "body { font-size: 14px; color: blue; }",
+    });
+    const selectors: string[] = [];
+    postcss.parse(css).walkRules((rule) => selectors.push(rule.selector));
+    expect(selectors).toEqual([
+      "body",
+      'body:where(:root:not([data-theme="dark"]) *)',
+      'body:where(:root[data-theme="dark"] *)',
+    ]);
+    expect(css.match(/font-size: 14px/g)).toHaveLength(1);
+  });
+
+  it("ignores declaration formatting when comparing root rules", () => {
+    const css = mergeScopedThemes({
+      light: "html { --wave: red; }",
+      dark: "html{--wave:red}",
+    });
+    const rule = postcss.parse(css).first as postcss.Rule;
+    expect(rule.selector).toBe("html");
+    expect(css.match(/--wave/g)).toHaveLength(1);
+  });
+
+  it("keeps shared html declarations at their original specificity", () => {
+    const css = mergeScopedThemes({
+      light: "html { font-size: 14px; --wave: red; }",
+      dark: "html { font-size: 14px; --wave: blue; }",
+    });
+    const rules = postcss.parse(css).nodes as postcss.Rule[];
+    expect(rules[0].selector).toBe("html");
+    expect(
+      rules[0].nodes.map((node) => node.type === "decl" && node.prop),
+    ).toEqual(["font-size"]);
+    expect(css.match(/font-size: 14px/g)).toHaveLength(1);
+  });
+
+  it.each(['html[dir="rtl"]', ":root.foo", "html::before"])(
+    "matches the root itself when scoping %s",
+    (selector) => {
+      const css = scopeTheme(`${selector} { color: blue; }`, "dark", [
+        "light",
+        "dark",
+      ]);
+      expect(css).toContain(':where(:root[data-theme="dark"])');
+      expect(css).not.toContain('[data-theme="dark"] *');
+    },
+  );
+
+  it.each([
+    { light: "html { --light-only: red; }", dark: "" },
+    {
+      light: ":root { --light-only: red; } .a { color: red; }",
+      dark: ".a { color: red; }",
+    },
+    {
+      light: "@media (min-width: 1px) { html { --light-only: red; } }",
+      dark: "",
+    },
+  ])("rejects light-only root defaults: %o", (themes) => {
+    expect(() => mergeScopedThemes(themes)).toThrow("Light-only root");
+  });
+
+  it("keeps mixed html and body selectors distinct", () => {
+    const css = mergeScopedThemes({
+      light: "html, body { color: red; }",
+      dark: "html, body { color: blue; }",
+    });
+    const selectors: string[][] = [];
+    postcss.parse(css).walkRules((rule) => selectors.push(rule.selectors));
+    expect(selectors).toEqual([
+      [":root", 'body:where(:root:not([data-theme="dark"]) *)'],
+      [':root[data-theme="dark"]', 'body:where(:root[data-theme="dark"] *)'],
+    ]);
   });
 
   it("rejects root defaults that cannot be safely overridden by the other theme", () => {
