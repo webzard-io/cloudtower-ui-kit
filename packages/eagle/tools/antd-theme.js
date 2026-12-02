@@ -37,11 +37,10 @@ function mapTheme(values, version, name = "light") {
 
 module.exports = { mapTheme, resolveValue };
 
-async function compileAntd4(values, name, names) {
+async function compileAntd4Raw(values, name) {
   const fs = require("fs");
   const path = require("path");
   const less = require("less");
-  const { scopeTheme } = require("./scope-antd-theme");
   const entry = require.resolve("antd/dist/antd.less");
   let source = fs.readFileSync(entry, "utf8");
   if (name === "dark")
@@ -59,6 +58,13 @@ async function compileAntd4(values, name, names) {
       "screen-lg": "2304px",
     },
   });
-  return scopeTheme(result.css, name, names);
+  return result.css;
+}
+
+async function compileAntd4(values, name, names) {
+  const { scopeTheme } = require("./scope-antd-theme");
+  const css = await compileAntd4Raw(values, name);
+  return scopeTheme(css, name, names);
 }
 module.exports.compileAntd4 = compileAntd4;
+module.exports.compileAntd4Raw = compileAntd4Raw;
