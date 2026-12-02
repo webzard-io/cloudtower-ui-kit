@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-02 Asia/Shanghai",
+  "sourcePR": "https://github.com/webzard-io/cloudtower-ui-kit/pull/1433",
+  "sourceCommit": "ddbe3da7239032b08e1edaa031a8c83e894962e2",
+  "integrationSourcePR": "https://github.com/webzard-io/cloudtower-ui-kit/pull/1421",
+  "integrationSourceCommit": "31b910e58bf7304898fdec6bb26535ee9f28d9b2",
+  "integrationScope": "The full PR #1421 review snapshot with PR #1433 Antd build scripts; not the baseline PR #1433 package.",
+  "packCommand": "npm pack --ignore-scripts --json --pack-destination <artifact-directory>",
+  "integrationDeclarationCommand": "tsc --emitDeclarationOnly --preserveSymlinks && tsc-alias (temporary snapshot shares node_modules via symlink)",
+  "environment": {
+    "node": "v24.15.0",
+    "zlib": "1.3.1-e00f703"
+  },
+  "sizeMethod": "gzip-size.sync, level=9, identical to this checkout bundlewatch; 1 KiB = 1024 bytes",
+  "registryPublished": false,
+  "packages": [
+    {
+      "variant": "baseline",
+      "filename": "eagle-pr1433-ddbe3da7-baseline.tgz",
+      "name": "@cloudtower/eagle",
+      "version": "4110.0.10",
+      "bytes": 2135516,
+      "unpackedBytes": 5611876,
+      "entryCount": 1186,
+      "sha256": "f1d102c976dc2b54f1fa1c0b9885ef82c2999cf87189f9faf1dcdfe1e70fe86a",
+      "integrity": "sha512-Vym95ZH9A+W1NzFsV6RB3XhnCzmDk4LxFlBImyBZKTK5pY0MLS1Lf0wxagZIwXpCaYGHENTiUVx1Kd7UOJTQCQ==",
+      "css": {
+        "dist/style.css": {
+          "rawBytes": 883243,
+          "gzipBytes": 101532
+        },
+        "dist/components.css": {
+          "rawBytes": 285238,
+          "gzipBytes": 36887
+        },
+        "dist/token.css": {
+          "rawBytes": 10931,
+          "gzipBytes": 2684
+        },
+        "dist/font.css": {
+          "rawBytes": 2848,
+          "gzipBytes": 490
+        },
+        "src/styles/libs/antd.css": {
+          "rawBytes": 589964,
+          "gzipBytes": 64015
+        }
+      },
+      "checks": {
+        "entrypointsPresent": true,
+        "cssMatchesBuiltOutput": true,
+        "localCssAssetsPresent": true
+      }
+    },
+    {
+      "variant": "integration",
+      "filename": "eagle-pr1421-31b910e5-with-pr1433-compiler.tgz",
+      "name": "@cloudtower/eagle",
+      "version": "4110.0.6",
+      "bytes": 2154328,
+      "unpackedBytes": 5841344,
+      "entryCount": 1185,
+      "sha256": "3d0a680a74d08168602804612e89a8932824ad915ff31aa9c44dbb230b73bcb5",
+      "integrity": "sha512-8lMjM72YYOWDZBdr2MNiYjor6l6NclMjxToa7goil5hye/aBjRiSDpAJDURXPB0OcUN2Zgeh3ErNSMbGDRdPDA==",
+      "css": {
+        "dist/style.css": {
+          "rawBytes": 1113255,
+          "gzipBytes": 118726
+        },
+        "dist/components.css": {
+          "rawBytes": 265761,
+          "gzipBytes": 36109
+        },
+        "dist/token.css": {
+          "rawBytes": 23685,
+          "gzipBytes": 4634
+        },
+        "dist/font.css": {
+          "rawBytes": 2848,
+          "gzipBytes": 490
+        },
+        "src/styles/libs/antd.css": {
+          "rawBytes": 836313,
+          "gzipBytes": 81892
+        }
+      },
+      "checks": {
+        "entrypointsPresent": true,
+        "cssMatchesBuiltOutput": true,
+        "localCssAssetsPresent": true
+      }
+    }
+  ]
+}
