@@ -6,8 +6,11 @@ export default function antdLessPlugin() {
     name: "antd-less",
     async buildStart() {
       try {
-        const { compileAntd4 } = require(
+        const { compileAntd4Raw } = require(
           path.resolve(__dirname, "tools/antd-theme"),
+        );
+        const { mergeScopedThemes } = require(
+          path.resolve(__dirname, "tools/scope-antd-theme"),
         );
         const light = JSON.parse(
           fs.readFileSync(
@@ -24,13 +27,13 @@ export default function antdLessPlugin() {
             ),
           ),
         };
-        const outputs = [];
+        const rawMap = {};
         for (const [name, values] of Object.entries(themes)) {
-          outputs.push(await compileAntd4(values, name, Object.keys(themes)));
+          rawMap[name] = await compileAntd4Raw(values, name);
         }
         fs.writeFileSync(
           path.resolve(__dirname, "src/styles/libs/antd.css"),
-          outputs.join("\n"),
+          mergeScopedThemes(rawMap),
         );
       } catch (error) {
         this.error(`Error compiling Ant Design themes: ${error.message}`);

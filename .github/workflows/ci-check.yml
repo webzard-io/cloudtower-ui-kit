@@ -36,5 +36,7 @@ jobs:
         run: yarn build
       - name: Bundlewatch
         run: yarn bundlewatch
+      - name: Install test browser
+        run: yarn workspace @cloudtower/eagle test:browser:install
       - name: Test
         run: yarn test:ci
