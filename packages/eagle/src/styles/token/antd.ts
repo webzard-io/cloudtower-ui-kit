@@ -18,5 +18,10 @@ export const antdTokens = {
     "colorBgContainer": "#FFFFFF",
     "colorBgElevated": "#FFFFFF",
     "colorBgBase": "#FFFFFF"
+  },
+  "dark": {
+    "colorBgContainer": "#182230",
+    "colorBgElevated": "#182230",
+    "colorBgBase": "#182230"
   }
 } as const;

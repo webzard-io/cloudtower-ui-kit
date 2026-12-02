@@ -44,6 +44,10 @@
 | `Color.fill.neutral["opaque-6"]` | `--fill-neutral-opaque-6` | `#A3B4CC` |
 | `Color.fill.neutral["opaque-7"]` | `--fill-neutral-opaque-7` | `#6B7D99` |
 | `Color.fill.neutral["opaque-8"]` | `--fill-neutral-opaque-8` | `#2D3A56` |
+| `Color.fill.neutral.tooltip` | `--fill-neutral-tooltip` | `#172640CC` |
+| `Color.fill.neutral.indicator` | `--fill-neutral-indicator` | `#6B7D99` |
+| `Color.fill.neutral.capsule` | `--fill-neutral-capsule` | `#EDF1FA99` |
+| `Color.fill.neutral.capsulehover` | `--fill-neutral-capsulehover` | `#E1E6F199` |
 | `Color.fill.purple.base` | `--fill-purple-base` | `#7E41FF` |
 | `Color.fill.purple.lightactive` | `--fill-purple-lightactive` | `#7E41FF33` |
 | `Color.fill.purple.lighthover` | `--fill-purple-lighthover` | `#7E41FF29` |
@@ -56,6 +60,9 @@
 | `Color.fill.outstanding.lighthover` | `--fill-outstanding-lighthover` | `#0088FF29` |
 | `Color.fill.outstanding.light` | `--fill-outstanding-light` | `#0088FF1A` |
 | `Color.fill.outstanding.thin` | `--fill-outstanding-thin` | `#0088FF0A` |
+| `Color.fill.outstanding.indicator` | `--fill-outstanding-indicator` | `#0080FF` |
+| `Color.fill.outstanding.capsule` | `--fill-outstanding-capsule` | `#0088FF1A` |
+| `Color.fill.outstanding.capsulehover` | `--fill-outstanding-capsulehover` | `#0088FF29` |
 | `Color.fill.serious.deep` | `--fill-serious-deep` | `#7D2126` |
 | `Color.fill.serious.dark` | `--fill-serious-dark` | `#C73D31` |
 | `Color.fill.serious.base` | `--fill-serious-base` | `#F0483E` |
@@ -64,6 +71,9 @@
 | `Color.fill.serious.lighthover` | `--fill-serious-lighthover` | `#FF4A4A29` |
 | `Color.fill.serious.light` | `--fill-serious-light` | `#FF4A4A1A` |
 | `Color.fill.serious.thin` | `--fill-serious-thin` | `#FF4A4A0A` |
+| `Color.fill.serious.indicator` | `--fill-serious-indicator` | `#F0483E` |
+| `Color.fill.serious.capsule` | `--fill-serious-capsule` | `#FF4A4A1A` |
+| `Color.fill.serious.capsulehover` | `--fill-serious-capsulehover` | `#FF4A4A29` |
 | `Color.fill.notice.deep` | `--fill-notice-deep` | `#8E671B` |
 | `Color.fill.notice.dark` | `--fill-notice-dark` | `#E07F00` |
 | `Color.fill.notice.base` | `--fill-notice-base` | `#FEA008` |
@@ -72,6 +82,9 @@
 | `Color.fill.notice.lighthover` | `--fill-notice-lighthover` | `#FEA00829` |
 | `Color.fill.notice.light` | `--fill-notice-light` | `#FEA0081A` |
 | `Color.fill.notice.thin` | `--fill-notice-thin` | `#FEA0080A` |
+| `Color.fill.notice.indicator` | `--fill-notice-indicator` | `#FEA008` |
+| `Color.fill.notice.capsule` | `--fill-notice-capsule` | `#FEA0081A` |
+| `Color.fill.notice.capsulehover` | `--fill-notice-capsulehover` | `#FEA00829` |
 | `Color.fill.positive.deep` | `--fill-positive-deep` | `#18544F` |
 | `Color.fill.positive.dark` | `--fill-positive-dark` | `#008F4C` |
 | `Color.fill.positive.base` | `--fill-positive-base` | `#00BA5D` |
@@ -80,6 +93,9 @@
 | `Color.fill.positive.lighthover` | `--fill-positive-lighthover` | `#1EC97F29` |
 | `Color.fill.positive.light` | `--fill-positive-light` | `#1EC97F1A` |
 | `Color.fill.positive.thin` | `--fill-positive-thin` | `#1EC97F0A` |
+| `Color.fill.positive.indicator` | `--fill-positive-indicator` | `#00BA5D` |
+| `Color.fill.positive.capsule` | `--fill-positive-capsule` | `#1EC97F1A` |
+| `Color.fill.positive.capsulehover` | `--fill-positive-capsulehover` | `#1EC97F29` |
 | `Color.stroke.neutral.lightwhite` | `--stroke-neutral-lightwhite` | `#FFFFFF99` |
 | `Color.stroke.neutral["trans-1"]` | `--stroke-neutral-trans-1` | `#E1E6F199` |
 | `Color.stroke.neutral["trans-2"]` | `--stroke-neutral-trans-2` | `#D3DAEB99` |
@@ -90,6 +106,7 @@
 | `Color.stroke.neutral["opaque-2"]` | `--stroke-neutral-opaque-2` | `#E4E9F2` |
 | `Color.stroke.neutral["opaque-3"]` | `--stroke-neutral-opaque-3` | `#CCD4E3` |
 | `Color.stroke.neutral["opaque-4"]` | `--stroke-neutral-opaque-4` | `#A3B4CC` |
+| `Color.stroke.neutral.ontint` | `--stroke-neutral-ontint` | `#D3DAEB3D` |
 | `Color.stroke.outstanding.base` | `--stroke-outstanding-base` | `#0080FF` |
 | `Color.stroke.outstanding.light` | `--stroke-outstanding-light` | `#0088FF29` |
 | `Color.stroke.serious.base` | `--stroke-serious-base` | `#F0483E` |
@@ -196,6 +213,9 @@
 | `Color.gray["gray-a75-8"]` | `--gray-gray-a75-8` | `#2C3852BF` |
 | `Color.gray["gray-a80-9"]` | `--gray-gray-a80-9` | `#172640CC` |
 | `Color.gray["gray-a30-10"]` | `--gray-gray-a30-10` | `#0015404D` |
+| `Color.gray["gray-75"]` | `--gray-gray-75` | `#546582` |
+| `Color.gray["gray-a96-40"]` | `--gray-gray-a96-40` | `#D8DEEBF5` |
+| `Color.gray["gray-a24-3"]` | `--gray-gray-a24-3` | `#D3DAEB3D` |
 | `Color.blue["blue-90"]` | `--blue-blue-90` | `#1D326C` |
 | `Color.blue["blue-60"]` | `--blue-blue-60` | `#005ED1` |
 | `Color.blue["blue-50"]` | `--blue-blue-50` | `#0080FF` |
@@ -204,6 +224,9 @@
 | `Color.blue["blue-a16-50"]` | `--blue-blue-a16-50` | `#0088FF29` |
 | `Color.blue["blue-a10-50"]` | `--blue-blue-a10-50` | `#0088FF1A` |
 | `Color.blue["blue-a04-50"]` | `--blue-blue-a04-50` | `#0088FF0A` |
+| `Color.blue["blue-30"]` | `--blue-blue-30` | `#33B5FF` |
+| `Color.blue["blue-a16-30"]` | `--blue-blue-a16-30` | `#33B5FF29` |
+| `Color.blue["blue-a24-30"]` | `--blue-blue-a24-30` | `#33B5FF3D` |
 | `Color.red["red-90"]` | `--red-red-90` | `#7D2126` |
 | `Color.red["red-60"]` | `--red-red-60` | `#C73D31` |
 | `Color.red["red-50"]` | `--red-red-50` | `#F0483E` |
@@ -212,6 +235,9 @@
 | `Color.red["red-a16-50"]` | `--red-red-a16-50` | `#FF4A4A29` |
 | `Color.red["red-a10-50"]` | `--red-red-a10-50` | `#FF4A4A1A` |
 | `Color.red["red-a04-50"]` | `--red-red-a04-50` | `#FF4A4A0A` |
+| `Color.red["red-30"]` | `--red-red-30` | `#FF7575` |
+| `Color.red["red-a16-30"]` | `--red-red-a16-30` | `#FF757529` |
+| `Color.red["red-a24-30"]` | `--red-red-a24-30` | `#FF75753D` |
 | `Color.yellow["yellow-90"]` | `--yellow-yellow-90` | `#8E671B` |
 | `Color.yellow["yellow-60"]` | `--yellow-yellow-60` | `#E07F00` |
 | `Color.yellow["yellow-50"]` | `--yellow-yellow-50` | `#FEA008` |
@@ -220,6 +246,9 @@
 | `Color.yellow["yellow-a16-50"]` | `--yellow-yellow-a16-50` | `#FEA00829` |
 | `Color.yellow["yellow-a10-50"]` | `--yellow-yellow-a10-50` | `#FEA0081A` |
 | `Color.yellow["yellow-a04-50"]` | `--yellow-yellow-a04-50` | `#FEA0080A` |
+| `Color.yellow["yellow-30"]` | `--yellow-yellow-30` | `#FFCC66` |
+| `Color.yellow["yellow-a16-30"]` | `--yellow-yellow-a16-30` | `#FFCC6629` |
+| `Color.yellow["yellow-a24-30"]` | `--yellow-yellow-a24-30` | `#FFCC663D` |
 | `Color.green["green-90"]` | `--green-green-90` | `#18544F` |
 | `Color.green["green-60"]` | `--green-green-60` | `#008F4C` |
 | `Color.green["green-50"]` | `--green-green-50` | `#00BA5D` |
@@ -228,6 +257,9 @@
 | `Color.green["green-a16-50"]` | `--green-green-a16-50` | `#1EC97F29` |
 | `Color.green["green-a10-50"]` | `--green-green-a10-50` | `#1EC97F1A` |
 | `Color.green["green-a04-50"]` | `--green-green-a04-50` | `#1EC97F0A` |
+| `Color.green["green-30"]` | `--green-green-30` | `#4FE08E` |
+| `Color.green["green-a16-30"]` | `--green-green-a16-30` | `#4FE08E29` |
+| `Color.green["green-a24-30"]` | `--green-green-a24-30` | `#4FE08E3D` |
 | `Color.purple["purple-50"]` | `--purple-purple-50` | `#7E41FF` |
 | `Color.purple["purple-a20-50"]` | `--purple-purple-a20-50` | `#7E41FF33` |
 | `Color.purple["purple-a16-50"]` | `--purple-purple-a16-50` | `#7E41FF29` |
