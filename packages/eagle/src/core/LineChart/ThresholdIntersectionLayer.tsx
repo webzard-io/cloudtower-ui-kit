@@ -8,7 +8,7 @@ import {
   ILineChartThresholdIntersectionLabelProps,
 } from "@src/core/LineChart/type";
 
-const DEFAULT_THRESHOLD_LINE_STROKE = "#ff4d4f";
+const DEFAULT_THRESHOLD_LINE_STROKE = Color.fill.serious.base;
 const DEFAULT_THRESHOLD_INTERSECTION_LABEL_TEXT_COLOR =
   Color.text.neutral.ontint;
 const THRESHOLD_INTERSECTION_LABEL_HEIGHT = 28;

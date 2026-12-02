@@ -7,8 +7,7 @@ const StackBar = css`
   height: 8px;
   box-sizing: border-box;
   border-radius: 2px;
-  /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-  background: #f5f7fa;
+  background: var(--fill-neutral-opaque-4);
   display: flex;
   width: 100%;
   overflow: hidden;

@@ -121,12 +121,10 @@ export const HorizontalStyle = css`
     .#{$item}-active {
       max-width: calc(100% - var(--item-min-width) * 2);
       .#{$item}-container {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        background-color: rgba(0, 136, 255, 0.1);
+        background-color: var(--fill-outstanding-light);
       }
       &::after {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        border-left-color: rgba(0, 136, 255, 0.1) !important;
+        border-left-color: var(--fill-outstanding-light) !important;
       }
     }
     .#{$item}-finish {
@@ -186,8 +184,7 @@ export const VerticalStyle = css`
     }
     .#{$item}-active {
       .ant-steps-item-container {
-        /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-        background: rgba(#0080ff, 0.1);
+        background: var(--fill-outstanding-light);
       }
     }
   }
@@ -204,8 +201,7 @@ export const HorizontalStepContentStyle = css`
     align-items: center;
     width: 18px;
     height: 18px;
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    color: rgba(44, 56, 82, 0.75);
+    color: var(--text-neutral-secondary);
     justify-content: center;
   }
 `;
@@ -222,8 +218,7 @@ export const VerticalStepContentStyle = css`
     align-items: center;
     min-width: 20px;
     min-height: 20px;
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    color: rgba(44, 56, 82, 0.75);
+    color: var(--text-neutral-secondary);
     justify-content: center;
   }
 `;

@@ -121,7 +121,7 @@ interface IHoveredThresholdIntersection {
   top: number;
 }
 
-const DEFAULT_THRESHOLD_LINE_STROKE = "#ff4d4f";
+const DEFAULT_THRESHOLD_LINE_STROKE = Color.stroke.serious.base;
 const DEFAULT_THRESHOLD_LINE_DASHARRAY = "4 4";
 
 const RenderChart = (
