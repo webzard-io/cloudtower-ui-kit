@@ -20,8 +20,7 @@ const CronCalendarWrapper = css`
   > .ant-picker-calendar,
   > .ant-picker-calendar .ant-picker-panel {
     width: 100%;
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    background-color: rgba(245, 247, 250, 0.6);
+    background-color: var(--fill-neutral-trans-1);
     border-top: none;
 
     .ant-picker-body {
@@ -46,18 +45,15 @@ const CronCalendarWrapper = css`
   }
 
   .ant-picker-cell {
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    color: rgba(62, 70, 82, 0.6);
+    color: var(--text-neutral-secondary);
     opacity: 0.4;
   }
   .ant-picker-cell-in-view {
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    color: rgba(62, 70, 82, 0.6);
+    color: var(--text-neutral-secondary);
     opacity: 1;
   }
   .ant-picker-cell-in-view > .active {
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    color: #3e4652;
+    color: var(--text-neutral-primary);
   }
 
   .ant-picker-cell::before {
@@ -66,17 +62,14 @@ const CronCalendarWrapper = css`
 `;
 
 const Title = css`
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  color: rgba(129, 138, 153, 0.6);
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  box-shadow: inset 0px -1px 0px rgba(213, 219, 227, 0.6);
+  color: var(--text-neutral-tertiary);
+  box-shadow: inset 0px -1px 0px var(--stroke-neutral-trans-1);
   backdrop-filter: blur(10px);
   padding: 7px 10px;
 `;
 
 const Control = css`
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  color: rgba(62, 70, 82, 0.6);
+  color: var(--text-neutral-secondary);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -85,8 +78,7 @@ const Control = css`
   .anticon {
     cursor: pointer;
     &:hover {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      color: #0096ff;
+      color: var(--text-colorful-outstanding);
     }
   }
 `;
@@ -103,8 +95,7 @@ const Cell = css`
     width: 2px;
     height: 2px;
     border-radius: 1px;
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    background: #0096ff;
+    background: var(--fill-outstanding-bright);
 
     &:not(:last-child) {
       margin-right: 2px;
@@ -113,8 +104,7 @@ const Cell = css`
   .bar {
     width: 9px;
     height: 2px;
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    background: #0096ff;
+    background: var(--fill-outstanding-bright);
     border-radius: 2px;
   }
 `;

@@ -60,13 +60,11 @@ const ButtonStyle = css`
   &.ant-btn.ant-btn-ordinary,
   &.ant-btn.ant-btn-ordinary-onTint,
   &.ant-btn.ant-btn-quiet {
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    color: var(--color, #06101f);
+    color: var(--color, var(--text-neutral-primary));
     font-weight: var(--font-weight);
     background: var(--background-color, var(--fill-neutral-white));
     border-width: var(--border-width, 1px);
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    border-color: var(--border-color, #d9d9d9);
+    border-color: var(--border-color, var(--stroke-neutral-opaque-2));
 
     &[ant-click-animating-without-extra-node="true"]:after {
       display: none;
@@ -140,8 +138,7 @@ const ButtonStyle = css`
     --background-color-hover: var(--fill-outstanding-bright);
     --background-color-active: var(--fill-outstanding-dark);
     --background-color-focus: var(--fill-outstanding-base);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+    --box-shadow-color-focus: var(--fill-outstanding-lighthover);
   }
 
   &.ant-btn-primary.ant-btn-dangerous {
@@ -149,8 +146,7 @@ const ButtonStyle = css`
     --background-color-hover: var(--fill-serious-bright);
     --background-color-active: var(--fill-serious-dark);
     --background-color-focus: var(--fill-serious-bright);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+    --box-shadow-color-focus: var(--fill-serious-lighthover);
   }
 
   &.ant-btn-primary.btn-primary-orange {
@@ -165,41 +161,29 @@ const ButtonStyle = css`
     --font-weight: bold;
     --border-width: 0;
 
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color: #{rgba(0, 136, 255, 0.1)};
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+    --background-color: var(--fill-outstanding-light);
+    --background-color-hover: var(--fill-outstanding-lighthover);
     --background-color-active: var(--fill-outstanding-lightactive);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-focus: #{rgba(0, 136, 255, 0.1)};
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+    --background-color-focus: var(--fill-outstanding-light);
+    --box-shadow-color-focus: var(--fill-outstanding-lighthover);
   }
 
   &.ant-btn-secondary.ant-btn-dangerous {
     --color: var(--text-colorful-serious);
 
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color: #{rgba(255, 74, 74, 0.1)};
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+    --background-color: var(--fill-serious-light);
+    --background-color-hover: var(--fill-serious-lighthover);
     --background-color-active: var(--fill-serious-lightactive);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-focus: #{rgba(255, 74, 74, 0.1)};
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+    --background-color-focus: var(--fill-serious-light);
+    --box-shadow-color-focus: var(--fill-serious-lighthover);
   }
 
   &.ant-btn-secondary.btn-primary-orange {
     --color: var(--text-colorful-notice);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color: #{rgba(255, 187, 0, 0.1)};
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-hover: #{rgba(255, 187, 0, 0.16)};
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-active: #{rgba(255, 187, 0, 0.2)};
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-focus: #{rgba(255, 187, 0, 0.1)};
+    --background-color: var(--fill-notice-light);
+    --background-color-hover: var(--fill-notice-lighthover);
+    --background-color-active: var(--fill-notice-lightactive);
+    --background-color-focus: var(--fill-notice-light);
   }
 
   &.ant-btn-tertiary {
@@ -208,8 +192,7 @@ const ButtonStyle = css`
     --border-width: 0;
 
     --background-color: var(--fill-neutral-white);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+    --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
     box-shadow: none;
 
@@ -219,8 +202,7 @@ const ButtonStyle = css`
       &:active,
       &.__pseudo-states-hover,
       &.__pseudo-states-active {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        filter: drop-shadow(0px 2px 8px rgba(0, 136, 255, 0.1));
+        filter: drop-shadow(0px 2px 8px var(--fill-outstanding-light));
       }
     }
   }
@@ -229,8 +211,7 @@ const ButtonStyle = css`
     --color: var(--text-colorful-serious);
 
     --background-color: var(--fill-neutral-white);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+    --box-shadow-color-focus: var(--fill-serious-lighthover);
 
     &:not([disabled]),
     &:not(:focus) {
@@ -238,8 +219,7 @@ const ButtonStyle = css`
       &:active,
       &.__pseudo-states-hover,
       &.__pseudo-states-active {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        filter: drop-shadow(0px 2px 8px rgba(255, 74, 74, 0.1));
+        filter: drop-shadow(0px 2px 8px var(--fill-serious-light));
       }
     }
   }
@@ -254,8 +234,7 @@ const ButtonStyle = css`
       &:active,
       &.__pseudo-states-hover,
       &.__pseudo-states-active {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        filter: drop-shadow(0px 2px 8px rgba(255, 187, 0, 0.1));
+        filter: drop-shadow(0px 2px 8px var(--fill-notice-light));
       }
     }
   }
@@ -267,8 +246,7 @@ const ButtonStyle = css`
     --background-color: var(--fill-neutral-white);
     --background-color-hover: var(--fill-neutral-opaque-2);
     --background-color-active: var(--fill-neutral-opaque-3);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+    --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
     box-shadow: var(--effect-shadow-button-ordinary);
 
@@ -283,11 +261,10 @@ const ButtonStyle = css`
     --border-color: var(--stroke-outstanding-base);
 
     --background-color: var(--fill-neutral-white);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
     --background-color-hover: #{linear-gradient(
           0deg,
-          rgba(0, 136, 255, 0.16),
-          rgba(0, 136, 255, 0.16)
+          var(--fill-outstanding-lighthover),
+          var(--fill-outstanding-lighthover)
         ),
       var(--fill-neutral-white)};
     --background-color-active: #{linear-gradient(
@@ -296,8 +273,7 @@ const ButtonStyle = css`
           var(--fill-outstanding-lightactive)
         ),
       var(--fill-neutral-white)};
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+    --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
     box-shadow: var(--effect-shadow-button-ordinary);
   }
@@ -307,11 +283,10 @@ const ButtonStyle = css`
     --border-color: var(--stroke-serious-base);
 
     --background-color: var(--fill-neutral-white);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
     --background-color-hover: #{linear-gradient(
           0deg,
-          rgba(255, 74, 74, 0.16),
-          rgba(255, 74, 74, 0.16)
+          var(--fill-serious-lighthover),
+          var(--fill-serious-lighthover)
         ),
       var(--fill-neutral-white)};
     --background-color-active: #{linear-gradient(
@@ -320,8 +295,7 @@ const ButtonStyle = css`
           var(--fill-serious-lightactive)
         ),
       var(--fill-neutral-white)};
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+    --box-shadow-color-focus: var(--fill-serious-lighthover);
   }
 
   &.ant-btn-ordinary-onTint {
@@ -331,8 +305,7 @@ const ButtonStyle = css`
     --background-color: var(--fill-neutral-white);
     --background-color-hover: var(--fill-neutral-trans-3);
     --background-color-active: var(--fill-neutral-trans-4);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+    --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
     box-shadow: none;
   }
@@ -342,11 +315,9 @@ const ButtonStyle = css`
     --border-color: var(--stroke-neutral-white);
 
     --background-color: var(--fill-neutral-white);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+    --background-color-hover: var(--fill-outstanding-lighthover);
     --background-color-active: var(--fill-outstanding-lightactive);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+    --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
     box-shadow: none;
   }
@@ -354,11 +325,9 @@ const ButtonStyle = css`
   &.ant-btn-ordinary-onTint.ant-btn-dangerous {
     --color: var(--text-colorful-serious);
 
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+    --background-color-hover: var(--fill-serious-lighthover);
     --background-color-active: var(--fill-serious-lightactive);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+    --box-shadow-color-focus: var(--fill-serious-lighthover);
   }
 
   &.ant-btn-quiet {
@@ -369,31 +338,26 @@ const ButtonStyle = css`
     --background-color-hover: var(--fill-neutral-trans-3);
     --background-color-active: var(--fill-neutral-trans-4);
     --background-color-focus: var(--fill-neutral-white);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+    --box-shadow-color-focus: var(--fill-outstanding-lighthover);
     box-shadow: none;
   }
 
   &.ant-btn-quiet.ant-btn-dangerous {
     --color: var(--text-colorful-serious);
 
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+    --background-color-hover: var(--fill-serious-lighthover);
     --background-color-active: var(--fill-serious-lightactive);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+    --box-shadow-color-focus: var(--fill-serious-lighthover);
   }
 
   &.ant-btn-quiet.quiet-blue {
     --color: var(--text-colorful-outstanding);
 
     --background-color: transparent;
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+    --background-color-hover: var(--fill-outstanding-lighthover);
     --background-color-active: var(--fill-outstanding-lightactive);
     --background-color-focus: var(--fill-neutral-white);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+    --box-shadow-color-focus: var(--fill-outstanding-lighthover);
   }
 
   .button-prefix-icon {

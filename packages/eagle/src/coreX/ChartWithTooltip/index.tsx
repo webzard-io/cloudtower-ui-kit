@@ -53,8 +53,7 @@ const ChartTooltipRow = styled.div`
   align-items: center;
   font-size: 13px;
   line-height: 24px;
-  /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-  color: #cccccc;
+  color: color-mix(in srgb, var(--text-neutral-ontint) 60%, transparent);
   white-space: nowrap;
 
   label {

@@ -47,19 +47,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -127,19 +127,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -207,19 +207,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -287,19 +287,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -367,19 +367,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -447,19 +447,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -549,19 +549,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -671,19 +671,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -793,19 +793,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -915,19 +915,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -1037,19 +1037,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -1159,19 +1159,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -1294,19 +1294,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
@@ -1386,19 +1386,19 @@ describe("Tokenm h5_css", () => {
           }
           &.ant-tag-blue {
             color: var(--text-colorful-outstanding);
-            background-color: rgba(0, 136, 255, 0.1);
+            background-color: var(--fill-outstanding-light);
           }
           &.ant-tag-red {
             color: var(--text-colorful-serious);
-            background-color: rgba(255, 74, 74, 0.1);
+            background-color: var(--fill-serious-light);
           }
           &.ant-tag-yellow {
-            color: var(--fill-notice-dark);
-            background-color: rgba(255, 187, 0, 0.1);
+            color: var(--text-colorful-noticedark);
+            background-color: var(--fill-notice-light);
           }
           &.ant-tag-green {
-            color: var(--fill-positive-dark);
-            background-color: rgba(30, 201, 127, 0.1);
+            color: var(--text-colorful-positivedark);
+            background-color: var(--fill-positive-light);
           }
           &.ant-tag-gray {
             color: var(--text-neutral-super);
