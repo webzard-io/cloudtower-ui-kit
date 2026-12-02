@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02 Asia/Shanghai",
   "sourcePR": "https://github.com/webzard-io/cloudtower-ui-kit/pull/1433",
-  "sourceCommit": "ddbe3da7239032b08e1edaa031a8c83e894962e2",
+  "sourceCommit": "d7b47681e77628d2965f9fd250d48a47edfbd423",
   "integrationSourcePR": "https://github.com/webzard-io/cloudtower-ui-kit/pull/1421",
   "integrationSourceCommit": "31b910e58bf7304898fdec6bb26535ee9f28d9b2",
   "integrationScope": "The full PR #1421 review snapshot with PR #1433 Antd build scripts; not the baseline PR #1433 package.",
@@ -16,22 +16,22 @@
   "packages": [
     {
       "variant": "baseline",
-      "filename": "eagle-pr1433-ddbe3da7-baseline.tgz",
+      "filename": "eagle-pr1433-d7b47681-baseline.tgz",
       "name": "@cloudtower/eagle",
       "version": "4110.0.10",
-      "bytes": 2135516,
-      "unpackedBytes": 5611876,
+      "bytes": 2135830,
+      "unpackedBytes": 5611956,
       "entryCount": 1186,
-      "sha256": "f1d102c976dc2b54f1fa1c0b9885ef82c2999cf87189f9faf1dcdfe1e70fe86a",
-      "integrity": "sha512-Vym95ZH9A+W1NzFsV6RB3XhnCzmDk4LxFlBImyBZKTK5pY0MLS1Lf0wxagZIwXpCaYGHENTiUVx1Kd7UOJTQCQ==",
+      "sha256": "9da2a776bba66efe24070a88ee3027af1d8728c1fdf03d889602d0121d8255ed",
+      "integrity": "sha512-BbL/5VvmEH4M62bAyUHSbLwo5LXVDkax9/vP0XP1oumwNnTT2D7sENhGMi6KeW8V4SlLLS35eHRWd+DaRk9+mQ==",
       "css": {
         "dist/style.css": {
           "rawBytes": 883243,
-          "gzipBytes": 101532
+          "gzipBytes": 101658
         },
         "dist/components.css": {
           "rawBytes": 285238,
-          "gzipBytes": 36887
+          "gzipBytes": 36987
         },
         "dist/token.css": {
           "rawBytes": 10931,
@@ -54,22 +54,22 @@
     },
     {
       "variant": "integration",
-      "filename": "eagle-pr1421-31b910e5-with-pr1433-compiler.tgz",
+      "filename": "eagle-pr1421-31b910e5-with-pr1433-d7b47681.tgz",
       "name": "@cloudtower/eagle",
       "version": "4110.0.6",
-      "bytes": 2154328,
-      "unpackedBytes": 5841344,
+      "bytes": 2154729,
+      "unpackedBytes": 5841108,
       "entryCount": 1185,
-      "sha256": "3d0a680a74d08168602804612e89a8932824ad915ff31aa9c44dbb230b73bcb5",
-      "integrity": "sha512-8lMjM72YYOWDZBdr2MNiYjor6l6NclMjxToa7goil5hye/aBjRiSDpAJDURXPB0OcUN2Zgeh3ErNSMbGDRdPDA==",
+      "sha256": "f98e13e7a0ccdd1155ee496556646c33b91be7f002cd6d07976ebb617e58156e",
+      "integrity": "sha512-TvcQMnYFJD9l1GG8CYb8LoMkkEde861UsLXbIhISD+XG0OFjvxhyZ6eKyWDogSAxptVs9uWIWyYE6/IoX5F5Fg==",
       "css": {
         "dist/style.css": {
-          "rawBytes": 1113255,
-          "gzipBytes": 118726
+          "rawBytes": 1113019,
+          "gzipBytes": 118782
         },
         "dist/components.css": {
           "rawBytes": 265761,
-          "gzipBytes": 36109
+          "gzipBytes": 36202
         },
         "dist/token.css": {
           "rawBytes": 23685,
@@ -80,8 +80,8 @@
           "gzipBytes": 490
         },
         "src/styles/libs/antd.css": {
-          "rawBytes": 836313,
-          "gzipBytes": 81892
+          "rawBytes": 836075,
+          "gzipBytes": 81879
         }
       },
       "checks": {
@@ -90,5 +90,10 @@
         "localCssAssetsPresent": true
       }
     }
-  ]
+  ],
+  "compilerSHA256": {
+    "antd-theme.js": "9858658f49c3a533012083083a29691b5f40f2be004faa2d7de020d811f55296",
+    "scope-antd-theme.js": "9bd63cfcaefbd140286da2806e1cdc7834c8ce1dcff238dd697960e7e306a3d8",
+    "rollup-plugin-antd-less.js": "286f64d4437099ac706cde146cd6c4a507e123e98deed7123d7e33f801210d35"
+  }
 }
