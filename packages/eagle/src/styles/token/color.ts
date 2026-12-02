@@ -47,7 +47,11 @@ export const Color = {
       "opaque-5": "var(--fill-neutral-opaque-5)" as string,
       "opaque-6": "var(--fill-neutral-opaque-6)" as string,
       "opaque-7": "var(--fill-neutral-opaque-7)" as string,
-      "opaque-8": "var(--fill-neutral-opaque-8)" as string
+      "opaque-8": "var(--fill-neutral-opaque-8)" as string,
+      "tooltip": "var(--fill-neutral-tooltip)" as string,
+      "indicator": "var(--fill-neutral-indicator)" as string,
+      "capsule": "var(--fill-neutral-capsule)" as string,
+      "capsulehover": "var(--fill-neutral-capsulehover)" as string
     },
     "purple": {
       "base": "var(--fill-purple-base)" as string,
@@ -63,7 +67,10 @@ export const Color = {
       "lightactive": "var(--fill-outstanding-lightactive)" as string,
       "lighthover": "var(--fill-outstanding-lighthover)" as string,
       "light": "var(--fill-outstanding-light)" as string,
-      "thin": "var(--fill-outstanding-thin)" as string
+      "thin": "var(--fill-outstanding-thin)" as string,
+      "indicator": "var(--fill-outstanding-indicator)" as string,
+      "capsule": "var(--fill-outstanding-capsule)" as string,
+      "capsulehover": "var(--fill-outstanding-capsulehover)" as string
     },
     "serious": {
       "deep": "var(--fill-serious-deep)" as string,
@@ -73,7 +80,10 @@ export const Color = {
       "lightactive": "var(--fill-serious-lightactive)" as string,
       "lighthover": "var(--fill-serious-lighthover)" as string,
       "light": "var(--fill-serious-light)" as string,
-      "thin": "var(--fill-serious-thin)" as string
+      "thin": "var(--fill-serious-thin)" as string,
+      "indicator": "var(--fill-serious-indicator)" as string,
+      "capsule": "var(--fill-serious-capsule)" as string,
+      "capsulehover": "var(--fill-serious-capsulehover)" as string
     },
     "notice": {
       "deep": "var(--fill-notice-deep)" as string,
@@ -83,7 +93,10 @@ export const Color = {
       "lightactive": "var(--fill-notice-lightactive)" as string,
       "lighthover": "var(--fill-notice-lighthover)" as string,
       "light": "var(--fill-notice-light)" as string,
-      "thin": "var(--fill-notice-thin)" as string
+      "thin": "var(--fill-notice-thin)" as string,
+      "indicator": "var(--fill-notice-indicator)" as string,
+      "capsule": "var(--fill-notice-capsule)" as string,
+      "capsulehover": "var(--fill-notice-capsulehover)" as string
     },
     "positive": {
       "deep": "var(--fill-positive-deep)" as string,
@@ -93,7 +106,10 @@ export const Color = {
       "lightactive": "var(--fill-positive-lightactive)" as string,
       "lighthover": "var(--fill-positive-lighthover)" as string,
       "light": "var(--fill-positive-light)" as string,
-      "thin": "var(--fill-positive-thin)" as string
+      "thin": "var(--fill-positive-thin)" as string,
+      "indicator": "var(--fill-positive-indicator)" as string,
+      "capsule": "var(--fill-positive-capsule)" as string,
+      "capsulehover": "var(--fill-positive-capsulehover)" as string
     }
   },
   "stroke": {
@@ -107,7 +123,8 @@ export const Color = {
       "opaque-1": "var(--stroke-neutral-opaque-1)" as string,
       "opaque-2": "var(--stroke-neutral-opaque-2)" as string,
       "opaque-3": "var(--stroke-neutral-opaque-3)" as string,
-      "opaque-4": "var(--stroke-neutral-opaque-4)" as string
+      "opaque-4": "var(--stroke-neutral-opaque-4)" as string,
+      "ontint": "var(--stroke-neutral-ontint)" as string
     },
     "outstanding": {
       "base": "var(--stroke-outstanding-base)" as string,
@@ -242,7 +259,10 @@ export const Color = {
     "gray-a60-8": "var(--gray-gray-a60-8)" as string,
     "gray-a75-8": "var(--gray-gray-a75-8)" as string,
     "gray-a80-9": "var(--gray-gray-a80-9)" as string,
-    "gray-a30-10": "var(--gray-gray-a30-10)" as string
+    "gray-a30-10": "var(--gray-gray-a30-10)" as string,
+    "gray-75": "var(--gray-gray-75)" as string,
+    "gray-a96-40": "var(--gray-gray-a96-40)" as string,
+    "gray-a24-3": "var(--gray-gray-a24-3)" as string
   },
   "blue": {
     "blue-90": "var(--blue-blue-90)" as string,
@@ -252,7 +272,10 @@ export const Color = {
     "blue-a20-50": "var(--blue-blue-a20-50)" as string,
     "blue-a16-50": "var(--blue-blue-a16-50)" as string,
     "blue-a10-50": "var(--blue-blue-a10-50)" as string,
-    "blue-a04-50": "var(--blue-blue-a04-50)" as string
+    "blue-a04-50": "var(--blue-blue-a04-50)" as string,
+    "blue-30": "var(--blue-blue-30)" as string,
+    "blue-a16-30": "var(--blue-blue-a16-30)" as string,
+    "blue-a24-30": "var(--blue-blue-a24-30)" as string
   },
   "red": {
     "red-90": "var(--red-red-90)" as string,
@@ -262,7 +285,10 @@ export const Color = {
     "red-a20-50": "var(--red-red-a20-50)" as string,
     "red-a16-50": "var(--red-red-a16-50)" as string,
     "red-a10-50": "var(--red-red-a10-50)" as string,
-    "red-a04-50": "var(--red-red-a04-50)" as string
+    "red-a04-50": "var(--red-red-a04-50)" as string,
+    "red-30": "var(--red-red-30)" as string,
+    "red-a16-30": "var(--red-red-a16-30)" as string,
+    "red-a24-30": "var(--red-red-a24-30)" as string
   },
   "yellow": {
     "yellow-90": "var(--yellow-yellow-90)" as string,
@@ -272,7 +298,10 @@ export const Color = {
     "yellow-a20-50": "var(--yellow-yellow-a20-50)" as string,
     "yellow-a16-50": "var(--yellow-yellow-a16-50)" as string,
     "yellow-a10-50": "var(--yellow-yellow-a10-50)" as string,
-    "yellow-a04-50": "var(--yellow-yellow-a04-50)" as string
+    "yellow-a04-50": "var(--yellow-yellow-a04-50)" as string,
+    "yellow-30": "var(--yellow-yellow-30)" as string,
+    "yellow-a16-30": "var(--yellow-yellow-a16-30)" as string,
+    "yellow-a24-30": "var(--yellow-yellow-a24-30)" as string
   },
   "green": {
     "green-90": "var(--green-green-90)" as string,
@@ -282,7 +311,10 @@ export const Color = {
     "green-a20-50": "var(--green-green-a20-50)" as string,
     "green-a16-50": "var(--green-green-a16-50)" as string,
     "green-a10-50": "var(--green-green-a10-50)" as string,
-    "green-a04-50": "var(--green-green-a04-50)" as string
+    "green-a04-50": "var(--green-green-a04-50)" as string,
+    "green-30": "var(--green-green-30)" as string,
+    "green-a16-30": "var(--green-green-a16-30)" as string,
+    "green-a24-30": "var(--green-green-a24-30)" as string
   },
   "purple": {
     "purple-50": "var(--purple-purple-50)" as string,

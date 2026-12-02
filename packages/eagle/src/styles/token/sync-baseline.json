@@ -47,7 +47,11 @@
       "opaque-5": "#CCD4E3",
       "opaque-6": "#A3B4CC",
       "opaque-7": "#6B7D99",
-      "opaque-8": "#2D3A56"
+      "opaque-8": "#2D3A56",
+      "tooltip": "#172640CC",
+      "indicator": "#6B7D99",
+      "capsule": "#EDF1FA99",
+      "capsulehover": "#E1E6F199"
     },
     "purple": {
       "base": "#7E41FF",
@@ -63,7 +67,10 @@
       "lightactive": "#0088FF33",
       "lighthover": "#0088FF29",
       "light": "#0088FF1A",
-      "thin": "#0088FF0A"
+      "thin": "#0088FF0A",
+      "indicator": "#0080FF",
+      "capsule": "#0088FF1A",
+      "capsulehover": "#0088FF29"
     },
     "serious": {
       "deep": "#7D2126",
@@ -73,7 +80,10 @@
       "lightactive": "#FF4A4A33",
       "lighthover": "#FF4A4A29",
       "light": "#FF4A4A1A",
-      "thin": "#FF4A4A0A"
+      "thin": "#FF4A4A0A",
+      "indicator": "#F0483E",
+      "capsule": "#FF4A4A1A",
+      "capsulehover": "#FF4A4A29"
     },
     "notice": {
       "deep": "#8E671B",
@@ -83,7 +93,10 @@
       "lightactive": "#FEA00833",
       "lighthover": "#FEA00829",
       "light": "#FEA0081A",
-      "thin": "#FEA0080A"
+      "thin": "#FEA0080A",
+      "indicator": "#FEA008",
+      "capsule": "#FEA0081A",
+      "capsulehover": "#FEA00829"
     },
     "positive": {
       "deep": "#18544F",
@@ -93,7 +106,10 @@
       "lightactive": "#1EC97F33",
       "lighthover": "#1EC97F29",
       "light": "#1EC97F1A",
-      "thin": "#1EC97F0A"
+      "thin": "#1EC97F0A",
+      "indicator": "#00BA5D",
+      "capsule": "#1EC97F1A",
+      "capsulehover": "#1EC97F29"
     }
   },
   "stroke": {
@@ -107,7 +123,8 @@
       "opaque-1": "#EDF0F7",
       "opaque-2": "#E4E9F2",
       "opaque-3": "#CCD4E3",
-      "opaque-4": "#A3B4CC"
+      "opaque-4": "#A3B4CC",
+      "ontint": "#D3DAEB3D"
     },
     "outstanding": {
       "base": "#0080FF",
@@ -242,7 +259,10 @@
     "gray-a60-8": "#2C385299",
     "gray-a75-8": "#2C3852BF",
     "gray-a80-9": "#172640CC",
-    "gray-a30-10": "#0015404D"
+    "gray-a30-10": "#0015404D",
+    "gray-75": "#546582",
+    "gray-a96-40": "#D8DEEBF5",
+    "gray-a24-3": "#D3DAEB3D"
   },
   "blue": {
     "blue-90": "#1D326C",
@@ -252,7 +272,10 @@
     "blue-a20-50": "#0088FF33",
     "blue-a16-50": "#0088FF29",
     "blue-a10-50": "#0088FF1A",
-    "blue-a04-50": "#0088FF0A"
+    "blue-a04-50": "#0088FF0A",
+    "blue-30": "#33B5FF",
+    "blue-a16-30": "#33B5FF29",
+    "blue-a24-30": "#33B5FF3D"
   },
   "red": {
     "red-90": "#7D2126",
@@ -262,7 +285,10 @@
     "red-a20-50": "#FF4A4A33",
     "red-a16-50": "#FF4A4A29",
     "red-a10-50": "#FF4A4A1A",
-    "red-a04-50": "#FF4A4A0A"
+    "red-a04-50": "#FF4A4A0A",
+    "red-30": "#FF7575",
+    "red-a16-30": "#FF757529",
+    "red-a24-30": "#FF75753D"
   },
   "yellow": {
     "yellow-90": "#8E671B",
@@ -272,7 +298,10 @@
     "yellow-a20-50": "#FEA00833",
     "yellow-a16-50": "#FEA00829",
     "yellow-a10-50": "#FEA0081A",
-    "yellow-a04-50": "#FEA0080A"
+    "yellow-a04-50": "#FEA0080A",
+    "yellow-30": "#FFCC66",
+    "yellow-a16-30": "#FFCC6629",
+    "yellow-a24-30": "#FFCC663D"
   },
   "green": {
     "green-90": "#18544F",
@@ -282,7 +311,10 @@
     "green-a20-50": "#1EC97F33",
     "green-a16-50": "#1EC97F29",
     "green-a10-50": "#1EC97F1A",
-    "green-a04-50": "#1EC97F0A"
+    "green-a04-50": "#1EC97F0A",
+    "green-30": "#4FE08E",
+    "green-a16-30": "#4FE08E29",
+    "green-a24-30": "#4FE08E3D"
   },
   "purple": {
     "purple-50": "#7E41FF",
