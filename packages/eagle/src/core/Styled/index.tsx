@@ -134,8 +134,7 @@ export const FormWrapper = styled.div`
 
 export const FormSectionTitle = styled.h4`
   padding: 25px 0 15px 0;
-  /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-  border-bottom: 1px solid #e1e5eb;
+  border-bottom: 1px solid var(--stroke-neutral-trans-1);
   margin-bottom: 16px;
 `;
 
@@ -158,16 +157,14 @@ export const FormField = styled.div`
 `;
 
 export const ErrorSpan = styled.span`
-  /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-  color: #e75a3a;
+  color: var(--text-colorful-serious);
   margin-right: 10px;
 `;
 
 export const Divider = styled.div`
   width: 100%;
   height: 1px;
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  background: rgba(213, 219, 227, 0.6);
+  background: var(--fill-neutral-trans-3);
   margin: 24px 0;
 `;
 
@@ -182,8 +179,7 @@ export const Dot = styled.span`
   display: inline-block;
   width: 4px;
   height: 4px;
-  /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-  background: #8e9aa9;
+  background: var(--text-neutral-quaternary);
   opacity: 0.4;
   border-radius: 50%;
   margin: 0 4px;
@@ -229,21 +225,15 @@ export const TagSpan = styled.span<{ color: TagColor }>`
       // TagColor variant name.
       // ast-grep-ignore: no-hardcoded-color-tsx
       case "red":
-        // No equivalent theme token.
-        // ast-grep-ignore: no-hardcoded-color-tsx
-        return "linear-gradient(262.79deg, #FA5F3C 0%, #FF9412 100%)";
+        return "var(--gradient-red-1)";
       // TagColor variant name.
       // ast-grep-ignore: no-hardcoded-color-tsx
       case "yellow":
-        // No equivalent theme token.
-        // ast-grep-ignore: no-hardcoded-color-tsx
-        return "linear-gradient(260.13deg, #FFA600 0%, #FFD900 100%)";
+        return "var(--gradient-yellow-1)";
       // TagColor variant name.
       // ast-grep-ignore: no-hardcoded-color-tsx
       case "blue":
-        // No equivalent theme token.
-        // ast-grep-ignore: no-hardcoded-color-tsx
-        return "linear-gradient(276.05deg, #0066FF 10.65%, #5CA8FF 89.35%)";
+        return "var(--gradient-blue-1)";
     }
   }};
   &:not(:first-child) {
@@ -262,13 +252,11 @@ export const FullView = styled.div`
 export const NameTag = styled.span`
   font-size: 90%;
   font-weight: bold;
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  background-color: rgba(240, 243, 247, 0.6);
+  background-color: var(--fill-neutral-trans-1);
   padding: 1px 4px 1px;
   margin-left: 2px;
   margin-right: 2px;
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  border: 1px solid rgba(213, 219, 227, 0.6);
+  border: 1px solid var(--stroke-neutral-trans-2);
   border-radius: 4px;
 `;
 
@@ -296,12 +284,10 @@ export const FormItemDiv = styled.div`
     margin-top: 4px;
     width: 100%;
     padding: 14px;
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    background: #f2f4f6;
+    background: var(--fill-neutral-opaque-1);
     font-size: 13px;
     line-height: 1.8;
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    color: #8e9aa9;
+    color: var(--text-neutral-tertiary);
   }
   .form-item-label {
     padding-right: 12px;
@@ -330,8 +316,7 @@ export const FormItemDiv = styled.div`
     }
   }
   .form-item-error {
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    color: #e75a3a;
+    color: var(--text-colorful-serious);
     height: 0;
     overflow: hidden;
   }
@@ -344,10 +329,8 @@ export const FormItemDiv = styled.div`
     .form-item-control.field-error .form-item-error {
       > input:not(.ant-input),
       :not(.ant-select) input {
-        /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-        border: 1px solid #e75a3a;
-        /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-        color: #e75a3a;
+        border: 1px solid var(--stroke-serious-base);
+        color: var(--text-colorful-serious);
       }
     }
   }
@@ -364,8 +347,7 @@ export const FieldTitle = styled.div`
   font-size: var(--field-title-font-size, 12px);
   font-weight: bold;
   padding-bottom: 6px;
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  border-bottom: 1px solid rgba(213, 219, 227, 0.6);
+  border-bottom: 1px solid var(--stroke-neutral-trans-2);
   margin-bottom: 16px;
 
   &:not(:first-of-type) {
@@ -403,8 +385,7 @@ export const ExpandArrow = styled.i`
 export const WarningAlert = css`
   &.ant-alert-warning {
     border: 0;
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    background: rgba(255, 187, 0, 0.1);
+    background: var(--fill-notice-light);
     border-radius: 6px;
   }
   &.ant-alert,
@@ -420,10 +401,9 @@ export const NoticeAlert = css`
   display: flex;
   flex-direction: row;
   padding: 7px 12px;
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  background: rgba(255, 187, 0, 0.1);
+  background: var(--fill-notice-light);
   border-radius: 6px;
-  color: var(--fill-notice-dark);
+  color: var(--text-colorful-noticedark);
   font-size: 12px;
   line-height: 18px;
   .icon-wrapper {
@@ -451,10 +431,9 @@ export const InfoAlert = css`
   display: flex;
   flex-direction: row;
   padding: 7px 12px;
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  background: rgba(0, 136, 255, 0.1);
+  background: var(--fill-outstanding-light);
   border-radius: 6px;
-  color: var(--fill-outstanding-dark);
+  color: var(--text-colorful-outstanding);
   font-size: 12px;
   line-height: 18px;
   .icon-wrapper {
@@ -486,8 +465,7 @@ export const OperationWraper = styled.div`
 `;
 
 export const TertiaryText = styled.div`
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  color: rgba(0, 21, 64, 0.3);
+  color: var(--text-neutral-quaternary);
 `;
 
 export const InputStyle = css`
@@ -526,8 +504,7 @@ export const InputStyle = css`
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      border-color: #0096ff;
+      border-color: var(--stroke-outstanding-base);
       box-shadow: var(--effect-outline-activeFocus);
       z-index: $input-hover-index;
     }
@@ -536,15 +513,12 @@ export const InputStyle = css`
   &.ant-input.error:not([disabled]),
   &.ant-picker.error:not([disabled]),
   &.ant-input-number.error:not([disabled]) {
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    border-color: #e75a3a;
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    color: #e75a3a;
+    border-color: var(--stroke-serious-base);
+    color: var(--text-colorful-serious);
 
     &:hover,
     &.__pseudo-states-hover {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-hover);
     }
 
@@ -552,8 +526,7 @@ export const InputStyle = css`
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-error);
     }
   }
@@ -563,8 +536,7 @@ export const InputStyle = css`
   &.ant-input-number[disabled],
   &.ant-input-number.ant-input-number-disabled {
     background: var(--fill-neutral-trans-3);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    color: rgba(0, 21, 64, 0.3);
+    color: var(--text-neutral-quaternary);
     border-color: var(--stroke-neutral-trans-3);
   }
 
@@ -607,24 +579,20 @@ export const InputStyle = css`
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      border-color: #0096ff;
+      border-color: var(--stroke-outstanding-base);
       box-shadow: var(--effect-outline-activeFocus);
     }
   }
 
   &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    border-color: #e75a3a;
+    border-color: var(--stroke-serious-base);
     > .ant-input {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      color: #e75a3a;
+      color: var(--text-colorful-serious);
     }
 
     &:hover,
     &.__pseudo-states-hover {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-hover);
     }
 
@@ -633,16 +601,14 @@ export const InputStyle = css`
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-error);
     }
   }
 
   &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
     background: var(--fill-neutral-trans-3);
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    color: rgba(0, 21, 64, 0.3);
+    color: var(--text-neutral-quaternary);
     border-color: var(--stroke-neutral-trans-3);
   }
 
@@ -677,8 +643,7 @@ export const InputStyle = css`
 
 export const KitInputStyle = css`
   &.input-tags {
-    /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-    border: 1px solid rgba(213, 219, 227, 0.6);
+    border: 1px solid var(--stroke-neutral-trans-2);
     border-radius: 4px;
   }
   &.input-tags {
@@ -690,8 +655,7 @@ export const KitInputStyle = css`
 
     &:hover {
       border-color: var(--stroke-outstanding-base);
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      box-shadow: 0 0 0px 2px rgba(#0080ff, 0.1);
+      box-shadow: var(--effect-outline-hover);
     }
 
     &.kit-input-suffix-wrapper {
@@ -711,13 +675,11 @@ export const KitInputStyle = css`
       top: 50%;
       transform: translateY(-50%);
       .anticon-close-circle {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        color: rgba(0, 0, 0, 0.25);
+        color: var(--text-neutral-quaternary);
         font-size: 12px;
         cursor: pointer;
         &:hover {
-          /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-          color: rgba(0, 0, 0, 0.45);
+          color: var(--text-neutral-tertiary);
         }
       }
     }
@@ -816,8 +778,7 @@ export const ContentWrapper = styled.div`
 export const Desc = styled.div`
   font-size: 14px;
   font-weight: 500;
-  /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-  color: #3e4652;
+  color: var(--text-neutral-primary);
   line-height: 18px;
 
   & + & {
@@ -849,8 +810,7 @@ export const radioStyle = css`
     font-size: 14px;
     font-weight: 500;
     line-height: 32px;
-    /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-    color: #3e4652;
+    color: var(--text-neutral-primary);
   }
 `;
 

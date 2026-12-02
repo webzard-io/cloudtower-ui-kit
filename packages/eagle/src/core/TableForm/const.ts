@@ -4,8 +4,7 @@ export const COLOR_MAP = {
   info: Color.text.colorful.outstanding,
   success: Color.text.colorful.positive,
   // No equivalent theme token.
-  // ast-grep-ignore: no-hardcoded-color-typescript
-  warning: "#FFA500",
+  warning: "var(--text-colorful-notice)",
   danger: Color.text.colorful.serious,
   error: Color.text.colorful.serious,
   normal: Color.text.neutral.tertiary,

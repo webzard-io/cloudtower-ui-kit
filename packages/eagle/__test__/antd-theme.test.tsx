@@ -32,9 +32,18 @@ it("maps Eagle tokens and preserves caller token and algorithm overrides", () =>
     "data-primary",
     "#1677ff",
   );
-  expect(screen.getByTestId("tokens")).toHaveAttribute("data-success", "#52c41a");
-  expect(screen.getByTestId("tokens")).toHaveAttribute("data-border", "#d9d9d9");
-  expect(screen.getByTestId("tokens")).toHaveAttribute("data-text", "rgba(0, 0, 0, 0.88)");
+  expect(screen.getByTestId("tokens")).toHaveAttribute(
+    "data-success",
+    "#52c41a",
+  );
+  expect(screen.getByTestId("tokens")).toHaveAttribute(
+    "data-border",
+    "#d9d9d9",
+  );
+  expect(screen.getByTestId("tokens")).toHaveAttribute(
+    "data-text",
+    "rgba(0, 0, 0, 0.88)",
+  );
   rerender(
     <ConfigProvider
       theme="dark"
@@ -54,9 +63,12 @@ it("maps Eagle tokens and preserves caller token and algorithm overrides", () =>
   );
   expect(screen.getByTestId("tokens")).toHaveAttribute(
     "data-background",
-    "#ffffff",
+    "#182230",
   );
-  expect(screen.getByTestId("tokens")).toHaveAttribute("data-border", "#654321");
+  expect(screen.getByTestId("tokens")).toHaveAttribute(
+    "data-border",
+    "#654321",
+  );
 });
 
 it("preserves the Ant Design 5 dark algorithm when Eagle theme is omitted", () => {

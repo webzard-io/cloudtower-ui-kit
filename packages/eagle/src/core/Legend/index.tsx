@@ -49,27 +49,27 @@ const LegendStyle = css`
     }
     &.eagle-legend-blue {
       .#{$prefix}-icon {
-        background-color: var(--fill-outstanding-base);
+        background-color: var(--fill-outstanding-indicator);
       }
     }
     &.eagle-legend-red {
       .#{$prefix}-icon {
-        background-color: var(--fill-serious-base);
+        background-color: var(--fill-serious-indicator);
       }
     }
     &.eagle-legend-yellow {
       .#{$prefix}-icon {
-        background-color: var(--fill-notice-base);
+        background-color: var(--fill-notice-indicator);
       }
     }
     &.eagle-legend-green {
       .#{$prefix}-icon {
-        background-color: var(--fill-positive-base);
+        background-color: var(--fill-positive-indicator);
       }
     }
     &.eagle-legend-gray {
       .#{$prefix}-icon:not(.ui-kit-status-legend-icon-loading) {
-        background-color: var(--gray-gray-70);
+        background-color: var(--fill-neutral-indicator);
       }
     }
     &.eagle-legend-purple {

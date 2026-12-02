@@ -55,7 +55,7 @@ exports[`table form render > default data is undefined 1`] = `
         background-color: var(--fill-neutral-trans-1);
       }
       &.isDragging {
-        background-color: rgba(0, 136, 255, 0.1);
+        background-color: var(--fill-outstanding-light);
       }
     }
     .eagle-table-form-cell {
@@ -219,10 +219,10 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-form-item-has-error {
     .ant-input {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
     .ant-input-password {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
   }
 
@@ -286,7 +286,7 @@ exports[`table form render > default data is undefined 1`] = `
     color: var(--text-colorful-outstanding);
   }
   &.warning {
-    color: #ffa500;
+    color: var(--text-colorful-notice);
   }
   &.success {
     color: var(--text-colorful-positive);
@@ -356,10 +356,10 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-form-item-has-error {
     .ant-input {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
     .ant-input-password {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
   }
 
@@ -445,7 +445,7 @@ exports[`table form render > default data is undefined 1`] = `
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #0096ff;
+      border-color: var(--stroke-outstanding-base);
       box-shadow: var(--effect-outline-activeFocus);
       z-index: $input-hover-index;
     }
@@ -454,12 +454,12 @@ exports[`table form render > default data is undefined 1`] = `
   &.ant-input.error:not([disabled]),
   &.ant-picker.error:not([disabled]),
   &.ant-input-number.error:not([disabled]) {
-    border-color: #e75a3a;
-    color: #e75a3a;
+    border-color: var(--stroke-serious-base);
+    color: var(--text-colorful-serious);
 
     &:hover,
     &.__pseudo-states-hover {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-hover);
     }
 
@@ -467,7 +467,7 @@ exports[`table form render > default data is undefined 1`] = `
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-error);
     }
   }
@@ -477,7 +477,7 @@ exports[`table form render > default data is undefined 1`] = `
   &.ant-input-number[disabled],
   &.ant-input-number.ant-input-number-disabled {
     background: var(--fill-neutral-trans-3);
-    color: rgba(0, 21, 64, 0.3);
+    color: var(--text-neutral-quaternary);
     border-color: var(--stroke-neutral-trans-3);
   }
 
@@ -520,20 +520,20 @@ exports[`table form render > default data is undefined 1`] = `
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #0096ff;
+      border-color: var(--stroke-outstanding-base);
       box-shadow: var(--effect-outline-activeFocus);
     }
   }
 
   &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-    border-color: #e75a3a;
+    border-color: var(--stroke-serious-base);
     > .ant-input {
-      color: #e75a3a;
+      color: var(--text-colorful-serious);
     }
 
     &:hover,
     &.__pseudo-states-hover {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-hover);
     }
 
@@ -542,14 +542,14 @@ exports[`table form render > default data is undefined 1`] = `
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-error);
     }
   }
 
   &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
     background: var(--fill-neutral-trans-3);
-    color: rgba(0, 21, 64, 0.3);
+    color: var(--text-neutral-quaternary);
     border-color: var(--stroke-neutral-trans-3);
   }
 
@@ -647,10 +647,10 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-form-item-has-error {
     .ant-input {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
     .ant-input-password {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
   }
 
@@ -736,7 +736,7 @@ exports[`table form render > default data is undefined 1`] = `
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #0096ff;
+      border-color: var(--stroke-outstanding-base);
       box-shadow: var(--effect-outline-activeFocus);
       z-index: $input-hover-index;
     }
@@ -745,12 +745,12 @@ exports[`table form render > default data is undefined 1`] = `
   &.ant-input.error:not([disabled]),
   &.ant-picker.error:not([disabled]),
   &.ant-input-number.error:not([disabled]) {
-    border-color: #e75a3a;
-    color: #e75a3a;
+    border-color: var(--stroke-serious-base);
+    color: var(--text-colorful-serious);
 
     &:hover,
     &.__pseudo-states-hover {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-hover);
     }
 
@@ -758,7 +758,7 @@ exports[`table form render > default data is undefined 1`] = `
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-error);
     }
   }
@@ -768,7 +768,7 @@ exports[`table form render > default data is undefined 1`] = `
   &.ant-input-number[disabled],
   &.ant-input-number.ant-input-number-disabled {
     background: var(--fill-neutral-trans-3);
-    color: rgba(0, 21, 64, 0.3);
+    color: var(--text-neutral-quaternary);
     border-color: var(--stroke-neutral-trans-3);
   }
 
@@ -811,20 +811,20 @@ exports[`table form render > default data is undefined 1`] = `
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #0096ff;
+      border-color: var(--stroke-outstanding-base);
       box-shadow: var(--effect-outline-activeFocus);
     }
   }
 
   &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-    border-color: #e75a3a;
+    border-color: var(--stroke-serious-base);
     > .ant-input {
-      color: #e75a3a;
+      color: var(--text-colorful-serious);
     }
 
     &:hover,
     &.__pseudo-states-hover {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-hover);
     }
 
@@ -833,14 +833,14 @@ exports[`table form render > default data is undefined 1`] = `
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-error);
     }
   }
 
   &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
     background: var(--fill-neutral-trans-3);
-    color: rgba(0, 21, 64, 0.3);
+    color: var(--text-neutral-quaternary);
     border-color: var(--stroke-neutral-trans-3);
   }
 
@@ -938,10 +938,10 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-form-item-has-error {
     .ant-input {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
     .ant-input-password {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
   }
 
@@ -1027,7 +1027,7 @@ exports[`table form render > default data is undefined 1`] = `
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #0096ff;
+      border-color: var(--stroke-outstanding-base);
       box-shadow: var(--effect-outline-activeFocus);
       z-index: $input-hover-index;
     }
@@ -1036,12 +1036,12 @@ exports[`table form render > default data is undefined 1`] = `
   &.ant-input.error:not([disabled]),
   &.ant-picker.error:not([disabled]),
   &.ant-input-number.error:not([disabled]) {
-    border-color: #e75a3a;
-    color: #e75a3a;
+    border-color: var(--stroke-serious-base);
+    color: var(--text-colorful-serious);
 
     &:hover,
     &.__pseudo-states-hover {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-hover);
     }
 
@@ -1049,7 +1049,7 @@ exports[`table form render > default data is undefined 1`] = `
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-error);
     }
   }
@@ -1059,7 +1059,7 @@ exports[`table form render > default data is undefined 1`] = `
   &.ant-input-number[disabled],
   &.ant-input-number.ant-input-number-disabled {
     background: var(--fill-neutral-trans-3);
-    color: rgba(0, 21, 64, 0.3);
+    color: var(--text-neutral-quaternary);
     border-color: var(--stroke-neutral-trans-3);
   }
 
@@ -1102,20 +1102,20 @@ exports[`table form render > default data is undefined 1`] = `
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #0096ff;
+      border-color: var(--stroke-outstanding-base);
       box-shadow: var(--effect-outline-activeFocus);
     }
   }
 
   &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-    border-color: #e75a3a;
+    border-color: var(--stroke-serious-base);
     > .ant-input {
-      color: #e75a3a;
+      color: var(--text-colorful-serious);
     }
 
     &:hover,
     &.__pseudo-states-hover {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-hover);
     }
 
@@ -1124,14 +1124,14 @@ exports[`table form render > default data is undefined 1`] = `
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: #e75a3a;
+      border-color: var(--stroke-serious-base);
       box-shadow: var(--effect-outline-error);
     }
   }
 
   &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
     background: var(--fill-neutral-trans-3);
-    color: rgba(0, 21, 64, 0.3);
+    color: var(--text-neutral-quaternary);
     border-color: var(--stroke-neutral-trans-3);
   }
 
@@ -1260,10 +1260,10 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-form-item-has-error {
     .ant-input {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
     .ant-input-password {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
   }
 
@@ -1389,10 +1389,10 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-form-item-has-error {
     .ant-input {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
     .ant-input-password {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
   }
 
@@ -1521,10 +1521,10 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-form-item-has-error {
     .ant-input {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
     .ant-input-password {
-      border-color: #ff4d4f !important;
+      border-color: var(--stroke-serious-base) !important;
     }
   }
 

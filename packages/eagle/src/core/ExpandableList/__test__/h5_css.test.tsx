@@ -77,7 +77,8 @@ describe("ExpandableList h5_css", () => {
                 >
                   <path
                     d=M3.05,6.159a.5.5,0,11.707-.707L8,9.695l4.243-4.243a.5.5,0,11.707.707l-3.89,3.89c-.349.348-.537.527-.751.597a1,1,0,01-.618,0c-.214-.07-.402-.249-.752-.598L3.05,6.159z
-                    fill=var(--text-neutral-tertiary,,rgba(44,,56,,82,,0.6))
+                    fill=#2C3852
+                    fill-opacity=0.6
                   />
                 </svg>
               </div>
@@ -90,7 +91,7 @@ describe("ExpandableList h5_css", () => {
           width: 24px;
           border-radius: 20px;
           color: var(--text-colorful-outstanding);
-          background: rgba(0, 136, 255, 0.1);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -175,7 +176,8 @@ describe("ExpandableList h5_css", () => {
                 >
                   <path
                     d=M3.05,6.159a.5.5,0,11.707-.707L8,9.695l4.243-4.243a.5.5,0,11.707.707l-3.89,3.89c-.349.348-.537.527-.751.597a1,1,0,01-.618,0c-.214-.07-.402-.249-.752-.598L3.05,6.159z
-                    fill=var(--text-neutral-tertiary,,rgba(44,,56,,82,,0.6))
+                    fill=#2C3852
+                    fill-opacity=0.6
                   />
                 </svg>
               </div>
@@ -188,7 +190,7 @@ describe("ExpandableList h5_css", () => {
           width: 24px;
           border-radius: 20px;
           color: var(--text-colorful-outstanding);
-          background: rgba(0, 136, 255, 0.1);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -286,7 +288,8 @@ describe("ExpandableList h5_css", () => {
                 >
                   <path
                     d=M3.05,6.159a.5.5,0,11.707-.707L8,9.695l4.243-4.243a.5.5,0,11.707.707l-3.89,3.89c-.349.348-.537.527-.751.597a1,1,0,01-.618,0c-.214-.07-.402-.249-.752-.598L3.05,6.159z
-                    fill=var(--text-neutral-tertiary,,rgba(44,,56,,82,,0.6))
+                    fill=#2C3852
+                    fill-opacity=0.6
                   />
                 </svg>
               </div>
@@ -299,7 +302,7 @@ describe("ExpandableList h5_css", () => {
           width: 24px;
           border-radius: 20px;
           color: var(--text-colorful-outstanding);
-          background: rgba(0, 136, 255, 0.1);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -387,7 +390,7 @@ describe("ExpandableList h5_css", () => {
           width: 24px;
           border-radius: 20px;
           color: var(--text-colorful-outstanding);
-          background: rgba(0, 136, 255, 0.1);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -464,7 +467,7 @@ describe("ExpandableList h5_css", () => {
           width: 24px;
           border-radius: 20px;
           color: var(--text-colorful-outstanding);
-          background: rgba(0, 136, 255, 0.1);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;

@@ -143,8 +143,7 @@ export const tableStyleCover = css`
       .ant-table-cell-fix-left-last::after {
         box-shadow: none;
         width: 1px;
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        background: rgba(213, 219, 227, 0.6);
+        background: var(--fill-neutral-trans-3);
       }
     }
 
@@ -152,8 +151,7 @@ export const tableStyleCover = css`
       .ant-table-cell-fix-right-first::after {
         box-shadow: none;
         width: 1px;
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        background: rgba(213, 219, 227, 0.6);
+        background: var(--fill-neutral-trans-3);
       }
     }
 
@@ -162,7 +160,7 @@ export const tableStyleCover = css`
       .ant-table-row {
         td {
           border-top: 1px solid var(--stroke-neutral-trans-2);
-          border-bottom: 1px solid var(--stroke-neutral-white);
+          border-bottom: 1px solid transparent;
           height: 40px;
           vertical-align: middle;
           transition: background 0ms;
@@ -184,8 +182,7 @@ export const tableStyleCover = css`
             white-space: nowrap;
 
             &:hover {
-              /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-              color: #0096ff;
+              color: var(--text-colorful-outstanding);
             }
 
             > span {
@@ -210,7 +207,7 @@ export const tableStyleCover = css`
           }
           td {
             background: var(--fill-neutral-trans-2);
-            border-color: transparent transparent var(--stroke-neutral-white);
+            border-color: transparent transparent var(--fill-neutral-white);
 
             &:first-child {
               border-radius: 8px 0 0 8px;
@@ -268,16 +265,14 @@ export const tableStyleCover = css`
         }
 
         &.active-row {
-          /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-          box-shadow: inset 0px 0px 0 2px rgba(0, 136, 255, 0.1);
+          box-shadow: inset 0px 0px 0 2px var(--fill-outstanding-light);
           border-radius: 8px;
 
           & + tr td {
-            border-top-color: var(--stroke-neutral-white);
+            border-top-color: var(--fill-neutral-white);
           }
           td {
-            /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-            background: rgba(0, 136, 255, 0.1);
+            background: var(--fill-outstanding-light);
             border-bottom-color: transparent;
             border-top-color: transparent;
 
@@ -288,8 +283,7 @@ export const tableStyleCover = css`
               border-radius: 0 8px 8px 0;
             }
             &:hover {
-              /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-              background: rgba(0, 136, 255, 0.1);
+              background: var(--fill-outstanding-light);
             }
           }
         }

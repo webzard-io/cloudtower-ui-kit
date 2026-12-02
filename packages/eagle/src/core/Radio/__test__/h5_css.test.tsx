@@ -521,7 +521,7 @@ describe("Radio h5_css", () => {
         }
 
         &.ant-radio-button-wrapper-checked {
-          background: rgba(0, 136, 255, 0.1);
+          background: var(--fill-outstanding-light);
         }
 
         &.ant-radio-button-wrapper-disabled {
@@ -638,7 +638,7 @@ describe("Radio h5_css", () => {
         }
 
         &.ant-radio-button-wrapper-checked {
-          background: rgba(0, 136, 255, 0.1);
+          background: var(--fill-outstanding-light);
         }
 
         &.ant-radio-button-wrapper-disabled {
@@ -754,7 +754,7 @@ describe("Radio h5_css", () => {
         }
 
         &.ant-radio-button-wrapper-checked {
-          background: rgba(0, 136, 255, 0.1);
+          background: var(--fill-outstanding-light);
         }
 
         &.ant-radio-button-wrapper-disabled {

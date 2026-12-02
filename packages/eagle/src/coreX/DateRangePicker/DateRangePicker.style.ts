@@ -89,8 +89,8 @@ const CalendarMonthWrapper = styled.div`
         z-index: 2;
 
         &.pinned {
-          /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-          box-shadow: 0px 4px 12px rgba(225, 230, 241, 0.4),
+          box-shadow:
+            var(--effect-shadow-listItem-selected),
             inset 0px -1px 0px var(--stroke-neutral-trans-1);
         }
       }
@@ -109,10 +109,8 @@ const CalendarMonthWrapper = styled.div`
           justify-content: center;
 
           &.highlight {
-            /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-            border-color: #e6f4ff;
-            /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-            background: #e6f4ff;
+            border-color: var(--stroke-outstanding-light);
+            background: var(--fill-outstanding-light);
 
             &.first-highlight {
               position: relative;
@@ -125,8 +123,7 @@ const CalendarMonthWrapper = styled.div`
                 top: 0;
                 width: calc(50% + 20px);
                 height: 100%;
-                /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-                background: #e6f4ff;
+                background: var(--fill-outstanding-light);
                 border-top-left-radius: 50%;
                 border-bottom-left-radius: 50%;
               }
@@ -143,8 +140,7 @@ const CalendarMonthWrapper = styled.div`
                 top: 0;
                 width: calc(50% + 20px);
                 height: 100%;
-                /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-                background: #e6f4ff;
+                background: var(--fill-outstanding-light);
                 border-top-right-radius: 50%;
                 border-bottom-right-radius: 50%;
               }
@@ -187,13 +183,11 @@ const CalendarMonthWrapper = styled.div`
 
             &.today {
               color: var(--text-colorful-outstanding);
-              /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-              border-color: rgba(0, 136, 255, 0.16);
+              border-color: var(--stroke-outstanding-light);
             }
 
             &.highlight {
-              /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-              border-color: #e6f4ff;
+              border-color: var(--stroke-outstanding-light);
             }
 
             &:hover {
@@ -270,8 +264,7 @@ const InputTimeWrapper = styled.div`
       color: var(--text-neutral-primary);
 
       &::placeholder {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        color: rgba(0, 21, 64, 0.3);
+        color: var(--text-neutral-quaternary);
       }
 
       &:disabled {
@@ -287,8 +280,7 @@ const InputTimeWrapper = styled.div`
 
     .connect-symbol {
       margin: 0 2px;
-      /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-      color: rgba(0, 21, 64, 0.3);
+      color: var(--text-neutral-quaternary);
 
       &.inputted {
         color: var(--text-neutral-primary);
@@ -321,8 +313,7 @@ const AbsoluteTimeWrapper = styled.div`
 
 const AbsoluteTimeSectionWrapper = styled.div`
   padding: 8px 12px;
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-  box-shadow: inset 0px 1px 0px rgba(211, 218, 235, 0.3);
+  box-shadow: inset 0px 1px 0px var(--stroke-neutral-trans-1);
 
   .time-input-main {
     display: flex;
@@ -402,8 +393,7 @@ const RelativeTimeWrapper = styled.div`
       cursor: pointer;
 
       &:hover {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        background: rgba(0, 136, 255, 0.16);
+        background: var(--fill-outstanding-lighthover);
         color: var(--text-colorful-outstanding);
       }
 
@@ -423,8 +413,7 @@ const RelativeTimeWrapper = styled.div`
 
       &.disabled {
         background: var(--fill-neutral-trans-1);
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        color: rgba(0, 21, 64, 0.3);
+        color: var(--text-neutral-quaternary);
         cursor: not-allowed;
       }
 
@@ -505,8 +494,7 @@ const DateRangePickerWrapper = styled.div`
       color: var(--text-neutral-primary);
 
       .concat-symbol-block {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        color: rgba(0, 21, 64, 0.3);
+        color: var(--text-neutral-quaternary);
       }
 
       input {
@@ -519,8 +507,7 @@ const DateRangePickerWrapper = styled.div`
         text-align: center;
 
         &::placeholder {
-          /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           text-align: center;
         }
 
@@ -604,8 +591,7 @@ const DateRangePickerHistory = styled.div`
       cursor: pointer;
 
       &:hover {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        background: rgba(0, 136, 255, 0.16);
+        background: var(--fill-outstanding-lighthover);
         color: var(--text-colorful-outstanding);
       }
 

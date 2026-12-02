@@ -17,11 +17,10 @@ export const LoadingLine1 = css`
   left: 9.33px;
   top: 40.5px;
 
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
   background: linear-gradient(
     180deg,
     var(--fill-outstanding-base) 0%,
-    rgba(0, 128, 255, 0.16) 100%
+    var(--fill-outstanding-lighthover) 100%
   );
   border-radius: 5px;
   transform: rotate(-128deg);
@@ -37,11 +36,10 @@ export const LoadingLine2 = css`
   left: 40.8px;
   top: 8.4px;
 
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
   background: linear-gradient(
     180deg,
     var(--fill-outstanding-base) 0%,
-    rgba(0, 128, 255, 0.16) 100%
+    var(--fill-outstanding-lighthover) 100%
   );
   border-radius: 5px;
   transform: rotate(-8deg);
@@ -56,11 +54,10 @@ export const LoadingLine3 = css`
   left: 52.9px;
   top: 51.8px;
 
-  /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
   background: linear-gradient(
     180deg,
     var(--fill-outstanding-base) 0%,
-    rgba(0, 128, 255, 0.16) 100%
+    var(--fill-outstanding-lighthover) 100%
   );
   border-radius: 5px;
   transform: rotate(112deg);
