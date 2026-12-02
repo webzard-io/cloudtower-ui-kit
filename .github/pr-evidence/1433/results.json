@@ -1,0 +1,106 @@
+{
+  "checks": [
+    {
+      "surface": "rgb(255, 255, 255)",
+      "input": "E2E-demo-1433",
+      "case": "standalone-light",
+      "passed": true
+    },
+    {
+      "surface": "rgb(24, 34, 48)",
+      "menu": "rgb(24, 34, 48)",
+      "wave": "#0f6cdd",
+      "case": "standalone-dark",
+      "passed": true
+    },
+    {
+      "case": "island-dark-isolation",
+      "passed": true,
+      "host": {
+        "card": {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(0, 18, 46)",
+          "border": "rgba(225, 230, 241, 0.6)"
+        },
+        "button": {
+          "background": "rgb(0, 128, 255)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(0, 128, 255)"
+        },
+        "input": {
+          "background": "rgb(255, 255, 255)",
+          "color": "rgb(0, 18, 46)",
+          "border": "rgb(228, 233, 242)"
+        }
+      },
+      "subject": {
+        "background": "rgb(24, 34, 48)",
+        "color": "rgb(247, 250, 255)",
+        "border": "rgba(166, 188, 218, 0.12)"
+      },
+      "primary": {
+        "background": "rgb(15, 108, 221)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(15, 108, 221)"
+      },
+      "wave": "#0f6cdd"
+    },
+    {
+      "case": "island-dark-dropdown",
+      "passed": true,
+      "container": "island-popup",
+      "containerParent": "BODY",
+      "background": "rgb(24, 34, 48)"
+    },
+    {
+      "case": "island-dark-modal",
+      "passed": true,
+      "container": "island-popup",
+      "containerParent": "BODY",
+      "background": "rgb(24, 34, 48)",
+      "text": "确认演示操作请确认当前选择的资源与所属区域。区域：华北区域资源名称：E2E-demo-1433取 消确 认"
+    },
+    {
+      "case": "island-dark-tooltip",
+      "passed": true,
+      "container": "island-popup",
+      "containerParent": "BODY",
+      "background": "rgb(67, 67, 67)",
+      "opacity": "1"
+    },
+    {
+      "case": "island-light-roundtrip",
+      "passed": true,
+      "hostUnchanged": true,
+      "surface": "rgb(255, 255, 255)",
+      "input": "E2E-demo-1433",
+      "region": "华北区域",
+      "switch": "true",
+      "menu": "资源管理",
+      "disabledButton": true,
+      "disabledInput": true
+    },
+    {
+      "case": "default-light-without-theme-attribute",
+      "passed": true,
+      "before": "rgb(255, 255, 255)",
+      "after": "rgb(255, 255, 255)"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 1360,
+    "height": 1000
+  },
+  "theme": "light",
+  "sourcePR": "https://github.com/webzard-io/cloudtower-ui-kit/pull/1433",
+  "sourceCommit": "ddbe3da7239032b08e1edaa031a8c83e894962e2",
+  "testedAt": "2026-12-02 Asia/Shanghai",
+  "fixturePR": "https://github.com/webzard-io/cloudtower-ui-kit/pull/1421",
+  "fixtureCommit": "31b910e58bf7304898fdec6bb26535ee9f28d9b2",
+  "fixtureScope": "Native Antd 4.5.0 + PR #1421 tokens/mapping + PR #1433 compiler + existing SRE Island prefix contract; temporary demo, not the live SRE application or design palette acceptance.",
+  "console": {
+    "errors": 0,
+    "warnings": 0
+  }
+}
