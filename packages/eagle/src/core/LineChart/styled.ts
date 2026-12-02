@@ -87,8 +87,7 @@ export const LegendItemsStyle = css`
     opacity: 0.3;
 
     &:not(.hoverering-self) .color-block {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      background: #b4beca !important;
+      background: var(--fill-neutral-opaque-5) !important;
       border-radius: 2px;
     }
   }
@@ -120,8 +119,7 @@ export const LegendItemsStyleDropdown = css`
     opacity: 0.3;
 
     &:not(.hoverering-self) .color-block {
-      /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-      background: #b4beca !important;
+      background: var(--fill-neutral-opaque-5) !important;
       border-radius: 2px;
     }
   }
@@ -222,7 +220,7 @@ export const ThresholdTooltipOverlay = styled.div`
 
 export const TooltipWrapper = styled.div`
   min-width: 200px;
-  background-color: var(--fill-neutral-trans-8);
+  background-color: var(--fill-neutral-tooltip);
   border-radius: 4px;
   box-shadow: var(--effect-shadow-tooltip);
   padding: 8px;

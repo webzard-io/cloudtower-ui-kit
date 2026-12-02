@@ -55,23 +55,19 @@ const TokenStyle = css`
     }
     &.ant-tag-blue {
       color: var(--text-colorful-outstanding);
-      /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-      background-color: rgba(0, 136, 255, 0.1);
+      background-color: var(--fill-outstanding-light);
     }
     &.ant-tag-red {
       color: var(--text-colorful-serious);
-      /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-      background-color: rgba(255, 74, 74, 0.1);
+      background-color: var(--fill-serious-light);
     }
     &.ant-tag-yellow {
-      color: var(--fill-notice-dark);
-      /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-      background-color: rgba(255, 187, 0, 0.1);
+      color: var(--text-colorful-noticedark);
+      background-color: var(--fill-notice-light);
     }
     &.ant-tag-green {
-      color: var(--fill-positive-dark);
-      /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-      background-color: rgba(30, 201, 127, 0.1);
+      color: var(--text-colorful-positivedark);
+      background-color: var(--fill-positive-light);
     }
     &.ant-tag-gray {
       color: var(--text-neutral-super);

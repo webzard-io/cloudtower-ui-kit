@@ -16,8 +16,7 @@ const TableLoadingStyle = css`
     > * {
       height: 16px;
       margin: 4px;
-      /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-      background: rgba(204, 212, 227, 0.18);
+      background: var(--stroke-neutral-trans-1);
       border-radius: 2px;
     }
     .checkbox-loading {
