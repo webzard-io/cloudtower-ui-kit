@@ -21,6 +21,7 @@
     "test": "vitest",
     "test:ci": "vitest run --silent",
     "test:browser:install": "playwright install --with-deps chromium",
+    "test:antd-theme": "vitest run --config vitest.antd-theme.config.ts",
     "coverage": "vitest run --coverage",
     "typings": "tsc --emitDeclarationOnly && tsc-alias",
     "storybook": "storybook dev -p 6006",

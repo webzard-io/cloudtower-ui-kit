@@ -36,7 +36,14 @@ jobs:
         run: yarn build
       - name: Bundlewatch
         run: yarn bundlewatch
-      - name: Install test browser
-        run: yarn workspace @cloudtower/eagle test:browser:install
       - name: Test
         run: yarn test:ci
+      - name: Cache test browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('yarn.lock') }}
+      - name: Install test browser
+        run: yarn workspace @cloudtower/eagle test:browser:install
+      - name: Ant Design theme browser test
+        run: yarn workspace @cloudtower/eagle test:antd-theme
