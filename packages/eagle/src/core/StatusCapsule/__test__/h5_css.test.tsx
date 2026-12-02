@@ -45,53 +45,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -136,53 +136,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -227,53 +227,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -318,53 +318,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -409,53 +409,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -522,53 +522,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -618,53 +618,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -714,53 +714,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -810,53 +810,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -906,53 +906,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -1023,53 +1023,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -1119,53 +1119,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -1215,53 +1215,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -1311,53 +1311,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -1407,53 +1407,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -1524,53 +1524,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -1674,53 +1674,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -1824,53 +1824,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -1974,53 +1974,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -2124,53 +2124,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -2295,53 +2295,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -2445,53 +2445,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }
@@ -2595,53 +2595,53 @@ describe("StatusCapsule h5_css", () => {
             color: var(--text-neutral-tertiary);
           }
           &.ant-tag-blue {
-            background-color: var(--fill-outstanding-light);
+            background-color: var(--fill-outstanding-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-outstanding-base);
+              background-color: var(--fill-outstanding-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(0, 136, 255, 0.16);
+              background-color: var(--fill-outstanding-capsulehover);
             }
           }
           &.ant-tag-red {
-            background-color: var(--fill-serious-light);
+            background-color: var(--fill-serious-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-serious-base);
+              background-color: var(--fill-serious-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 74, 74, 0.16);
+              background-color: var(--fill-serious-capsulehover);
             }
           }
           &.ant-tag-yellow {
-            background-color: var(--fill-notice-light);
+            background-color: var(--fill-notice-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-notice-base);
+              background-color: var(--fill-notice-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(255, 187, 0, 0.16);
+              background-color: var(--fill-notice-capsulehover);
             }
           }
           &.ant-tag-green {
-            background-color: var(--fill-positive-light);
+            background-color: var(--fill-positive-capsule);
             .#{$prefix}-icon {
-              background-color: var(--fill-positive-base);
+              background-color: var(--fill-positive-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: rgba(30, 201, 127, 0.16);
+              background-color: var(--fill-positive-capsulehover);
             }
           }
           &.ant-tag-gray {
-            background-color: var(--fill-neutral-trans-2);
+            background-color: var(--fill-neutral-capsule);
             .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-              background-color: var(--gray-gray-70);
+              background-color: var(--fill-neutral-indicator);
             }
             &.tag-hover:hover,
             &.__pseudo-states-hover {
-              background-color: var(--fill-neutral-trans-3);
+              background-color: var(--fill-neutral-capsulehover);
             }
           }
         }

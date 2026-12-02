@@ -97,14 +97,12 @@ const OptionWrapperStyle = cx(
     }
 
     &.ant-select-item-option-active {
-      /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-      background: rgba(0, 136, 255, 0.16);
+      background: var(--fill-outstanding-lighthover);
       .timezone-title {
         color: var(--text-colorful-outstanding);
       }
       .timezone-tag {
-        /* stylelint-disable-next-line declaration-property-value-disallowed-list -- No equivalent theme token. */
-        background: rgba(0, 136, 255, 0.1);
+        background: var(--fill-outstanding-light);
         color: var(--text-colorful-outstanding);
       }
     }

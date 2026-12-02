@@ -50,7 +50,7 @@ describe("Input h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
             z-index: $input-hover-index;
           }
@@ -59,12 +59,12 @@ describe("Input h5_css", () => {
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
         &.ant-input-number.error:not([disabled]) {
-          border-color: #e75a3a;
-          color: #e75a3a;
+          border-color: var(--stroke-serious-base);
+          color: var(--text-colorful-serious);
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -72,7 +72,7 @@ describe("Input h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
@@ -82,7 +82,7 @@ describe("Input h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -125,20 +125,20 @@ describe("Input h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
         &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-          border-color: #e75a3a;
+          border-color: var(--stroke-serious-base);
           > .ant-input {
-            color: #e75a3a;
+            color: var(--text-colorful-serious);
           }
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -147,14 +147,14 @@ describe("Input h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -247,7 +247,7 @@ describe("Input h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
             z-index: $input-hover-index;
           }
@@ -256,12 +256,12 @@ describe("Input h5_css", () => {
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
         &.ant-input-number.error:not([disabled]) {
-          border-color: #e75a3a;
-          color: #e75a3a;
+          border-color: var(--stroke-serious-base);
+          color: var(--text-colorful-serious);
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -269,7 +269,7 @@ describe("Input h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
@@ -279,7 +279,7 @@ describe("Input h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -322,20 +322,20 @@ describe("Input h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
         &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-          border-color: #e75a3a;
+          border-color: var(--stroke-serious-base);
           > .ant-input {
-            color: #e75a3a;
+            color: var(--text-colorful-serious);
           }
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -344,14 +344,14 @@ describe("Input h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -444,7 +444,7 @@ describe("Input h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
             z-index: $input-hover-index;
           }
@@ -453,12 +453,12 @@ describe("Input h5_css", () => {
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
         &.ant-input-number.error:not([disabled]) {
-          border-color: #e75a3a;
-          color: #e75a3a;
+          border-color: var(--stroke-serious-base);
+          color: var(--text-colorful-serious);
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -466,7 +466,7 @@ describe("Input h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
@@ -476,7 +476,7 @@ describe("Input h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -519,20 +519,20 @@ describe("Input h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
         &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-          border-color: #e75a3a;
+          border-color: var(--stroke-serious-base);
           > .ant-input {
-            color: #e75a3a;
+            color: var(--text-colorful-serious);
           }
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -541,14 +541,14 @@ describe("Input h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 

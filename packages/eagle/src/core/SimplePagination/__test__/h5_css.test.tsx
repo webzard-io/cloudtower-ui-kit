@@ -126,7 +126,7 @@ describe("SimplePagination h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
             z-index: $input-hover-index;
           }
@@ -135,12 +135,12 @@ describe("SimplePagination h5_css", () => {
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
         &.ant-input-number.error:not([disabled]) {
-          border-color: #e75a3a;
-          color: #e75a3a;
+          border-color: var(--stroke-serious-base);
+          color: var(--text-colorful-serious);
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -148,7 +148,7 @@ describe("SimplePagination h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
@@ -158,7 +158,7 @@ describe("SimplePagination h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -201,20 +201,20 @@ describe("SimplePagination h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
         &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-          border-color: #e75a3a;
+          border-color: var(--stroke-serious-base);
           > .ant-input {
-            color: #e75a3a;
+            color: var(--text-colorful-serious);
           }
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -223,14 +223,14 @@ describe("SimplePagination h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -309,7 +309,7 @@ describe("SimplePagination h5_css", () => {
           &:active,
           &.ant-input-number-focused {
             &.ant-input-number {
-              border-color: #0096ff;
+              border-color: var(--stroke-outstanding-base);
               box-shadow: var(--effect-outline-activeFocus);
               z-index: $input-hover-index;
             }
@@ -318,7 +318,7 @@ describe("SimplePagination h5_css", () => {
             &:hover,
             &.ant-input-number-focused {
               &.ant-input-number {
-                border-color: #e75a3a;
+                border-color: var(--stroke-serious-base);
                 box-shadow: var(--effect-outline-error);
               }
             }
@@ -484,11 +484,11 @@ describe("SimplePagination h5_css", () => {
         &.ant-btn.ant-btn-ordinary,
         &.ant-btn.ant-btn-ordinary-onTint,
         &.ant-btn.ant-btn-quiet {
-          color: var(--color, #06101f);
+          color: var(--color, var(--text-neutral-primary));
           font-weight: var(--font-weight);
           background: var(--background-color, var(--fill-neutral-white));
           border-width: var(--border-width, 1px);
-          border-color: var(--border-color, #d9d9d9);
+          border-color: var(--border-color, var(--stroke-neutral-opaque-2));
 
           &[ant-click-animating-without-extra-node="true"]:after {
             display: none;
@@ -562,7 +562,7 @@ describe("SimplePagination h5_css", () => {
           --background-color-hover: var(--fill-outstanding-bright);
           --background-color-active: var(--fill-outstanding-dark);
           --background-color-focus: var(--fill-outstanding-base);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
         }
 
         &.ant-btn-primary.ant-btn-dangerous {
@@ -570,7 +570,7 @@ describe("SimplePagination h5_css", () => {
           --background-color-hover: var(--fill-serious-bright);
           --background-color-active: var(--fill-serious-dark);
           --background-color-focus: var(--fill-serious-bright);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-primary.btn-primary-orange {
@@ -585,29 +585,29 @@ describe("SimplePagination h5_css", () => {
           --font-weight: bold;
           --border-width: 0;
 
-          --background-color: #{rgba(0, 136, 255, 0.1)};
-          --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+          --background-color: var(--fill-outstanding-light);
+          --background-color-hover: var(--fill-outstanding-lighthover);
           --background-color-active: var(--fill-outstanding-lightactive);
-          --background-color-focus: #{rgba(0, 136, 255, 0.1)};
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --background-color-focus: var(--fill-outstanding-light);
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
         }
 
         &.ant-btn-secondary.ant-btn-dangerous {
           --color: var(--text-colorful-serious);
 
-          --background-color: #{rgba(255, 74, 74, 0.1)};
-          --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+          --background-color: var(--fill-serious-light);
+          --background-color-hover: var(--fill-serious-lighthover);
           --background-color-active: var(--fill-serious-lightactive);
-          --background-color-focus: #{rgba(255, 74, 74, 0.1)};
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --background-color-focus: var(--fill-serious-light);
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-secondary.btn-primary-orange {
           --color: var(--text-colorful-notice);
-          --background-color: #{rgba(255, 187, 0, 0.1)};
-          --background-color-hover: #{rgba(255, 187, 0, 0.16)};
-          --background-color-active: #{rgba(255, 187, 0, 0.2)};
-          --background-color-focus: #{rgba(255, 187, 0, 0.1)};
+          --background-color: var(--fill-notice-light);
+          --background-color-hover: var(--fill-notice-lighthover);
+          --background-color-active: var(--fill-notice-lightactive);
+          --background-color-focus: var(--fill-notice-light);
         }
 
         &.ant-btn-tertiary {
@@ -616,7 +616,7 @@ describe("SimplePagination h5_css", () => {
           --border-width: 0;
 
           --background-color: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: none;
 
@@ -626,7 +626,7 @@ describe("SimplePagination h5_css", () => {
             &:active,
             &.__pseudo-states-hover,
             &.__pseudo-states-active {
-              filter: drop-shadow(0px 2px 8px rgba(0, 136, 255, 0.1));
+              filter: drop-shadow(0px 2px 8px var(--fill-outstanding-light));
             }
           }
         }
@@ -635,7 +635,7 @@ describe("SimplePagination h5_css", () => {
           --color: var(--text-colorful-serious);
 
           --background-color: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
 
           &:not([disabled]),
           &:not(:focus) {
@@ -643,7 +643,7 @@ describe("SimplePagination h5_css", () => {
             &:active,
             &.__pseudo-states-hover,
             &.__pseudo-states-active {
-              filter: drop-shadow(0px 2px 8px rgba(255, 74, 74, 0.1));
+              filter: drop-shadow(0px 2px 8px var(--fill-serious-light));
             }
           }
         }
@@ -658,7 +658,7 @@ describe("SimplePagination h5_css", () => {
             &:active,
             &.__pseudo-states-hover,
             &.__pseudo-states-active {
-              filter: drop-shadow(0px 2px 8px rgba(255, 187, 0, 0.1));
+              filter: drop-shadow(0px 2px 8px var(--fill-notice-light));
             }
           }
         }
@@ -670,7 +670,7 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-neutral-opaque-2);
           --background-color-active: var(--fill-neutral-opaque-3);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: var(--effect-shadow-button-ordinary);
 
@@ -687,8 +687,8 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: #{linear-gradient(
                 0deg,
-                rgba(0, 136, 255, 0.16),
-                rgba(0, 136, 255, 0.16)
+                var(--fill-outstanding-lighthover),
+                var(--fill-outstanding-lighthover)
               ),
             var(--fill-neutral-white)};
           --background-color-active: #{linear-gradient(
@@ -697,7 +697,7 @@ describe("SimplePagination h5_css", () => {
                 var(--fill-outstanding-lightactive)
               ),
             var(--fill-neutral-white)};
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: var(--effect-shadow-button-ordinary);
         }
@@ -709,8 +709,8 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: #{linear-gradient(
                 0deg,
-                rgba(255, 74, 74, 0.16),
-                rgba(255, 74, 74, 0.16)
+                var(--fill-serious-lighthover),
+                var(--fill-serious-lighthover)
               ),
             var(--fill-neutral-white)};
           --background-color-active: #{linear-gradient(
@@ -719,7 +719,7 @@ describe("SimplePagination h5_css", () => {
                 var(--fill-serious-lightactive)
               ),
             var(--fill-neutral-white)};
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-ordinary-onTint {
@@ -729,7 +729,7 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-neutral-trans-3);
           --background-color-active: var(--fill-neutral-trans-4);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: none;
         }
@@ -739,9 +739,9 @@ describe("SimplePagination h5_css", () => {
           --border-color: var(--stroke-neutral-white);
 
           --background-color: var(--fill-neutral-white);
-          --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+          --background-color-hover: var(--fill-outstanding-lighthover);
           --background-color-active: var(--fill-outstanding-lightactive);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: none;
         }
@@ -749,9 +749,9 @@ describe("SimplePagination h5_css", () => {
         &.ant-btn-ordinary-onTint.ant-btn-dangerous {
           --color: var(--text-colorful-serious);
 
-          --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+          --background-color-hover: var(--fill-serious-lighthover);
           --background-color-active: var(--fill-serious-lightactive);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-quiet {
@@ -762,26 +762,26 @@ describe("SimplePagination h5_css", () => {
           --background-color-hover: var(--fill-neutral-trans-3);
           --background-color-active: var(--fill-neutral-trans-4);
           --background-color-focus: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
           box-shadow: none;
         }
 
         &.ant-btn-quiet.ant-btn-dangerous {
           --color: var(--text-colorful-serious);
 
-          --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+          --background-color-hover: var(--fill-serious-lighthover);
           --background-color-active: var(--fill-serious-lightactive);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-quiet.quiet-blue {
           --color: var(--text-colorful-outstanding);
 
           --background-color: transparent;
-          --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+          --background-color-hover: var(--fill-outstanding-lighthover);
           --background-color-active: var(--fill-outstanding-lightactive);
           --background-color-focus: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
         }
 
         .button-prefix-icon {
@@ -979,11 +979,11 @@ describe("SimplePagination h5_css", () => {
         &.ant-btn.ant-btn-ordinary,
         &.ant-btn.ant-btn-ordinary-onTint,
         &.ant-btn.ant-btn-quiet {
-          color: var(--color, #06101f);
+          color: var(--color, var(--text-neutral-primary));
           font-weight: var(--font-weight);
           background: var(--background-color, var(--fill-neutral-white));
           border-width: var(--border-width, 1px);
-          border-color: var(--border-color, #d9d9d9);
+          border-color: var(--border-color, var(--stroke-neutral-opaque-2));
 
           &[ant-click-animating-without-extra-node="true"]:after {
             display: none;
@@ -1057,7 +1057,7 @@ describe("SimplePagination h5_css", () => {
           --background-color-hover: var(--fill-outstanding-bright);
           --background-color-active: var(--fill-outstanding-dark);
           --background-color-focus: var(--fill-outstanding-base);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
         }
 
         &.ant-btn-primary.ant-btn-dangerous {
@@ -1065,7 +1065,7 @@ describe("SimplePagination h5_css", () => {
           --background-color-hover: var(--fill-serious-bright);
           --background-color-active: var(--fill-serious-dark);
           --background-color-focus: var(--fill-serious-bright);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-primary.btn-primary-orange {
@@ -1080,29 +1080,29 @@ describe("SimplePagination h5_css", () => {
           --font-weight: bold;
           --border-width: 0;
 
-          --background-color: #{rgba(0, 136, 255, 0.1)};
-          --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+          --background-color: var(--fill-outstanding-light);
+          --background-color-hover: var(--fill-outstanding-lighthover);
           --background-color-active: var(--fill-outstanding-lightactive);
-          --background-color-focus: #{rgba(0, 136, 255, 0.1)};
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --background-color-focus: var(--fill-outstanding-light);
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
         }
 
         &.ant-btn-secondary.ant-btn-dangerous {
           --color: var(--text-colorful-serious);
 
-          --background-color: #{rgba(255, 74, 74, 0.1)};
-          --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+          --background-color: var(--fill-serious-light);
+          --background-color-hover: var(--fill-serious-lighthover);
           --background-color-active: var(--fill-serious-lightactive);
-          --background-color-focus: #{rgba(255, 74, 74, 0.1)};
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --background-color-focus: var(--fill-serious-light);
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-secondary.btn-primary-orange {
           --color: var(--text-colorful-notice);
-          --background-color: #{rgba(255, 187, 0, 0.1)};
-          --background-color-hover: #{rgba(255, 187, 0, 0.16)};
-          --background-color-active: #{rgba(255, 187, 0, 0.2)};
-          --background-color-focus: #{rgba(255, 187, 0, 0.1)};
+          --background-color: var(--fill-notice-light);
+          --background-color-hover: var(--fill-notice-lighthover);
+          --background-color-active: var(--fill-notice-lightactive);
+          --background-color-focus: var(--fill-notice-light);
         }
 
         &.ant-btn-tertiary {
@@ -1111,7 +1111,7 @@ describe("SimplePagination h5_css", () => {
           --border-width: 0;
 
           --background-color: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: none;
 
@@ -1121,7 +1121,7 @@ describe("SimplePagination h5_css", () => {
             &:active,
             &.__pseudo-states-hover,
             &.__pseudo-states-active {
-              filter: drop-shadow(0px 2px 8px rgba(0, 136, 255, 0.1));
+              filter: drop-shadow(0px 2px 8px var(--fill-outstanding-light));
             }
           }
         }
@@ -1130,7 +1130,7 @@ describe("SimplePagination h5_css", () => {
           --color: var(--text-colorful-serious);
 
           --background-color: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
 
           &:not([disabled]),
           &:not(:focus) {
@@ -1138,7 +1138,7 @@ describe("SimplePagination h5_css", () => {
             &:active,
             &.__pseudo-states-hover,
             &.__pseudo-states-active {
-              filter: drop-shadow(0px 2px 8px rgba(255, 74, 74, 0.1));
+              filter: drop-shadow(0px 2px 8px var(--fill-serious-light));
             }
           }
         }
@@ -1153,7 +1153,7 @@ describe("SimplePagination h5_css", () => {
             &:active,
             &.__pseudo-states-hover,
             &.__pseudo-states-active {
-              filter: drop-shadow(0px 2px 8px rgba(255, 187, 0, 0.1));
+              filter: drop-shadow(0px 2px 8px var(--fill-notice-light));
             }
           }
         }
@@ -1165,7 +1165,7 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-neutral-opaque-2);
           --background-color-active: var(--fill-neutral-opaque-3);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: var(--effect-shadow-button-ordinary);
 
@@ -1182,8 +1182,8 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: #{linear-gradient(
                 0deg,
-                rgba(0, 136, 255, 0.16),
-                rgba(0, 136, 255, 0.16)
+                var(--fill-outstanding-lighthover),
+                var(--fill-outstanding-lighthover)
               ),
             var(--fill-neutral-white)};
           --background-color-active: #{linear-gradient(
@@ -1192,7 +1192,7 @@ describe("SimplePagination h5_css", () => {
                 var(--fill-outstanding-lightactive)
               ),
             var(--fill-neutral-white)};
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: var(--effect-shadow-button-ordinary);
         }
@@ -1204,8 +1204,8 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: #{linear-gradient(
                 0deg,
-                rgba(255, 74, 74, 0.16),
-                rgba(255, 74, 74, 0.16)
+                var(--fill-serious-lighthover),
+                var(--fill-serious-lighthover)
               ),
             var(--fill-neutral-white)};
           --background-color-active: #{linear-gradient(
@@ -1214,7 +1214,7 @@ describe("SimplePagination h5_css", () => {
                 var(--fill-serious-lightactive)
               ),
             var(--fill-neutral-white)};
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-ordinary-onTint {
@@ -1224,7 +1224,7 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-neutral-trans-3);
           --background-color-active: var(--fill-neutral-trans-4);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: none;
         }
@@ -1234,9 +1234,9 @@ describe("SimplePagination h5_css", () => {
           --border-color: var(--stroke-neutral-white);
 
           --background-color: var(--fill-neutral-white);
-          --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+          --background-color-hover: var(--fill-outstanding-lighthover);
           --background-color-active: var(--fill-outstanding-lightactive);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: none;
         }
@@ -1244,9 +1244,9 @@ describe("SimplePagination h5_css", () => {
         &.ant-btn-ordinary-onTint.ant-btn-dangerous {
           --color: var(--text-colorful-serious);
 
-          --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+          --background-color-hover: var(--fill-serious-lighthover);
           --background-color-active: var(--fill-serious-lightactive);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-quiet {
@@ -1257,26 +1257,26 @@ describe("SimplePagination h5_css", () => {
           --background-color-hover: var(--fill-neutral-trans-3);
           --background-color-active: var(--fill-neutral-trans-4);
           --background-color-focus: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
           box-shadow: none;
         }
 
         &.ant-btn-quiet.ant-btn-dangerous {
           --color: var(--text-colorful-serious);
 
-          --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+          --background-color-hover: var(--fill-serious-lighthover);
           --background-color-active: var(--fill-serious-lightactive);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-quiet.quiet-blue {
           --color: var(--text-colorful-outstanding);
 
           --background-color: transparent;
-          --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+          --background-color-hover: var(--fill-outstanding-lighthover);
           --background-color-active: var(--fill-outstanding-lightactive);
           --background-color-focus: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
         }
 
         .button-prefix-icon {
@@ -1384,7 +1384,7 @@ describe("SimplePagination h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
             z-index: $input-hover-index;
           }
@@ -1393,12 +1393,12 @@ describe("SimplePagination h5_css", () => {
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
         &.ant-input-number.error:not([disabled]) {
-          border-color: #e75a3a;
-          color: #e75a3a;
+          border-color: var(--stroke-serious-base);
+          color: var(--text-colorful-serious);
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -1406,7 +1406,7 @@ describe("SimplePagination h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
@@ -1416,7 +1416,7 @@ describe("SimplePagination h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -1459,20 +1459,20 @@ describe("SimplePagination h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
         &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-          border-color: #e75a3a;
+          border-color: var(--stroke-serious-base);
           > .ant-input {
-            color: #e75a3a;
+            color: var(--text-colorful-serious);
           }
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -1481,14 +1481,14 @@ describe("SimplePagination h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -1567,7 +1567,7 @@ describe("SimplePagination h5_css", () => {
           &:active,
           &.ant-input-number-focused {
             &.ant-input-number {
-              border-color: #0096ff;
+              border-color: var(--stroke-outstanding-base);
               box-shadow: var(--effect-outline-activeFocus);
               z-index: $input-hover-index;
             }
@@ -1576,7 +1576,7 @@ describe("SimplePagination h5_css", () => {
             &:hover,
             &.ant-input-number-focused {
               &.ant-input-number {
-                border-color: #e75a3a;
+                border-color: var(--stroke-serious-base);
                 box-shadow: var(--effect-outline-error);
               }
             }
@@ -1824,11 +1824,11 @@ describe("SimplePagination h5_css", () => {
         &.ant-btn.ant-btn-ordinary,
         &.ant-btn.ant-btn-ordinary-onTint,
         &.ant-btn.ant-btn-quiet {
-          color: var(--color, #06101f);
+          color: var(--color, var(--text-neutral-primary));
           font-weight: var(--font-weight);
           background: var(--background-color, var(--fill-neutral-white));
           border-width: var(--border-width, 1px);
-          border-color: var(--border-color, #d9d9d9);
+          border-color: var(--border-color, var(--stroke-neutral-opaque-2));
 
           &[ant-click-animating-without-extra-node="true"]:after {
             display: none;
@@ -1902,7 +1902,7 @@ describe("SimplePagination h5_css", () => {
           --background-color-hover: var(--fill-outstanding-bright);
           --background-color-active: var(--fill-outstanding-dark);
           --background-color-focus: var(--fill-outstanding-base);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
         }
 
         &.ant-btn-primary.ant-btn-dangerous {
@@ -1910,7 +1910,7 @@ describe("SimplePagination h5_css", () => {
           --background-color-hover: var(--fill-serious-bright);
           --background-color-active: var(--fill-serious-dark);
           --background-color-focus: var(--fill-serious-bright);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-primary.btn-primary-orange {
@@ -1925,29 +1925,29 @@ describe("SimplePagination h5_css", () => {
           --font-weight: bold;
           --border-width: 0;
 
-          --background-color: #{rgba(0, 136, 255, 0.1)};
-          --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+          --background-color: var(--fill-outstanding-light);
+          --background-color-hover: var(--fill-outstanding-lighthover);
           --background-color-active: var(--fill-outstanding-lightactive);
-          --background-color-focus: #{rgba(0, 136, 255, 0.1)};
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --background-color-focus: var(--fill-outstanding-light);
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
         }
 
         &.ant-btn-secondary.ant-btn-dangerous {
           --color: var(--text-colorful-serious);
 
-          --background-color: #{rgba(255, 74, 74, 0.1)};
-          --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+          --background-color: var(--fill-serious-light);
+          --background-color-hover: var(--fill-serious-lighthover);
           --background-color-active: var(--fill-serious-lightactive);
-          --background-color-focus: #{rgba(255, 74, 74, 0.1)};
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --background-color-focus: var(--fill-serious-light);
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-secondary.btn-primary-orange {
           --color: var(--text-colorful-notice);
-          --background-color: #{rgba(255, 187, 0, 0.1)};
-          --background-color-hover: #{rgba(255, 187, 0, 0.16)};
-          --background-color-active: #{rgba(255, 187, 0, 0.2)};
-          --background-color-focus: #{rgba(255, 187, 0, 0.1)};
+          --background-color: var(--fill-notice-light);
+          --background-color-hover: var(--fill-notice-lighthover);
+          --background-color-active: var(--fill-notice-lightactive);
+          --background-color-focus: var(--fill-notice-light);
         }
 
         &.ant-btn-tertiary {
@@ -1956,7 +1956,7 @@ describe("SimplePagination h5_css", () => {
           --border-width: 0;
 
           --background-color: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: none;
 
@@ -1966,7 +1966,7 @@ describe("SimplePagination h5_css", () => {
             &:active,
             &.__pseudo-states-hover,
             &.__pseudo-states-active {
-              filter: drop-shadow(0px 2px 8px rgba(0, 136, 255, 0.1));
+              filter: drop-shadow(0px 2px 8px var(--fill-outstanding-light));
             }
           }
         }
@@ -1975,7 +1975,7 @@ describe("SimplePagination h5_css", () => {
           --color: var(--text-colorful-serious);
 
           --background-color: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
 
           &:not([disabled]),
           &:not(:focus) {
@@ -1983,7 +1983,7 @@ describe("SimplePagination h5_css", () => {
             &:active,
             &.__pseudo-states-hover,
             &.__pseudo-states-active {
-              filter: drop-shadow(0px 2px 8px rgba(255, 74, 74, 0.1));
+              filter: drop-shadow(0px 2px 8px var(--fill-serious-light));
             }
           }
         }
@@ -1998,7 +1998,7 @@ describe("SimplePagination h5_css", () => {
             &:active,
             &.__pseudo-states-hover,
             &.__pseudo-states-active {
-              filter: drop-shadow(0px 2px 8px rgba(255, 187, 0, 0.1));
+              filter: drop-shadow(0px 2px 8px var(--fill-notice-light));
             }
           }
         }
@@ -2010,7 +2010,7 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-neutral-opaque-2);
           --background-color-active: var(--fill-neutral-opaque-3);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: var(--effect-shadow-button-ordinary);
 
@@ -2027,8 +2027,8 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: #{linear-gradient(
                 0deg,
-                rgba(0, 136, 255, 0.16),
-                rgba(0, 136, 255, 0.16)
+                var(--fill-outstanding-lighthover),
+                var(--fill-outstanding-lighthover)
               ),
             var(--fill-neutral-white)};
           --background-color-active: #{linear-gradient(
@@ -2037,7 +2037,7 @@ describe("SimplePagination h5_css", () => {
                 var(--fill-outstanding-lightactive)
               ),
             var(--fill-neutral-white)};
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: var(--effect-shadow-button-ordinary);
         }
@@ -2049,8 +2049,8 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: #{linear-gradient(
                 0deg,
-                rgba(255, 74, 74, 0.16),
-                rgba(255, 74, 74, 0.16)
+                var(--fill-serious-lighthover),
+                var(--fill-serious-lighthover)
               ),
             var(--fill-neutral-white)};
           --background-color-active: #{linear-gradient(
@@ -2059,7 +2059,7 @@ describe("SimplePagination h5_css", () => {
                 var(--fill-serious-lightactive)
               ),
             var(--fill-neutral-white)};
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-ordinary-onTint {
@@ -2069,7 +2069,7 @@ describe("SimplePagination h5_css", () => {
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-neutral-trans-3);
           --background-color-active: var(--fill-neutral-trans-4);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: none;
         }
@@ -2079,9 +2079,9 @@ describe("SimplePagination h5_css", () => {
           --border-color: var(--stroke-neutral-white);
 
           --background-color: var(--fill-neutral-white);
-          --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+          --background-color-hover: var(--fill-outstanding-lighthover);
           --background-color-active: var(--fill-outstanding-lightactive);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
 
           box-shadow: none;
         }
@@ -2089,9 +2089,9 @@ describe("SimplePagination h5_css", () => {
         &.ant-btn-ordinary-onTint.ant-btn-dangerous {
           --color: var(--text-colorful-serious);
 
-          --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+          --background-color-hover: var(--fill-serious-lighthover);
           --background-color-active: var(--fill-serious-lightactive);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-quiet {
@@ -2102,26 +2102,26 @@ describe("SimplePagination h5_css", () => {
           --background-color-hover: var(--fill-neutral-trans-3);
           --background-color-active: var(--fill-neutral-trans-4);
           --background-color-focus: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
           box-shadow: none;
         }
 
         &.ant-btn-quiet.ant-btn-dangerous {
           --color: var(--text-colorful-serious);
 
-          --background-color-hover: #{rgba(255, 74, 74, 0.16)};
+          --background-color-hover: var(--fill-serious-lighthover);
           --background-color-active: var(--fill-serious-lightactive);
-          --box-shadow-color-focus: #{rgba(255, 74, 74, 0.16)};
+          --box-shadow-color-focus: var(--fill-serious-lighthover);
         }
 
         &.ant-btn-quiet.quiet-blue {
           --color: var(--text-colorful-outstanding);
 
           --background-color: transparent;
-          --background-color-hover: #{rgba(0, 136, 255, 0.16)};
+          --background-color-hover: var(--fill-outstanding-lighthover);
           --background-color-active: var(--fill-outstanding-lightactive);
           --background-color-focus: var(--fill-neutral-white);
-          --box-shadow-color-focus: #{rgba(0, 136, 255, 0.16)};
+          --box-shadow-color-focus: var(--fill-outstanding-lighthover);
         }
 
         .button-prefix-icon {
@@ -2229,7 +2229,7 @@ describe("SimplePagination h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
             z-index: $input-hover-index;
           }
@@ -2238,12 +2238,12 @@ describe("SimplePagination h5_css", () => {
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
         &.ant-input-number.error:not([disabled]) {
-          border-color: #e75a3a;
-          color: #e75a3a;
+          border-color: var(--stroke-serious-base);
+          color: var(--text-colorful-serious);
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -2251,7 +2251,7 @@ describe("SimplePagination h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
@@ -2261,7 +2261,7 @@ describe("SimplePagination h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -2304,20 +2304,20 @@ describe("SimplePagination h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #0096ff;
+            border-color: var(--stroke-outstanding-base);
             box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
         &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-          border-color: #e75a3a;
+          border-color: var(--stroke-serious-base);
           > .ant-input {
-            color: #e75a3a;
+            color: var(--text-colorful-serious);
           }
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-hover);
           }
 
@@ -2326,14 +2326,14 @@ describe("SimplePagination h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: #e75a3a;
+            border-color: var(--stroke-serious-base);
             box-shadow: var(--effect-outline-error);
           }
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
+          color: var(--text-neutral-quaternary);
           border-color: var(--stroke-neutral-trans-3);
         }
 
@@ -2412,7 +2412,7 @@ describe("SimplePagination h5_css", () => {
           &:active,
           &.ant-input-number-focused {
             &.ant-input-number {
-              border-color: #0096ff;
+              border-color: var(--stroke-outstanding-base);
               box-shadow: var(--effect-outline-activeFocus);
               z-index: $input-hover-index;
             }
@@ -2421,7 +2421,7 @@ describe("SimplePagination h5_css", () => {
             &:hover,
             &.ant-input-number-focused {
               &.ant-input-number {
-                border-color: #e75a3a;
+                border-color: var(--stroke-serious-base);
                 box-shadow: var(--effect-outline-error);
               }
             }

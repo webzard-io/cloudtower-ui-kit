@@ -57,8 +57,7 @@ export const AntdIntStyled = styled(AntdInputNumber)<{
     &:active,
     &.ant-input-number-focused {
       &.ant-input-number {
-        /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-        border-color: #0096ff;
+        border-color: var(--stroke-outstanding-base);
         box-shadow: var(--effect-outline-activeFocus);
         z-index: $input-hover-index;
       }
@@ -67,8 +66,7 @@ export const AntdIntStyled = styled(AntdInputNumber)<{
       &:hover,
       &.ant-input-number-focused {
         &.ant-input-number {
-          /* stylelint-disable-next-line color-no-hex -- No equivalent theme token. */
-          border-color: #e75a3a;
+          border-color: var(--stroke-serious-base);
           box-shadow: var(--effect-outline-error);
         }
       }
