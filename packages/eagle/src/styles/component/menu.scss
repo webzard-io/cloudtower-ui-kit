@@ -34,7 +34,14 @@
       @include Inter();
       font-size: 14px;
       line-height: 22px;
-      color: var(--gray-gray-80);
+      color: var(--dropdown-item-text, var(--gray-gray-80));
+
+      /* Style guide: single-row menu item labels are text-neutral-primary. gray-80 flips to
+         #93a4ba in dark (6.3:1) - a whole hierarchy step dimmer than light - so map the dark
+         value through a custom property, which keeps the hover / danger declarations winning. */
+      :root[data-theme="dark"] & {
+        --dropdown-item-text: var(--text-neutral-primary);
+      }
 
       &:not(.ant-dropdown-menu-item-disabled):hover {
         background-color: var(--fill-outstanding-light);
