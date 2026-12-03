@@ -77,8 +77,8 @@ test("root theme updates reach component icons and body portals", async ({ page 
   expect(contrastRatio("rgb(211, 222, 235)", surface)).toBeGreaterThanOrEqual(3);
   await expect(breadcrumb).toHaveCount(2);
   for (const separator of await breadcrumb.all()) {
-    await expect(separator).toHaveCSS("fill", "rgb(3, 30, 79)");
-    await expect(separator).toHaveCSS("fill-opacity", "0.18");
+    await expect(separator).toHaveCSS("fill", "rgb(147, 164, 186)");
+    await expect(separator).toHaveCSS("fill-opacity", "1");
   }
 
   await page.getByRole("button", { name: "查看提示" }).hover();
