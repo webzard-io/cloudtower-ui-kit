@@ -30,20 +30,17 @@ it("maps Eagle tokens and preserves caller token and algorithm overrides", () =>
   );
   expect(screen.getByTestId("tokens")).toHaveAttribute(
     "data-primary",
-    "#1677ff",
+    "#0080ff",
   );
   expect(screen.getByTestId("tokens")).toHaveAttribute(
     "data-success",
-    "#52c41a",
+    "#00ba5d",
   );
   expect(screen.getByTestId("tokens")).toHaveAttribute(
     "data-border",
-    "#d9d9d9",
+    "#E4E9F2",
   );
-  expect(screen.getByTestId("tokens")).toHaveAttribute(
-    "data-text",
-    "rgba(0, 0, 0, 0.88)",
-  );
+  expect(screen.getByTestId("tokens")).toHaveAttribute("data-text", "#00122E");
   rerender(
     <ConfigProvider
       theme="dark"
