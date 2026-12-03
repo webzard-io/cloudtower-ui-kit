@@ -4,7 +4,7 @@ const requireFromIcons = createRequire(require.resolve("../../icons/package.json
 const svg2js = requireFromIcons("svgo/lib/svgo/svg2js");
 const js2svg = requireFromIcons("svgo/lib/svgo/js2svg");
 
-const brand = /^(os-|kafka-|elasticsearch-|sso-|smartx-logo$)/i;
+const brand = /^(os-|kafka-|elasticsearch-|sso-)/i;
 const protectedElements = new Set(["defs", "mask", "clipPath", "filter"]);
 const containers = new Set(["#document", "svg", "g", "a"]);
 const shapes = new Set([
@@ -28,11 +28,9 @@ const rules = {
     alias: "--icon-neutral-legacy-tertiary",
   },
   "#001540/0.3": { level: "quaternary", fallback: "rgba(0, 21, 64, 0.3)" },
-  // Phase 2 待设计确认浅色是否允许从 18% 加深至 30%。
   "#031e4f/0.18": {
     level: "quaternary",
     fallback: "rgba(3, 30, 79, 0.18)",
-    enabled: false,
   },
 };
 const hexAlphaRules = {
@@ -45,7 +43,7 @@ const hexAlphaRules = {
 function paintRule(name, color, opacity) {
   const hexAlphaRule = opacity === 1 && hexAlphaRules[color];
   const rule = rules[hexAlphaRule || `${color}/${opacity}`];
-  if (!rule || rule.enabled === false || (color === "#3e4652" && !legacyGray.has(name))) {
+  if (!rule || (color === "#3e4652" && !legacyGray.has(name))) {
     return;
   }
   const { level, fallback, alias } = rule;
@@ -83,6 +81,7 @@ function normalizeThemeColors(svg, file) {
   const paints = [];
   const protectedAncestors = new Set();
   let unsupported = false;
+  let witnessBackground = false;
 
   function visit(node, inherited = {}, ancestors = [], groupOpacity = false) {
     const { elem, attrs = {}, content = [] } = node;
@@ -93,6 +92,12 @@ function normalizeThemeColors(svg, file) {
       return;
     }
     if (elem === "title" || elem === "desc" || elem === "metadata") return;
+    // 仲裁节点只替换首个白色路径（六边形底），保留状态徽标和遮罩的白色。
+    if (!witnessBackground && /^witness-node-(normal|small)-/.test(name) &&
+      elem === "path" && /^(white|#fff|#ffffff)$/i.test(attrs.fill?.value || "")) {
+      attrs.fill.value = "var(--fill-neutral-white, #FFFFFF)";
+      witnessBackground = true;
+    }
     if (attrs.style || attrs.class || (!containers.has(elem) && !shapes.has(elem))) {
       unsupported = true;
     }
@@ -153,7 +158,7 @@ function normalizeThemeColors(svg, file) {
         warnings.set(`${attribute}/${key}`, { file, reason, attribute, color, opacity });
       }
     }
-    return { svg, warnings: [...warnings.values()] };
+    return { svg: witnessBackground ? js2svg(root).data : svg, warnings: [...warnings.values()] };
   }
 
   for (const { owner, attribute, opacityAttribute, rule } of paints) {
