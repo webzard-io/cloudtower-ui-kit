@@ -5347,13 +5347,6 @@
     "hash": "2215e72fc1ad5dd859a42aa16581fbc9",
     "lastUpdated": "2026-10-21T06:07:25.274Z"
   },
-  "2113:1": {
-    "componentSetName": "Icon / cloudtower",
-    "name": "Size=16",
-    "svgFileName": "cloudtower-16.svg",
-    "hash": "1adbfdd3beb2b0b2b364ac5172d37d1a",
-    "lastUpdated": "2026-01-12T08:10:24.016Z"
-  },
   "2500:10": {
     "componentSetName": "Icon / power.lightning",
     "name": "Size=24, Fill=Tertiary",

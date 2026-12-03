@@ -8,6 +8,9 @@ const DEFAULT_FILE_ID = "8fqRbp9K817NpssBGJxmcr";
 
 const ICON_SVG_DIR = "src";
 const ICON_MAP_NAME = "icon-map.json";
+// 品牌资源由应用按 OEM 提供，不再同步回基础图标库。
+const EXCLUDED_BRAND_ICON =
+  /^(?:cloudtower(?:-|\.)|smartx(?:-|\.)|logo-(?:fuzzy-)?background\.)/i;
 
 /** @type { {[figma_node_id: string]: { componentSetName: string; name: string; svgFileName: string; existingSvgFileName?: string; hash: string; lastUpdated: string; }} } */
 let iconMap = {};
@@ -249,6 +252,16 @@ const componentsConfig = {
           svgFileName += ".svg";
 
           const previous = iconMap[id];
+          if (
+            [
+              svgFileName,
+              previous?.svgFileName,
+              previous?.existingSvgFileName,
+            ].some((fileName) => fileName && EXCLUDED_BRAND_ICON.test(fileName))
+          ) {
+            forcedSyncIdsSet.add(id);
+            return;
+          }
           const fileNameChanged = Boolean(
             previous && previous.svgFileName !== svgFileName,
           );
@@ -374,7 +387,11 @@ const componentsConfig = {
       if (process.env.SYNC_ICON_RESULT_PATH) {
         fs.writeFileSync(
           process.env.SYNC_ICON_RESULT_PATH,
-          JSON.stringify({ needManualSyncIcons, missingForceSyncIconIds }, null, 2),
+          JSON.stringify(
+            { needManualSyncIcons, missingForceSyncIconIds },
+            null,
+            2,
+          ),
           "utf-8",
         );
       }
