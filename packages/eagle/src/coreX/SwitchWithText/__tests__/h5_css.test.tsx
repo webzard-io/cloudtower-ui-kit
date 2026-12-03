@@ -72,8 +72,11 @@ describe("SwitchWithText", () => {
           }
         }
 
+        // Dark mode --fill-positive-base is a deep green (#1d754b) that sits at 2.8:1 against the dark
+        // page and reads as "off"; the indicator green keeps the on-state at 8.1:1 there and is identical
+        // to base (#00BA5D) in light mode.
         &.ant-switch-checked {
-          background-color: var(--fill-positive-base);
+          background-color: var(--fill-positive-indicator);
         }
         &.ant-switch-checked .ant-switch-handle {
           left: calc(100% - 20px - 2px);
