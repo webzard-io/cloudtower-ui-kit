@@ -108,6 +108,11 @@
   display: none;
 }
 
+.ant-message .ant-message-notice-content {
+  background-color: var(--fill-neutral-white);
+  color: var(--text-neutral-primary);
+}
+
 .ant-message-notice-content {
   max-width: 800px;
   .ant-message-custom-content {
