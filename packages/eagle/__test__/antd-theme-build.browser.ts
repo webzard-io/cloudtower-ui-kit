@@ -7,6 +7,33 @@ import { gzipSync } from "zlib";
 import { compileAntd4Raw } from "../tools/antd-theme";
 import { mergeScopedThemes } from "../tools/scope-antd-theme";
 
+// 沿用 Island 的前缀契约，包括对裸 :root 的特殊处理。
+const scopeIslandCss = (css: string) => {
+  const prefixed = postcss.parse(css);
+  prefixed.walkRules((rule) => {
+    if (rule.parent.type === "atrule" && /keyframes$/.test(rule.parent.name))
+      return;
+    rule.selectors = rule.selectors.map((selector) => {
+      const root =
+        /^(:root(?:\[data-theme=["'](?:light|dark)["']\])?)(.*)$/s.exec(
+          selector,
+        );
+      if (root) {
+        if (root[2]) return `:where(${root[1]}) .island${root[2]}`;
+        return root[1] === ":root"
+          ? ":where(.island)"
+          : `:where(${root[1]}) :where(.island)`;
+      }
+      return [".", "#", ":", ">"].every(
+        (symbol) => !selector.includes(symbol),
+      )
+        ? selector
+        : `.island ${selector}`;
+    });
+  });
+  return prefixed.toString();
+};
+
 it("preserves real Antd styles and matches Island-prefixed dark rules", async () => {
   const lightTokens = JSON.parse(
     fs.readFileSync(
@@ -82,31 +109,8 @@ it("preserves real Antd styles and matches Island-prefixed dark rules", async ()
       );
     }
 
-    // 沿用 SRE Island 的前缀契约，包括对裸 :root 的特殊处理。
-    const prefixed = postcss.parse(merged);
-    prefixed.walkRules((rule) => {
-      if (rule.parent.type === "atrule" && /keyframes$/.test(rule.parent.name))
-        return;
-      rule.selectors = rule.selectors.map((selector) => {
-        const root =
-          /^(:root(?:\[data-theme=["'](?:light|dark)["']\])?)(.*)$/s.exec(
-            selector,
-          );
-        if (root) {
-          if (root[2]) return `:where(${root[1]}) .island${root[2]}`;
-          return root[1] === ":root"
-            ? ":where(.island)"
-            : `:where(${root[1]}) :where(.island)`;
-        }
-        return [".", "#", ":", ">"].every(
-          (symbol) => !selector.includes(symbol),
-        )
-          ? selector
-          : `.island ${selector}`;
-      });
-    });
     const expected = await read(merged, "dark");
-    const scoped = await read(prefixed.toString(), "dark");
+    const scoped = await read(scopeIslandCss(merged), "dark");
     for (const selector of [
       "html",
       ".ant-btn",
@@ -152,3 +156,69 @@ it("matches conditional root selectors without changing their specificity", asyn
     await browser.close();
   }
 });
+
+it.each(["components", "style"])(
+  "%s.css uses Message tokens from the page and body popup scope",
+  async (bundle) => {
+    const dist = path.resolve(__dirname, "../dist");
+    const css = scopeIslandCss(
+      fs.readFileSync(path.join(dist, `${bundle}.css`), "utf8") +
+        fs.readFileSync(path.join(dist, "token.css"), "utf8"),
+    );
+    const browser = await chromium.launch();
+    try {
+      const page = await browser.newPage();
+      const message =
+        '<div class="ant-message"><div class="ant-message-notice-content">Message</div></div>';
+      await page.setContent(`<html><head><style>
+        .ant-message-notice-content { background: white; color: #00122e; }
+        </style><style>${css}</style></head><body>
+        <section id="host">${message}</section>
+        <main class="island" id="page">${message}</main>
+        <section class="island" id="popup">${message}</section>
+        </body></html>`);
+      const read = (id: string) =>
+        page.locator(`#${id} .ant-message-notice-content`).evaluate((node) => {
+          const style = getComputedStyle(node);
+          return [style.backgroundColor, style.color];
+        });
+      const host = await read("host");
+      for (const theme of ["", "light", "dark", "light"]) {
+        await page.evaluate((theme) => {
+          if (theme) document.documentElement.dataset.theme = theme;
+          else delete document.documentElement.dataset.theme;
+        }, theme);
+        for (const id of ["page", "popup"]) {
+          const tokens = await page.locator(`#${id}`).evaluate((node) => {
+            const style = getComputedStyle(node);
+            const probe = document.createElement("span");
+            probe.style.backgroundColor = style.getPropertyValue(
+              "--fill-neutral-white",
+            );
+            probe.style.color = style.getPropertyValue(
+              "--text-neutral-primary",
+            );
+            node.append(probe);
+            const actual = getComputedStyle(probe);
+            const colors = [actual.backgroundColor, actual.color];
+            probe.remove();
+            return colors;
+          });
+          expect(await read(id)).toEqual(tokens);
+        }
+        expect(await read("host")).toEqual(host);
+      }
+      await page.locator("#popup").evaluate((node) => {
+        node.style.setProperty("--fill-neutral-white", "#123456");
+        node.style.setProperty("--text-neutral-primary", "#fedcba");
+      });
+      expect(await read("popup")).toEqual([
+        "rgb(18, 52, 86)",
+        "rgb(254, 220, 186)",
+      ]);
+      expect(await read("host")).toEqual(host);
+    } finally {
+      await browser.close();
+    }
+  },
+);
