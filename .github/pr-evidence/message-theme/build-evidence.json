@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "7d71f31d08599f42a085114cbd51d329505d035b",
+  "cssSha256": {
+    "components.css": "5b409f47c4899b6b2fea5d883fadb24cc0d9cdcfa7d2ec3279acff8896d8b28d",
+    "style.css": "9d94edc4b84ca5945fee78cd000c8997e6b3ccf11d05a714045491790793c6e4",
+    "token.css": "36a6e6b6aaa81453688c32432502a471d13efea8bf7d17c917a43ea9ea0c0ae2"
+  },
+  "actualMessageApi": true,
+  "scopedContainer": "messageIsland",
+  "actualAlertIslandStarted": false
+}
