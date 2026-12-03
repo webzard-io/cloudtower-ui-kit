@@ -1,10 +1,12 @@
 /* 旧图标浅色保留原色，暗色才接入对应的中性色。 */
-[data-theme="light"] {
+/* 根主题交给 Island 的 :root 转换。 */
+:root,
+:root[data-theme="light"] {
   --icon-neutral-legacy-primary: initial;
   --icon-neutral-legacy-tertiary: initial;
 }
 
-[data-theme="dark"] {
+:root[data-theme="dark"] {
   --icon-neutral-legacy-primary: var(--text-neutral-primary);
   --icon-neutral-legacy-tertiary: var(--text-neutral-tertiary);
 }
