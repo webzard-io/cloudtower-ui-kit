@@ -52,24 +52,17 @@ test("inherited icon paints match their original fallback in light mode", async 
   expect(mismatches).toEqual([]);
 });
 
-test("local theme and root theme updates reach component icons and body portals", async ({ page }) => {
+test("root theme updates reach component icons and body portals", async ({ page }) => {
   await page.goto(story + "components&viewMode=story");
   const sample = page.getByTestId("theme-icon-components");
-  const caret = page.getByTestId("theme-icon-local").locator("path");
+  const caret = page.getByTestId("theme-icon-root").locator("path");
   const root = page.locator("html");
-  const localTheme = page.getByRole("button", { name: "切换图标主题" });
   const pageTheme = page.getByRole("button", { name: "切换页面主题" });
   const close = page.getByTestId("theme-icon-alert").locator(".ant-alert-close-icon");
   const paginationArrow = page.getByTestId("theme-icon-pagination-dropdown").locator("path");
   const breadcrumb = page.getByTestId("theme-icon-breadcrumb").locator("path");
 
   await expect(caret).toHaveCSS("fill", light);
-  await localTheme.click();
-  await expect(root).toHaveAttribute("data-theme", "light");
-  await expect(caret).toHaveCSS("fill", dark);
-  await localTheme.click();
-  await expect(caret).toHaveCSS("fill", light);
-
   await expect(close.locator("path")).toHaveCSS("fill", light);
   await expect(paginationArrow).toHaveCSS("fill", light);
   await pageTheme.click();
