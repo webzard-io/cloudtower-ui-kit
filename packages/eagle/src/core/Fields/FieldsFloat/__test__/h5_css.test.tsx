@@ -93,13 +93,16 @@ describe("FieldsFloat h5_css", () => {
           }
         }
 
+        /* Disabled is fill-only: no visible stroke, neutral fill carries the boundary */
         &.ant-input[disabled],
         &.ant-input.ant-input-disabled,
         &.ant-input-number[disabled],
-        &.ant-input-number.ant-input-number-disabled {
+        &.ant-input-number.ant-input-number-disabled,
+        &.ant-picker.ant-picker-disabled {
           background: var(--fill-neutral-trans-3);
-          color: var(--text-neutral-quaternary);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          cursor: not-allowed;
         }
 
         &.ant-input-affix-wrapper {
@@ -215,8 +218,14 @@ describe("FieldsFloat h5_css", () => {
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: var(--text-neutral-quaternary);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          cursor: not-allowed;
+
+          .ant-input {
+            background: transparent;
+            color: var(--text-neutral-tertiary);
+          }
         }
 
         @at-root {
