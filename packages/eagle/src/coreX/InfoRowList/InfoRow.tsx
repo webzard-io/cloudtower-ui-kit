@@ -56,7 +56,7 @@ const Col = styled.div`
   }
 
   .col-content {
-    color: var(--gray-gray-80);
+    color: var(--text-neutral-primary);
 
     /* make btn link in info row have the same height as normal text */
     .ant-btn.ant-btn-link {
