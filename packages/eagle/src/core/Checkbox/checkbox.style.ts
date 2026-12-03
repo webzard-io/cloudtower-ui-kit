@@ -57,7 +57,7 @@ export const CheckboxStyleContent = `
   .main {
     display: inline-block;
     margin-left: 12px;
-    color: var(--gray-gray-80);
+    color: var(--text-neutral-primary);
   }
   .sub {
     margin-left: 28px;
@@ -78,7 +78,7 @@ export const CheckboxStyleContent = `
 }
 `;
 export const CheckboxStyle = css`
-  color: var(--gray-gray-80);
+  color: var(--text-neutral-primary);
   line-height: 22px;
   display: inline-flex;
   ${CheckboxStyleContent}

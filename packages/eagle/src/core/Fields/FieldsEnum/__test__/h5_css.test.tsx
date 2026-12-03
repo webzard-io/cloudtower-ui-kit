@@ -54,7 +54,7 @@ describe("FieldsEnum h5_css", () => {
             }
             &[data-size="large"] {
             }
-            color: var(--gray-gray-80);
+            color: var(--text-neutral-primary);
             border-color: var(--stroke-neutral-trans-2);
             transition:
               border 160ms ease 8ms,
@@ -257,7 +257,7 @@ describe("FieldsEnum h5_css", () => {
             }
             &[data-size="large"] {
             }
-            color: var(--gray-gray-80);
+            color: var(--text-neutral-primary);
             border-color: var(--stroke-neutral-trans-2);
             transition:
               border 160ms ease 8ms,
@@ -460,7 +460,7 @@ describe("FieldsEnum h5_css", () => {
             }
             &[data-size="large"] {
             }
-            color: var(--gray-gray-80);
+            color: var(--text-neutral-primary);
             border-color: var(--stroke-neutral-trans-2);
             transition:
               border 160ms ease 8ms,

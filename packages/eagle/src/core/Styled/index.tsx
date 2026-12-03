@@ -123,7 +123,7 @@ export const FormWrapper = styled.div`
   .title {
     font-size: 14px;
     line-height: 20px;
-    color: var(--gray-gray-80);
+    color: var(--text-neutral-primary);
     margin-bottom: 12px;
   }
 
@@ -343,7 +343,7 @@ export const FormItemDiv = styled.div`
  * 注意：默认字体大小为 12px，可通过 --field-title-font-size CSS 变量覆盖
  */
 export const FieldTitle = styled.div`
-  color: var(--gray-gray-80);
+  color: var(--text-neutral-primary);
   font-size: var(--field-title-font-size, 12px);
   font-weight: bold;
   padding-bottom: 6px;
