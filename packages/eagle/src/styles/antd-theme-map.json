@@ -1,19 +1,89 @@
 [
   {
     "source": "fill-outstanding-base",
-    "antd4": "primary-color"
+    "antd4": "primary-color",
+    "antd5": "colorPrimary"
+  },
+  {
+    "source": "fill-outstanding-bright",
+    "antd4": "primary-5",
+    "antd5": "colorPrimaryHover"
+  },
+  {
+    "source": "fill-outstanding-dark",
+    "antd4": "primary-7",
+    "antd5": "colorPrimaryActive"
   },
   {
     "source": "link-outstandingnormal",
-    "antd4": "link-color"
+    "antd4": "link-color",
+    "antd5": "colorLink"
+  },
+  {
+    "source": "link-outstandinghover",
+    "antd4": "link-hover-color",
+    "antd5": "colorLinkHover"
+  },
+  {
+    "source": "link-outstandingactive",
+    "antd4": "link-active-color",
+    "antd5": "colorLinkActive"
   },
   {
     "source": "fill-outstanding-base",
-    "antd4": "info-color"
+    "antd4": "info-color",
+    "antd5": "colorInfo"
+  },
+  {
+    "source": "text-colorful-positive",
+    "antd4": "success-color",
+    "antd5": "colorSuccess"
+  },
+  {
+    "source": "text-colorful-notice",
+    "antd4": "warning-color",
+    "antd5": "colorWarning"
+  },
+  {
+    "source": "text-colorful-serious",
+    "antd4": "error-color",
+    "antd5": "colorError"
+  },
+  {
+    "source": "text-neutral-primary",
+    "antd4": "text-color",
+    "antd5": "colorText"
+  },
+  {
+    "source": "text-neutral-primary",
+    "antd5": "colorTextBase"
+  },
+  {
+    "source": "text-neutral-primary",
+    "antd4": "heading-color",
+    "antd5": "colorTextHeading"
+  },
+  {
+    "source": "text-neutral-tertiary",
+    "antd4": "text-color-secondary"
+  },
+  {
+    "source": "text-neutral-secondary",
+    "antd5": "colorTextSecondary"
+  },
+  {
+    "source": "text-neutral-quaternary",
+    "antd4": "disabled-color",
+    "antd5": "colorTextDisabled"
   },
   {
     "source": "pagebackground-primary",
-    "antd4": "body-background"
+    "antd4": "body-background",
+    "antd5": "colorBgBase"
+  },
+  {
+    "source": "pagebackground-grouped",
+    "antd5": "colorBgLayout"
   },
   {
     "source": "fill-neutral-white",
@@ -26,7 +96,18 @@
     "antd5": "colorBgElevated"
   },
   {
-    "source": "pagebackground-primary",
-    "antd5": "colorBgBase"
+    "source": "stroke-neutral-opaque-2",
+    "antd4": "border-color-base",
+    "antd5": "colorBorder"
+  },
+  {
+    "source": "stroke-neutral-trans-1",
+    "antd4": "border-color-split",
+    "antd5": "colorBorderSecondary"
+  },
+  {
+    "source": "effect-shadow-menu-default",
+    "antd4": "box-shadow-base",
+    "antd5": "boxShadowSecondary"
   }
 ]
