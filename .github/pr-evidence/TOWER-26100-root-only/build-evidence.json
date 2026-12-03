@@ -1,0 +1,12 @@
+{
+  "upstreamCommit": "6594af5fe6dac46dcacfe0fd6ead46ad11862ff3",
+  "tokenSha256": "36a6e6b6aaa81453688c32432502a471d13efea8bf7d17c917a43ea9ea0c0ae2",
+  "scopedAliasSelectors": [
+    ":where(.upgradeCenterIsland)",
+    ":where(:root[data-theme=\"light\"]) :where(.upgradeCenterIsland)",
+    ":where(:root[data-theme=\"dark\"]) :where(.upgradeCenterIsland)"
+  ],
+  "sourceCommit": "3be68d496f710c3bb9c370a38575c14fcb4a6463",
+  "packedTokenSha256": "36a6e6b6aaa81453688c32432502a471d13efea8bf7d17c917a43ea9ea0c0ae2",
+  "packageVersion": "4110.0.11"
+}
