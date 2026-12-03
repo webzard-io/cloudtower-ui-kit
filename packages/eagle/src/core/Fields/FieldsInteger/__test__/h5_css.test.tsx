@@ -34,7 +34,7 @@ describe("FieldsInteger h5_css", () => {
         &.ant-input {
           padding: 5px 12px;
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
@@ -107,7 +107,7 @@ describe("FieldsInteger h5_css", () => {
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -395,7 +395,7 @@ describe("FieldsInteger h5_css", () => {
         &.ant-input {
           padding: 5px 12px;
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
@@ -468,7 +468,7 @@ describe("FieldsInteger h5_css", () => {
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -755,7 +755,7 @@ describe("FieldsInteger h5_css", () => {
         &.ant-input {
           padding: 5px 12px;
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
@@ -828,7 +828,7 @@ describe("FieldsInteger h5_css", () => {
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -1116,7 +1116,7 @@ describe("FieldsInteger h5_css", () => {
         &.ant-input {
           padding: 5px 12px;
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
@@ -1189,7 +1189,7 @@ describe("FieldsInteger h5_css", () => {
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -1476,7 +1476,7 @@ describe("FieldsInteger h5_css", () => {
         &.ant-input {
           padding: 5px 12px;
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
@@ -1549,7 +1549,7 @@ describe("FieldsInteger h5_css", () => {
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
