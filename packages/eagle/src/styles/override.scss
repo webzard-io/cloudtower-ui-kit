@@ -55,7 +55,9 @@
 .ant-picker {
   &.ant-picker-disabled {
     background: var(--fill-neutral-trans-3);
-    border-color: var(--stroke-neutral-trans-2);
+    border-color: transparent;
+    color: var(--text-neutral-tertiary);
+    cursor: not-allowed;
   }
   &.error:not(.ant-picker-disabled) {
     border-color: var(--stroke-serious-base);
