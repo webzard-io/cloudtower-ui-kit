@@ -118,7 +118,7 @@ const OptionFirstLineStyle = cx(
     line-height: 20px;
 
     .timezone-title {
-      color: var(--gray-gray-80);
+      color: var(--text-neutral-primary);
       overflow: hidden;
       text-overflow: ellipsis;
     }
