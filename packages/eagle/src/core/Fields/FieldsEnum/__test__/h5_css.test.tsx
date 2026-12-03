@@ -37,7 +37,7 @@ describe("FieldsEnum h5_css", () => {
           class=ant-select,
         &.ant-select,
         &.ant-select div.ant-select-selector {
-          border-radius: 6px;
+          border-radius: 5px;
         }
 
         &.ant-select-multiple .ant-select-selector > span {
@@ -50,12 +50,12 @@ describe("FieldsEnum h5_css", () => {
             &[data-size="small"] {
             }
             &[data-size="middle"] {
-              height: 30px;
+              height: 32px;
             }
             &[data-size="large"] {
             }
             color: var(--text-neutral-primary);
-            border-color: var(--stroke-neutral-trans-2);
+            border-color: var(--stroke-neutral-trans-3);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
@@ -240,7 +240,7 @@ describe("FieldsEnum h5_css", () => {
           class=ant-select,
         &.ant-select,
         &.ant-select div.ant-select-selector {
-          border-radius: 6px;
+          border-radius: 5px;
         }
 
         &.ant-select-multiple .ant-select-selector > span {
@@ -253,12 +253,12 @@ describe("FieldsEnum h5_css", () => {
             &[data-size="small"] {
             }
             &[data-size="middle"] {
-              height: 30px;
+              height: 32px;
             }
             &[data-size="large"] {
             }
             color: var(--text-neutral-primary);
-            border-color: var(--stroke-neutral-trans-2);
+            border-color: var(--stroke-neutral-trans-3);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
@@ -443,7 +443,7 @@ describe("FieldsEnum h5_css", () => {
           class=ant-select,
         &.ant-select,
         &.ant-select div.ant-select-selector {
-          border-radius: 6px;
+          border-radius: 5px;
         }
 
         &.ant-select-multiple .ant-select-selector > span {
@@ -456,12 +456,12 @@ describe("FieldsEnum h5_css", () => {
             &[data-size="small"] {
             }
             &[data-size="middle"] {
-              height: 30px;
+              height: 32px;
             }
             &[data-size="large"] {
             }
             color: var(--text-neutral-primary);
-            border-color: var(--stroke-neutral-trans-2);
+            border-color: var(--stroke-neutral-trans-3);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
