@@ -104,10 +104,19 @@ describe("FieldsEnum h5_css", () => {
               }
             }
 
-            &.ant-select-disabled .ant-select-selector {
-              background: var(--fill-neutral-trans-3);
-              border-color: var(--stroke-neutral-trans-3);
-              cursor: "not-allowed";
+            &.ant-select-disabled {
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+
+              .ant-select-selector {
+                background: var(--fill-neutral-trans-3);
+                border-color: transparent;
+              }
+
+              .ant-select-selection-item,
+              .ant-select-arrow {
+                opacity: 0.5;
+              }
             }
           }
           &.select-error:not(.ant-select-disabled) {
@@ -307,10 +316,19 @@ describe("FieldsEnum h5_css", () => {
               }
             }
 
-            &.ant-select-disabled .ant-select-selector {
-              background: var(--fill-neutral-trans-3);
-              border-color: var(--stroke-neutral-trans-3);
-              cursor: "not-allowed";
+            &.ant-select-disabled {
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+
+              .ant-select-selector {
+                background: var(--fill-neutral-trans-3);
+                border-color: transparent;
+              }
+
+              .ant-select-selection-item,
+              .ant-select-arrow {
+                opacity: 0.5;
+              }
             }
           }
           &.select-error:not(.ant-select-disabled) {
@@ -510,10 +528,19 @@ describe("FieldsEnum h5_css", () => {
               }
             }
 
-            &.ant-select-disabled .ant-select-selector {
-              background: var(--fill-neutral-trans-3);
-              border-color: var(--stroke-neutral-trans-3);
-              cursor: "not-allowed";
+            &.ant-select-disabled {
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+
+              .ant-select-selector {
+                background: var(--fill-neutral-trans-3);
+                border-color: transparent;
+              }
+
+              .ant-select-selection-item,
+              .ant-select-arrow {
+                opacity: 0.5;
+              }
             }
           }
           &.select-error:not(.ant-select-disabled) {
