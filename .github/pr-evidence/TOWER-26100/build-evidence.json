@@ -1,0 +1,9 @@
+{
+  "upstreamCommit": "6594af5fe6dac46dcacfe0fd6ead46ad11862ff3",
+  "upstreamSha256": "7c68a00bfac0560ec5ad1aa7b9bf56ce5ef53fc6dd52f9b1bceed1f7945e3660",
+  "packedTokenSha256": "c09194fbb13a39e8fbd7846d671ac183b976ec44b191d9f36f2d2777b43ffca0",
+  "scopedAliasSelectors": [
+    ":where(.upgradeCenterIsland),\n:where(:root[data-theme=\"light\"]) :where(.upgradeCenterIsland),\n.upgradeCenterIsland [data-theme=\"light\"]:where(:not(:root))",
+    ":where(:root[data-theme=\"dark\"]) :where(.upgradeCenterIsland),\n.upgradeCenterIsland [data-theme=\"dark\"]:where(:not(:root))"
+  ]
+}
