@@ -119,6 +119,51 @@ describe("FieldsInteger h5_css", () => {
           }
         }
 
+        /* TimePicker 复用 InputStyle，尺寸/描边/圆角与 Text Field 对齐 */
+        &.ant-picker {
+          height: 32px;
+          padding: 5px 12px;
+          line-height: 20px;
+          border-radius: 5px;
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            height 240ms ease 8ms,
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
+
+          .ant-picker-suffix,
+          .ant-picker-clear {
+            color: var(--text-neutral-tertiary);
+          }
+        }
+
+        &.ant-picker.ant-picker-large {
+          height: 40px;
+          padding: 8px 16px;
+          line-height: 22px;
+        }
+
+        &.ant-picker.ant-picker-small {
+          height: 24px;
+          padding: 2px 8px;
+          line-height: 18px;
+        }
+
+        &.ant-picker:not(.ant-picker-disabled) {
+          &:hover,
+          &.__pseudo-states-hover {
+            border-color: var(--stroke-neutral-trans-4);
+            box-shadow: var(--effect-outline-hover);
+          }
+
+          &.ant-picker-focused,
+          &.__pseudo-states-active,
+          &.__pseudo-states-focus {
+            border-color: var(--stroke-outstanding-base);
+            box-shadow: var(--effect-outline-activeFocus);
+          }
+        }
+
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-lg {
           padding: 8px 16px;
           line-height: 22px;
@@ -480,6 +525,51 @@ describe("FieldsInteger h5_css", () => {
           }
         }
 
+        /* TimePicker 复用 InputStyle，尺寸/描边/圆角与 Text Field 对齐 */
+        &.ant-picker {
+          height: 32px;
+          padding: 5px 12px;
+          line-height: 20px;
+          border-radius: 5px;
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            height 240ms ease 8ms,
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
+
+          .ant-picker-suffix,
+          .ant-picker-clear {
+            color: var(--text-neutral-tertiary);
+          }
+        }
+
+        &.ant-picker.ant-picker-large {
+          height: 40px;
+          padding: 8px 16px;
+          line-height: 22px;
+        }
+
+        &.ant-picker.ant-picker-small {
+          height: 24px;
+          padding: 2px 8px;
+          line-height: 18px;
+        }
+
+        &.ant-picker:not(.ant-picker-disabled) {
+          &:hover,
+          &.__pseudo-states-hover {
+            border-color: var(--stroke-neutral-trans-4);
+            box-shadow: var(--effect-outline-hover);
+          }
+
+          &.ant-picker-focused,
+          &.__pseudo-states-active,
+          &.__pseudo-states-focus {
+            border-color: var(--stroke-outstanding-base);
+            box-shadow: var(--effect-outline-activeFocus);
+          }
+        }
+
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-lg {
           padding: 8px 16px;
           line-height: 22px;
@@ -837,6 +927,51 @@ describe("FieldsInteger h5_css", () => {
           .ant-input-suffix,
           .ant-input-prefix {
             color: var(--text-neutral-tertiary);
+          }
+        }
+
+        /* TimePicker 复用 InputStyle，尺寸/描边/圆角与 Text Field 对齐 */
+        &.ant-picker {
+          height: 32px;
+          padding: 5px 12px;
+          line-height: 20px;
+          border-radius: 5px;
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            height 240ms ease 8ms,
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
+
+          .ant-picker-suffix,
+          .ant-picker-clear {
+            color: var(--text-neutral-tertiary);
+          }
+        }
+
+        &.ant-picker.ant-picker-large {
+          height: 40px;
+          padding: 8px 16px;
+          line-height: 22px;
+        }
+
+        &.ant-picker.ant-picker-small {
+          height: 24px;
+          padding: 2px 8px;
+          line-height: 18px;
+        }
+
+        &.ant-picker:not(.ant-picker-disabled) {
+          &:hover,
+          &.__pseudo-states-hover {
+            border-color: var(--stroke-neutral-trans-4);
+            box-shadow: var(--effect-outline-hover);
+          }
+
+          &.ant-picker-focused,
+          &.__pseudo-states-active,
+          &.__pseudo-states-focus {
+            border-color: var(--stroke-outstanding-base);
+            box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
@@ -1201,6 +1336,51 @@ describe("FieldsInteger h5_css", () => {
           }
         }
 
+        /* TimePicker 复用 InputStyle，尺寸/描边/圆角与 Text Field 对齐 */
+        &.ant-picker {
+          height: 32px;
+          padding: 5px 12px;
+          line-height: 20px;
+          border-radius: 5px;
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            height 240ms ease 8ms,
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
+
+          .ant-picker-suffix,
+          .ant-picker-clear {
+            color: var(--text-neutral-tertiary);
+          }
+        }
+
+        &.ant-picker.ant-picker-large {
+          height: 40px;
+          padding: 8px 16px;
+          line-height: 22px;
+        }
+
+        &.ant-picker.ant-picker-small {
+          height: 24px;
+          padding: 2px 8px;
+          line-height: 18px;
+        }
+
+        &.ant-picker:not(.ant-picker-disabled) {
+          &:hover,
+          &.__pseudo-states-hover {
+            border-color: var(--stroke-neutral-trans-4);
+            box-shadow: var(--effect-outline-hover);
+          }
+
+          &.ant-picker-focused,
+          &.__pseudo-states-active,
+          &.__pseudo-states-focus {
+            border-color: var(--stroke-outstanding-base);
+            box-shadow: var(--effect-outline-activeFocus);
+          }
+        }
+
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-lg {
           padding: 8px 16px;
           line-height: 22px;
@@ -1558,6 +1738,51 @@ describe("FieldsInteger h5_css", () => {
           .ant-input-suffix,
           .ant-input-prefix {
             color: var(--text-neutral-tertiary);
+          }
+        }
+
+        /* TimePicker 复用 InputStyle，尺寸/描边/圆角与 Text Field 对齐 */
+        &.ant-picker {
+          height: 32px;
+          padding: 5px 12px;
+          line-height: 20px;
+          border-radius: 5px;
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            height 240ms ease 8ms,
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
+
+          .ant-picker-suffix,
+          .ant-picker-clear {
+            color: var(--text-neutral-tertiary);
+          }
+        }
+
+        &.ant-picker.ant-picker-large {
+          height: 40px;
+          padding: 8px 16px;
+          line-height: 22px;
+        }
+
+        &.ant-picker.ant-picker-small {
+          height: 24px;
+          padding: 2px 8px;
+          line-height: 18px;
+        }
+
+        &.ant-picker:not(.ant-picker-disabled) {
+          &:hover,
+          &.__pseudo-states-hover {
+            border-color: var(--stroke-neutral-trans-4);
+            box-shadow: var(--effect-outline-hover);
+          }
+
+          &.ant-picker-focused,
+          &.__pseudo-states-active,
+          &.__pseudo-states-focus {
+            border-color: var(--stroke-outstanding-base);
+            box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
