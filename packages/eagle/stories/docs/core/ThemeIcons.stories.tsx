@@ -38,9 +38,18 @@ const darkTokens = {
   "--text-neutral-tertiary": "#a8b8cd",
   "--text-neutral-quaternary": "#93a4ba",
 };
-const fallback = Object.fromEntries(
-  Object.keys(darkTokens).map((token) => [token, "initial"]),
-) as React.CSSProperties;
+const fallback = {
+  ...Object.fromEntries(
+    Object.keys(darkTokens).map((token) => [token, "initial"]),
+  ),
+  "--icon-neutral-legacy-primary": "initial",
+  "--icon-neutral-legacy-tertiary": "initial",
+} as React.CSSProperties;
+const darkPreview = {
+  ...darkTokens,
+  "--icon-neutral-legacy-primary": "var(--text-neutral-primary)",
+  "--icon-neutral-legacy-tertiary": "var(--text-neutral-tertiary)",
+};
 const darkSurface = "#121b27";
 const darkPopup = "#182332";
 const paletteIcons = {
@@ -69,16 +78,13 @@ export const Palette = () => (
     {Object.entries(paletteIcons).map(([name, Glyph]) => (
       <Fragment key={name}>
         <code style={{ padding: 8 }}>{name}</code>
-        <div data-theme="light" style={{ ...fallback, padding: 8 }}>
+        <div style={{ ...fallback, padding: 8 }}>
           <Glyph />
         </div>
         <div style={{ background: "#ffffff", padding: 8 }}>
           <Glyph />
         </div>
-        <div
-          data-theme="dark"
-          style={{ ...darkTokens, background: darkSurface, padding: 8 }}
-        >
+        <div style={{ ...darkPreview, background: darkSurface, padding: 8 }}>
           <Glyph />
         </div>
       </Fragment>
@@ -110,7 +116,6 @@ const OpenDialog = () => {
 
 export const Components = () => {
   const [dark, setDark] = useState(false);
-  const [localDark, setLocalDark] = useState(false);
   const [current, setCurrent] = useState(1);
   useEffect(() => {
     const root = document.documentElement;
@@ -144,12 +149,7 @@ export const Components = () => {
           }`}
         </style>
         <Button onClick={() => setDark(!dark)}>切换页面主题</Button>
-        <Button onClick={() => setLocalDark(!localDark)}>切换图标主题</Button>
-        <div
-          data-testid="theme-icon-local"
-          data-theme={localDark ? "dark" : undefined}
-          style={localDark ? { ...darkTokens, background: darkSurface } : {}}
-        >
+        <div data-testid="theme-icon-root">
           <CaretTriangleDown16Icon />
         </div>
         <Alert

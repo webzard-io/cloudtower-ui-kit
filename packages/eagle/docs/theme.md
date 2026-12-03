@@ -73,6 +73,8 @@ Stylelint／ast-grep 将硬编码颜色作为 error 阻断检查。没有完全�
 
 Tower UI 保留根 token；Island 构建将 token 声明绑定到既有 Island 容器，不能生成 `.IslandName :root`。
 主题条件保留在宿主根，例如 `:where(:root[data-theme="dark"]) :where(.IslandName)`；默认浅色规则须保持低权重。
+兼容图标 token 遵循相同契约：`:root` 默认重置为图标原色，显式暗色映射到中性色。
+兼容图标主题只跟随文档根的 `data-theme`，不能保留裸 `[data-theme]` 规则。
 body 弹层必须进入所属 Island 作用域并继承 token。具体色值从实际挂载元素读取，不固定读取文档根。
 接入方须验证多版本加载顺序、弹层和异步模块；Eagle 本身不再通过变量版本号提供隔离。
 Tower UI／Island 的适配待办见 [Notion 方案第 3.1.1 节](https://app.notion.com/p/40849a7f5c9481d7a5cbf7229f518640)。
