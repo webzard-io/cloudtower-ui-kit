@@ -1,7 +1,7 @@
 import { styled } from "@linaria/react";
 
 const CardTitle = styled.div`
-  color: var(--gray-gray-80);
+  color: var(--text-neutral-primary);
   padding: 7px 12px;
   display: flex;
   justify-content: space-between;
@@ -15,7 +15,7 @@ const CardTitle = styled.div`
       color: var(--text-neutral-primary);
 
       &.is-open {
-        color: var(--gray-gray-80);
+        color: var(--text-neutral-primary);
         font-weight: 600;
 
         .collapse-arrow {
@@ -37,7 +37,7 @@ const CardTitle = styled.div`
     flex-grow: 1;
     font-size: 12px;
     line-height: 18px;
-    color: var(--gray-gray-80);
+    color: var(--text-neutral-primary);
     font-weight: 700;
   }
 

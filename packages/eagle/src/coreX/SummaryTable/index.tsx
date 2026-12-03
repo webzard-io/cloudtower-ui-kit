@@ -87,7 +87,7 @@ const TableContent = styled.div`
 const TableRow = styled.div`
   display: flex;
   padding: 8px 0;
-  color: var(--gray-gray-80);
+  color: var(--text-neutral-primary);
 
   .hidden {
     display: none;

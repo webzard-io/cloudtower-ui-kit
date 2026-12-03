@@ -41,7 +41,7 @@ describe("ui unit test - card", () => {
         >
           <div
             class=card-title,
-        color: var(--gray-gray-80);
+        color: var(--text-neutral-primary);
         padding: 7px 12px;
         display: flex;
         justify-content: space-between;
@@ -55,7 +55,7 @@ describe("ui unit test - card", () => {
             color: var(--text-neutral-primary);
 
             &.is-open {
-              color: var(--gray-gray-80);
+              color: var(--text-neutral-primary);
               font-weight: 600;
 
               .collapse-arrow {
@@ -77,7 +77,7 @@ describe("ui unit test - card", () => {
           flex-grow: 1;
           font-size: 12px;
           line-height: 18px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           font-weight: 700;
         }
 
