@@ -35,7 +35,7 @@ describe("FieldsFloat h5_css", () => {
           padding: 5px 12px;
           line-height: 20px;
           color: var(--text-neutral-primary);
-          border-radius: 6px;
+          border-radius: 5px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
             height 240ms ease 8ms,
@@ -104,7 +104,7 @@ describe("FieldsFloat h5_css", () => {
 
         &.ant-input-affix-wrapper {
           padding: 5px 12px;
-          border-radius: 6px;
+          border-radius: 5px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
           color: var(--text-neutral-primary);
