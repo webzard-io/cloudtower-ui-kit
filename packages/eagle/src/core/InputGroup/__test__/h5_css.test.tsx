@@ -104,11 +104,16 @@ describe("InputGroup h5_css", () => {
             &[data-size="large"] {
             }
             color: var(--text-neutral-primary);
-            border-color: var(--stroke-neutral-trans-3);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
             font-size: 13px;
+
+            /* 默认态描边/底色画在 selector 上（外层 .ant-select 本身没有边框） */
+            .ant-select-selector {
+              border-color: var(--stroke-neutral-trans-3);
+              background: var(--fill-neutral-white);
+            }
 
             &.ant-select-lg {
               height: 38px;
