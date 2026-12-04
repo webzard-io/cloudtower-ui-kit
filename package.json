@@ -58,7 +58,7 @@
       },
       {
         "path": "./packages/eagle/dist/components.css",
-        "maxSize": "100 kB"
+        "maxSize": "40 kB"
       },
       {
         "path": "./packages/eagle/dist/font.css",
@@ -74,7 +74,7 @@
       },
       {
         "path": "./packages/eagle/dist/token.css",
-        "maxSize": "30 kB"
+        "maxSize": "6 kB"
       }
     ]
   }
