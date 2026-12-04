@@ -724,7 +724,7 @@ describe("SimplePagination h5_css", () => {
 
         &.ant-btn-ordinary-onTint {
           --color: var(--text-neutral-super);
-          --border-color: var(--stroke-neutral-white);
+          --border-color: transparent;
 
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-neutral-trans-3);
@@ -736,7 +736,7 @@ describe("SimplePagination h5_css", () => {
 
         &.ant-btn-ordinary-onTint.ordinary-blue {
           --color: var(--text-colorful-outstanding);
-          --border-color: var(--stroke-neutral-white);
+          --border-color: transparent;
 
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-outstanding-lighthover);
@@ -1219,7 +1219,7 @@ describe("SimplePagination h5_css", () => {
 
         &.ant-btn-ordinary-onTint {
           --color: var(--text-neutral-super);
-          --border-color: var(--stroke-neutral-white);
+          --border-color: transparent;
 
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-neutral-trans-3);
@@ -1231,7 +1231,7 @@ describe("SimplePagination h5_css", () => {
 
         &.ant-btn-ordinary-onTint.ordinary-blue {
           --color: var(--text-colorful-outstanding);
-          --border-color: var(--stroke-neutral-white);
+          --border-color: transparent;
 
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-outstanding-lighthover);
@@ -2064,7 +2064,7 @@ describe("SimplePagination h5_css", () => {
 
         &.ant-btn-ordinary-onTint {
           --color: var(--text-neutral-super);
-          --border-color: var(--stroke-neutral-white);
+          --border-color: transparent;
 
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-neutral-trans-3);
@@ -2076,7 +2076,7 @@ describe("SimplePagination h5_css", () => {
 
         &.ant-btn-ordinary-onTint.ordinary-blue {
           --color: var(--text-colorful-outstanding);
-          --border-color: var(--stroke-neutral-white);
+          --border-color: transparent;
 
           --background-color: var(--fill-neutral-white);
           --background-color-hover: var(--fill-outstanding-lighthover);
