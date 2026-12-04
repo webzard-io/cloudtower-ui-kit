@@ -1619,7 +1619,7 @@ describe("StatusCapsule h5_css", () => {
                   />
                   <path
                     d=M2.05,7.377a.098.098,0,01-.136.036A4,4,0,013.483.033a.098.098,0,01.11.088l.079.756a.103.103,0,01-.089.111,3.04,3.04,0,00-1.189,5.593c.047.029.064.09.036.138l-.38.658z
-                    fill=url(#___SVG_ID__0__0___)
+                    fill=url(#___EAGLE_SVG_ID__0__0___)
                   />
                   <defs>
                     <radialgradient
@@ -1627,7 +1627,7 @@ describe("StatusCapsule h5_css", () => {
                       cy=0
                       gradientTransform=rotate(-77.196,5.51,2.19),scale(6.94185)
                       gradientUnits=userSpaceOnUse
-                      id=___SVG_ID__0__0___
+                      id=___EAGLE_SVG_ID__0__0___
                       r=1
                     >
                       <stop
@@ -1769,7 +1769,7 @@ describe("StatusCapsule h5_css", () => {
                   />
                   <path
                     d=M2.05,7.377a.098.098,0,01-.136.036A4,4,0,013.483.033a.098.098,0,01.11.088l.079.756a.103.103,0,01-.089.111,3.04,3.04,0,00-1.189,5.593c.047.029.064.09.036.138l-.38.658z
-                    fill=url(#___SVG_ID__1__0___)
+                    fill=url(#___EAGLE_SVG_ID__1__0___)
                   />
                   <defs>
                     <radialgradient
@@ -1777,7 +1777,7 @@ describe("StatusCapsule h5_css", () => {
                       cy=0
                       gradientTransform=rotate(-77.196,5.51,2.19),scale(6.94185)
                       gradientUnits=userSpaceOnUse
-                      id=___SVG_ID__1__0___
+                      id=___EAGLE_SVG_ID__1__0___
                       r=1
                     >
                       <stop
@@ -1919,7 +1919,7 @@ describe("StatusCapsule h5_css", () => {
                   />
                   <path
                     d=M2.05,7.377a.098.098,0,01-.136.036A4,4,0,013.483.033a.098.098,0,01.11.088l.079.756a.103.103,0,01-.089.111,3.04,3.04,0,00-1.189,5.593c.047.029.064.09.036.138l-.38.658z
-                    fill=url(#___SVG_ID__2__0___)
+                    fill=url(#___EAGLE_SVG_ID__2__0___)
                   />
                   <defs>
                     <radialgradient
@@ -1927,7 +1927,7 @@ describe("StatusCapsule h5_css", () => {
                       cy=0
                       gradientTransform=rotate(-77.196,5.51,2.19),scale(6.94185)
                       gradientUnits=userSpaceOnUse
-                      id=___SVG_ID__2__0___
+                      id=___EAGLE_SVG_ID__2__0___
                       r=1
                     >
                       <stop
@@ -2069,7 +2069,7 @@ describe("StatusCapsule h5_css", () => {
                   />
                   <path
                     d=M2.05,7.377a.098.098,0,01-.136.036A4,4,0,013.483.033a.098.098,0,01.11.088l.079.756a.103.103,0,01-.089.111,3.04,3.04,0,00-1.189,5.593c.047.029.064.09.036.138l-.38.658z
-                    fill=url(#___SVG_ID__3__0___)
+                    fill=url(#___EAGLE_SVG_ID__3__0___)
                   />
                   <defs>
                     <radialgradient
@@ -2077,7 +2077,7 @@ describe("StatusCapsule h5_css", () => {
                       cy=0
                       gradientTransform=rotate(-77.196,5.51,2.19),scale(6.94185)
                       gradientUnits=userSpaceOnUse
-                      id=___SVG_ID__3__0___
+                      id=___EAGLE_SVG_ID__3__0___
                       r=1
                     >
                       <stop
@@ -2219,7 +2219,7 @@ describe("StatusCapsule h5_css", () => {
                   />
                   <path
                     d=M2.05,7.377a.098.098,0,01-.136.036A4,4,0,013.483.033a.098.098,0,01.11.088l.079.756a.103.103,0,01-.089.111,3.04,3.04,0,00-1.189,5.593c.047.029.064.09.036.138l-.38.658z
-                    fill=url(#___SVG_ID__4__0___)
+                    fill=url(#___EAGLE_SVG_ID__4__0___)
                   />
                   <defs>
                     <radialgradient
@@ -2227,7 +2227,7 @@ describe("StatusCapsule h5_css", () => {
                       cy=0
                       gradientTransform=rotate(-77.196,5.51,2.19),scale(6.94185)
                       gradientUnits=userSpaceOnUse
-                      id=___SVG_ID__4__0___
+                      id=___EAGLE_SVG_ID__4__0___
                       r=1
                     >
                       <stop
@@ -2390,7 +2390,7 @@ describe("StatusCapsule h5_css", () => {
                   />
                   <path
                     d=M2.05,7.377a.098.098,0,01-.136.036A4,4,0,013.483.033a.098.098,0,01.11.088l.079.756a.103.103,0,01-.089.111,3.04,3.04,0,00-1.189,5.593c.047.029.064.09.036.138l-.38.658z
-                    fill=url(#___SVG_ID__5__0___)
+                    fill=url(#___EAGLE_SVG_ID__5__0___)
                   />
                   <defs>
                     <radialgradient
@@ -2398,7 +2398,7 @@ describe("StatusCapsule h5_css", () => {
                       cy=0
                       gradientTransform=rotate(-77.196,5.51,2.19),scale(6.94185)
                       gradientUnits=userSpaceOnUse
-                      id=___SVG_ID__5__0___
+                      id=___EAGLE_SVG_ID__5__0___
                       r=1
                     >
                       <stop
@@ -2540,7 +2540,7 @@ describe("StatusCapsule h5_css", () => {
                   />
                   <path
                     d=M2.05,7.377a.098.098,0,01-.136.036A4,4,0,013.483.033a.098.098,0,01.11.088l.079.756a.103.103,0,01-.089.111,3.04,3.04,0,00-1.189,5.593c.047.029.064.09.036.138l-.38.658z
-                    fill=url(#___SVG_ID__6__0___)
+                    fill=url(#___EAGLE_SVG_ID__6__0___)
                   />
                   <defs>
                     <radialgradient
@@ -2548,7 +2548,7 @@ describe("StatusCapsule h5_css", () => {
                       cy=0
                       gradientTransform=rotate(-77.196,5.51,2.19),scale(6.94185)
                       gradientUnits=userSpaceOnUse
-                      id=___SVG_ID__6__0___
+                      id=___EAGLE_SVG_ID__6__0___
                       r=1
                     >
                       <stop
@@ -2690,7 +2690,7 @@ describe("StatusCapsule h5_css", () => {
                   />
                   <path
                     d=M2.05,7.377a.098.098,0,01-.136.036A4,4,0,013.483.033a.098.098,0,01.11.088l.079.756a.103.103,0,01-.089.111,3.04,3.04,0,00-1.189,5.593c.047.029.064.09.036.138l-.38.658z
-                    fill=url(#___SVG_ID__7__0___)
+                    fill=url(#___EAGLE_SVG_ID__7__0___)
                   />
                   <defs>
                     <radialgradient
@@ -2698,7 +2698,7 @@ describe("StatusCapsule h5_css", () => {
                       cy=0
                       gradientTransform=rotate(-77.196,5.51,2.19),scale(6.94185)
                       gradientUnits=userSpaceOnUse
-                      id=___SVG_ID__7__0___
+                      id=___EAGLE_SVG_ID__7__0___
                       r=1
                     >
                       <stop
