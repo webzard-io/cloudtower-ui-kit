@@ -9,20 +9,37 @@ export const BlankStateWrapper = css`
   align-items: center;
   justify-content: center;
   color: var(--text-neutral-quaternary);
+  :where(:root[data-theme="dark"]) & {
+    color: var(--text-neutral-tertiary);
+  }
   &.large {
     max-width: 648px;
   }
   &.medium {
     max-width: 412px;
   }
+  &.small {
+    max-width: 592px;
+  }
+  &.area {
+    padding: 24px 32px;
+    border-radius: 8px;
+  }
   &.gray {
     background-color: var(--fill-neutral-trans-1);
+    :where(:root[data-theme="dark"]) & {
+      background-color: var(--fill-neutral-lightwhite);
+    }
   }
   &.white {
     background-color: var(--fill-neutral-lightwhite);
   }
   .title {
     margin-bottom: 4px;
+  }
+  &.small .title,
+  &.area .title {
+    margin-bottom: 2px;
   }
   .title,
   .desc {
