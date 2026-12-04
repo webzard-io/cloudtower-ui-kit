@@ -478,7 +478,12 @@ describe("Table h5_css", () => {
             .ant-table-expanded-row-fixed {
               font-weight: bold;
               font-size: 20px;
-              color: var(--gray-gray-a60-7);
+              line-height: 24px;
+              color: var(--text-neutral-quaternary);
+
+              :where(:root[data-theme="dark"]) & {
+                color: var(--text-neutral-tertiary);
+              }
             }
           }
           th.ant-table-cell-scrollbar,
