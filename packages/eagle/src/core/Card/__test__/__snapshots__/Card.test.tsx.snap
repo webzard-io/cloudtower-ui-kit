@@ -21,7 +21,7 @@ exports[`card -- mount and unmount test > can mount and unmount without error 1`
   >
     <div
       class=card-title,
-  color: var(--gray-gray-80);
+  color: var(--text-neutral-primary);
   padding: 7px 12px;
   display: flex;
   justify-content: space-between;
@@ -35,7 +35,7 @@ exports[`card -- mount and unmount test > can mount and unmount without error 1`
       color: var(--text-neutral-primary);
 
       &.is-open {
-        color: var(--gray-gray-80);
+        color: var(--text-neutral-primary);
         font-weight: 600;
 
         .collapse-arrow {
@@ -57,7 +57,7 @@ exports[`card -- mount and unmount test > can mount and unmount without error 1`
     flex-grow: 1;
     font-size: 12px;
     line-height: 18px;
-    color: var(--gray-gray-80);
+    color: var(--text-neutral-primary);
     font-weight: 700;
   }
 
