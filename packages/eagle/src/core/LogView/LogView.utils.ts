@@ -1,4 +1,5 @@
 import type { Terminal } from "@xterm/xterm";
+
 import { loadEventSourceModule as loadEventSourceModuleUntyped } from "./LogView.eventSourceLoader";
 import type { EventSourceOptions } from "./LogView.types";
 

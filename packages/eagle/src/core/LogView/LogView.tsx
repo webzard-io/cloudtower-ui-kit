@@ -9,8 +9,8 @@ import {
   XmarkCloseCircleFill16OntintLightIcon,
 } from "@cloudtower/icons-react";
 import { cx } from "@linaria/core";
-import { useEagleTheme } from "@src/core/ConfigProvider";
 import { SearchInput } from "@src/core";
+import { useEagleTheme } from "@src/core/ConfigProvider";
 import Icon from "@src/core/Icon";
 import { Show } from "@src/coreX";
 import useParrotTranslation from "@src/hooks/useParrotTranslation";
@@ -27,7 +27,7 @@ import {
   LogViewInnerContaier,
   SearchInputStyle,
 } from "./LogView.style";
-import { getLogViewTheme, getLogViewSearchOptions } from "./LogView.theme";
+import { getLogViewSearchOptions,getLogViewTheme } from "./LogView.theme";
 import type { EventSourceOptions, LogViewProps } from "./LogView.types";
 import {
   copySelectLines,
@@ -147,17 +147,7 @@ const useLogViewEventSource = ({
       if (reconnectFnRef.current === setupEventSource)
         reconnectFnRef.current = null;
     };
-  }, [
-    enabled,
-    terminal,
-    url,
-    closeEventName,
-    errorEventName,
-    messageEventName,
-    openEventName,
-    reconnect,
-    reconnectWait,
-  ]);
+  }, [enabled, terminal, url, closeEventName, errorEventName, messageEventName, openEventName, reconnect, reconnectWait, setEventSourceError, setHasData]);
 
   return {
     reconnectFnRef,
@@ -343,7 +333,7 @@ export const LogView: React.FC<LogViewProps> = ({
       disposed = true;
       terminal?.dispose();
     };
-  }, [rows, scrollback, searchHighlightLimit]);
+  }, [content, rows, scrollback, searchHighlightLimit]);
 
   useEffect(() => {
     if (!readyTerminal || !terminalContainerRef.current) return;
@@ -435,7 +425,7 @@ export const LogView: React.FC<LogViewProps> = ({
       setEventSourceError(null);
       eventSourceReconnectFnRef.current();
     }
-  }, []);
+  }, [eventSourceReconnectFnRef]);
 
   // 渲染自定义内容
   const renderCustomContent = () => {
