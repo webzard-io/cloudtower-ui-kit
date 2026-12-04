@@ -23,7 +23,7 @@ describe("ExpandableList h5_css", () => {
           class=ant-collapse,ant-collapse-borderless,ant-collapse-icon-position-right,
         .ant-collapse-item {
           border: 0px;
-          background-color: $fills-light-white;
+          background-color: var(--fill-neutral-white);
 
           .ant-collapse-header {
             padding-top: 0px;
@@ -58,10 +58,11 @@ describe("ExpandableList h5_css", () => {
         border-radius: 6px;
         padding: 4px;
         &:hover {
-          background-color: $fill-outstanding-light;
+          background-color: var(--fill-outstanding-light);
           svg {
             path {
               fill: blue;
+              fill-opacity: 0.6;
             }
           }
         }
@@ -76,8 +77,7 @@ describe("ExpandableList h5_css", () => {
                 >
                   <path
                     d=M3.05,6.159a.5.5,0,11.707-.707L8,9.695l4.243-4.243a.5.5,0,11.707.707l-3.89,3.89c-.349.348-.537.527-.751.597a1,1,0,01-.618,0c-.214-.07-.402-.249-.752-.598L3.05,6.159z
-                    fill=#2C3852
-                    fill-opacity=0.6
+                    fill=var(--text-neutral-tertiary,,rgba(44,,56,,82,,0.6))
                   />
                 </svg>
               </div>
@@ -89,8 +89,8 @@ describe("ExpandableList h5_css", () => {
           height: 24px;
           width: 24px;
           border-radius: 20px;
-          color: $text-light-general;
-          background: $fill-light-element-container-outstanding;
+          color: var(--text-colorful-outstanding);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -121,7 +121,7 @@ describe("ExpandableList h5_css", () => {
           class=ant-collapse,ant-collapse-borderless,ant-collapse-icon-position-right,
         .ant-collapse-item {
           border: 0px;
-          background-color: $fills-light-white;
+          background-color: var(--fill-neutral-white);
 
           .ant-collapse-header {
             padding-top: 0px;
@@ -156,10 +156,11 @@ describe("ExpandableList h5_css", () => {
         border-radius: 6px;
         padding: 4px;
         &:hover {
-          background-color: $fill-outstanding-light;
+          background-color: var(--fill-outstanding-light);
           svg {
             path {
               fill: blue;
+              fill-opacity: 0.6;
             }
           }
         }
@@ -174,8 +175,7 @@ describe("ExpandableList h5_css", () => {
                 >
                   <path
                     d=M3.05,6.159a.5.5,0,11.707-.707L8,9.695l4.243-4.243a.5.5,0,11.707.707l-3.89,3.89c-.349.348-.537.527-.751.597a1,1,0,01-.618,0c-.214-.07-.402-.249-.752-.598L3.05,6.159z
-                    fill=#2C3852
-                    fill-opacity=0.6
+                    fill=var(--text-neutral-tertiary,,rgba(44,,56,,82,,0.6))
                   />
                 </svg>
               </div>
@@ -187,8 +187,8 @@ describe("ExpandableList h5_css", () => {
           height: 24px;
           width: 24px;
           border-radius: 20px;
-          color: $text-light-general;
-          background: $fill-light-element-container-outstanding;
+          color: var(--text-colorful-outstanding);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -232,7 +232,7 @@ describe("ExpandableList h5_css", () => {
           class=ant-collapse,ant-collapse-borderless,ant-collapse-icon-position-right,
         .ant-collapse-item {
           border: 0px;
-          background-color: $fills-light-white;
+          background-color: var(--fill-neutral-white);
 
           .ant-collapse-header {
             padding-top: 0px;
@@ -267,10 +267,11 @@ describe("ExpandableList h5_css", () => {
         border-radius: 6px;
         padding: 4px;
         &:hover {
-          background-color: $fill-outstanding-light;
+          background-color: var(--fill-outstanding-light);
           svg {
             path {
               fill: blue;
+              fill-opacity: 0.6;
             }
           }
         }
@@ -285,8 +286,7 @@ describe("ExpandableList h5_css", () => {
                 >
                   <path
                     d=M3.05,6.159a.5.5,0,11.707-.707L8,9.695l4.243-4.243a.5.5,0,11.707.707l-3.89,3.89c-.349.348-.537.527-.751.597a1,1,0,01-.618,0c-.214-.07-.402-.249-.752-.598L3.05,6.159z
-                    fill=#2C3852
-                    fill-opacity=0.6
+                    fill=var(--text-neutral-tertiary,,rgba(44,,56,,82,,0.6))
                   />
                 </svg>
               </div>
@@ -298,8 +298,8 @@ describe("ExpandableList h5_css", () => {
           height: 24px;
           width: 24px;
           border-radius: 20px;
-          color: $text-light-general;
-          background: $fill-light-element-container-outstanding;
+          color: var(--text-colorful-outstanding);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -343,7 +343,7 @@ describe("ExpandableList h5_css", () => {
           class=ant-collapse,ant-collapse-borderless,ant-collapse-icon-position-right,
         .ant-collapse-item {
           border: 0px;
-          background-color: $fills-light-white;
+          background-color: var(--fill-neutral-white);
 
           .ant-collapse-header {
             padding-top: 0px;
@@ -386,8 +386,8 @@ describe("ExpandableList h5_css", () => {
           height: 24px;
           width: 24px;
           border-radius: 20px;
-          color: $text-light-general;
-          background: $fill-light-element-container-outstanding;
+          color: var(--text-colorful-outstanding);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -420,7 +420,7 @@ describe("ExpandableList h5_css", () => {
           class=ant-collapse,ant-collapse-borderless,ant-collapse-icon-position-right,
         .ant-collapse-item {
           border: 0px;
-          background-color: $fills-light-white;
+          background-color: var(--fill-neutral-white);
 
           .ant-collapse-header {
             padding-top: 0px;
@@ -463,8 +463,8 @@ describe("ExpandableList h5_css", () => {
           height: 24px;
           width: 24px;
           border-radius: 20px;
-          color: $text-light-general;
-          background: $fill-light-element-container-outstanding;
+          color: var(--text-colorful-outstanding);
+          background: var(--fill-outstanding-light);
           display: flex;
           align-items: center;
           justify-content: center;

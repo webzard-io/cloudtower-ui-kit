@@ -22,7 +22,7 @@ const Col = styled.div`
   font-size: 12px;
   line-height: 18px;
   padding: 8px 0;
-  box-shadow: inset 0px -1px 0px rgba(213, 219, 227, 0.6);
+  box-shadow: inset 0px -1px 0px var(--stroke-neutral-trans-1);
 
   &:last-of-type {
     box-shadow: none;
@@ -50,13 +50,13 @@ const Col = styled.div`
 
   .col-label {
     width: 216px;
-    color: $text-secondary-light;
+    color: var(--text-neutral-tertiary);
     margin-right: 12px;
     flex-shrink: 0;
   }
 
   .col-content {
-    color: $text-primary-light;
+    color: var(--gray-gray-80);
 
     /* make btn link in info row have the same height as normal text */
     .ant-btn.ant-btn-link {

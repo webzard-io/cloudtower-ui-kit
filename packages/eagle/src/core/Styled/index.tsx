@@ -117,13 +117,13 @@ export const FormWrapper = styled.div`
   label {
     font-size: 13px;
     line-height: 20px;
-    color: $text-secondary-light;
+    color: var(--text-neutral-tertiary);
   }
 
   .title {
     font-size: 14px;
     line-height: 20px;
-    color: $text-primary-light;
+    color: var(--gray-gray-80);
     margin-bottom: 12px;
   }
 
@@ -134,7 +134,7 @@ export const FormWrapper = styled.div`
 
 export const FormSectionTitle = styled.h4`
   padding: 25px 0 15px 0;
-  border-bottom: 1px solid #e1e5eb;
+  border-bottom: 1px solid var(--stroke-neutral-trans-1);
   margin-bottom: 16px;
 `;
 
@@ -157,14 +157,14 @@ export const FormField = styled.div`
 `;
 
 export const ErrorSpan = styled.span`
-  color: $red;
+  color: var(--text-colorful-serious);
   margin-right: 10px;
 `;
 
 export const Divider = styled.div`
   width: 100%;
   height: 1px;
-  background: rgba(213, 219, 227, 0.6);
+  background: var(--fill-neutral-trans-3);
   margin: 24px 0;
 `;
 
@@ -179,7 +179,7 @@ export const Dot = styled.span`
   display: inline-block;
   width: 4px;
   height: 4px;
-  background: #8e9aa9;
+  background: var(--text-neutral-quaternary);
   opacity: 0.4;
   border-radius: 50%;
   margin: 0 4px;
@@ -216,18 +216,24 @@ export const TagSpan = styled.span<{ color: TagColor }>`
   font-size: 12px;
   line-height: 18px;
   font-weight: bold;
-  color: $white;
+  color: var(--text-neutral-ontint);
   padding: 0 4px;
   border-radius: 4px;
   display: inline-block;
   background: ${({ color }) => {
     switch (color) {
+      // TagColor variant name.
+      // ast-grep-ignore: no-hardcoded-color-tsx
       case "red":
-        return "linear-gradient(262.79deg, #FA5F3C 0%, #FF9412 100%)";
+        return "var(--gradient-red-1)";
+      // TagColor variant name.
+      // ast-grep-ignore: no-hardcoded-color-tsx
       case "yellow":
-        return "linear-gradient(260.13deg, #FFA600 0%, #FFD900 100%)";
+        return "var(--gradient-yellow-1)";
+      // TagColor variant name.
+      // ast-grep-ignore: no-hardcoded-color-tsx
       case "blue":
-        return "linear-gradient(276.05deg, #0066FF 10.65%, #5CA8FF 89.35%)";
+        return "var(--gradient-blue-1)";
     }
   }};
   &:not(:first-child) {
@@ -246,11 +252,11 @@ export const FullView = styled.div`
 export const NameTag = styled.span`
   font-size: 90%;
   font-weight: bold;
-  background-color: rgba(240, 243, 247, 0.6);
+  background-color: var(--fill-neutral-trans-1);
   padding: 1px 4px 1px;
   margin-left: 2px;
   margin-right: 2px;
-  border: 1px solid rgba(213, 219, 227, 0.6);
+  border: 1px solid var(--stroke-neutral-trans-2);
   border-radius: 4px;
 `;
 
@@ -278,15 +284,15 @@ export const FormItemDiv = styled.div`
     margin-top: 4px;
     width: 100%;
     padding: 14px;
-    background: #f2f4f6;
+    background: var(--fill-neutral-opaque-1);
     font-size: 13px;
     line-height: 1.8;
-    color: #8e9aa9;
+    color: var(--text-neutral-tertiary);
   }
   .form-item-label {
     padding-right: 12px;
     font-size: 13px;
-    color: $text-secondary-light;
+    color: var(--text-neutral-tertiary);
 
     &.label-right {
       text-align: right;
@@ -310,7 +316,7 @@ export const FormItemDiv = styled.div`
     }
   }
   .form-item-error {
-    color: $red;
+    color: var(--text-colorful-serious);
     height: 0;
     overflow: hidden;
   }
@@ -323,8 +329,8 @@ export const FormItemDiv = styled.div`
     .form-item-control.field-error .form-item-error {
       > input:not(.ant-input),
       :not(.ant-select) input {
-        border: 1px solid $red;
-        color: $red;
+        border: 1px solid var(--stroke-serious-base);
+        color: var(--text-colorful-serious);
       }
     }
   }
@@ -337,11 +343,11 @@ export const FormItemDiv = styled.div`
  * 注意：默认字体大小为 12px，可通过 --field-title-font-size CSS 变量覆盖
  */
 export const FieldTitle = styled.div`
-  color: $gray-80;
+  color: var(--gray-gray-80);
   font-size: var(--field-title-font-size, 12px);
   font-weight: bold;
   padding-bottom: 6px;
-  border-bottom: 1px solid rgba(213, 219, 227, 0.6);
+  border-bottom: 1px solid var(--stroke-neutral-trans-2);
   margin-bottom: 16px;
 
   &:not(:first-of-type) {
@@ -364,7 +370,7 @@ export const ExpandArrow = styled.i`
     width: 1px;
     height: 6px;
     border-radius: 1px;
-    background: $gray-50;
+    background: var(--gray-gray-50);
     position: relative;
     right: 2px;
     transform: rotate(-45deg);
@@ -379,14 +385,14 @@ export const ExpandArrow = styled.i`
 export const WarningAlert = css`
   &.ant-alert-warning {
     border: 0;
-    background: rgba(255, 187, 0, 0.1);
+    background: var(--fill-notice-light);
     border-radius: 6px;
   }
   &.ant-alert,
   .ant-alert-message {
-    color: #e07f00;
+    color: var(--text-colorful-noticedark);
     .dashed-border-bottom {
-      border-bottom-color: #e07f00;
+      border-bottom-color: var(--text-colorful-noticedark);
     }
   }
 `;
@@ -395,9 +401,9 @@ export const NoticeAlert = css`
   display: flex;
   flex-direction: row;
   padding: 7px 12px;
-  background: rgba(255, 187, 0, 0.1);
+  background: var(--fill-notice-light);
   border-radius: 6px;
-  color: $fills-light-notice-notice-dark;
+  color: var(--text-colorful-noticedark);
   font-size: 12px;
   line-height: 18px;
   .icon-wrapper {
@@ -410,9 +416,9 @@ export const NormalAlert = css`
   display: flex;
   flex-direction: row;
   padding: 7px 12px;
-  background: rgba(225, 230, 241, 0.6);
+  background: var(--fill-neutral-trans-2);
   border-radius: 6px;
-  color: $text-light-secondary;
+  color: var(--text-neutral-tertiary);
   font-size: 12px;
   line-height: 18px;
   .icon-wrapper {
@@ -425,9 +431,9 @@ export const InfoAlert = css`
   display: flex;
   flex-direction: row;
   padding: 7px 12px;
-  background: rgba(0, 136, 255, 0.1);
+  background: var(--fill-outstanding-light);
   border-radius: 6px;
-  color: $fills-light-general-general-dark;
+  color: var(--text-colorful-outstanding);
   font-size: 12px;
   line-height: 18px;
   .icon-wrapper {
@@ -437,14 +443,14 @@ export const InfoAlert = css`
 `;
 
 export const Description = styled.div`
-  color: $text-light-secondary;
+  color: var(--text-neutral-tertiary);
   margin-top: 5px;
   font-size: 12px;
   line-height: 18px;
 `;
 
 export const SelectOptionDisabledText = styled.div`
-  color: $text-light-serious;
+  color: var(--text-colorful-serious);
   font-size: 12px;
   white-space: pre-wrap;
 `;
@@ -459,16 +465,16 @@ export const OperationWraper = styled.div`
 `;
 
 export const TertiaryText = styled.div`
-  color: $text-light-tertiary;
+  color: var(--text-neutral-quaternary);
 `;
 
 export const InputStyle = css`
   &.ant-input {
     padding: 5px 12px;
     line-height: 20px;
-    color: $text-primary-light;
+    color: var(--gray-gray-80);
     border-radius: 6px;
-    border-color: $strokes-light-trans-3;
+    border-color: var(--stroke-neutral-trans-3);
     transition:
       height 240ms ease 8ms,
       border 160ms ease 8ms,
@@ -489,8 +495,8 @@ export const InputStyle = css`
   &.ant-input-number:not([disabled]) {
     &:hover,
     &.__pseudo-states-hover {
-      border-color: $strokes-light-trans-4;
-      box-shadow: $shadow-light-hover;
+      border-color: var(--stroke-neutral-trans-4);
+      box-shadow: var(--effect-outline-hover);
       z-index: $input-hover-index;
     }
 
@@ -498,8 +504,8 @@ export const InputStyle = css`
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: $blue;
-      box-shadow: $shadow-light-active;
+      border-color: var(--stroke-outstanding-base);
+      box-shadow: var(--effect-outline-activeFocus);
       z-index: $input-hover-index;
     }
   }
@@ -507,21 +513,21 @@ export const InputStyle = css`
   &.ant-input.error:not([disabled]),
   &.ant-picker.error:not([disabled]),
   &.ant-input-number.error:not([disabled]) {
-    border-color: $red;
-    color: $red;
+    border-color: var(--stroke-serious-base);
+    color: var(--text-colorful-serious);
 
     &:hover,
     &.__pseudo-states-hover {
-      border-color: $red;
-      box-shadow: $shadow-light-hover;
+      border-color: var(--stroke-serious-base);
+      box-shadow: var(--effect-outline-hover);
     }
 
     &:active,
     &:focus,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: $red;
-      box-shadow: $shadow-light-error;
+      border-color: var(--stroke-serious-base);
+      box-shadow: var(--effect-outline-error);
     }
   }
 
@@ -529,17 +535,17 @@ export const InputStyle = css`
   &.ant-input.ant-input-disabled,
   &.ant-input-number[disabled],
   &.ant-input-number.ant-input-number-disabled {
-    background: $fills-trans-terdiary-light;
-    color: $text-light-tertiary;
-    border-color: $strokes-light-trans-3;
+    background: var(--fill-neutral-trans-3);
+    color: var(--text-neutral-quaternary);
+    border-color: var(--stroke-neutral-trans-3);
   }
 
   &.ant-input-affix-wrapper {
     padding: 5px 12px;
     border-radius: 6px;
-    border-color: $strokes-light-trans-3;
+    border-color: var(--stroke-neutral-trans-3);
     line-height: 20px;
-    color: $text-primary-light;
+    color: var(--gray-gray-80);
     transition:
       height 240ms ease 8ms,
       border 160ms ease 8ms,
@@ -547,7 +553,7 @@ export const InputStyle = css`
 
     .ant-input-suffix,
     .ant-input-prefix {
-      color: $text-secondary-light;
+      color: var(--text-neutral-tertiary);
     }
   }
 
@@ -564,8 +570,8 @@ export const InputStyle = css`
   &.ant-input-affix-wrapper:not(.ant-input-affix-wrapper-disabled) {
     &:hover,
     &.__pseudo-states-hover {
-      border-color: $strokes-light-trans-4;
-      box-shadow: $shadow-light-hover;
+      border-color: var(--stroke-neutral-trans-4);
+      box-shadow: var(--effect-outline-hover);
     }
 
     &:active,
@@ -573,21 +579,21 @@ export const InputStyle = css`
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: $blue;
-      box-shadow: $shadow-light-active;
+      border-color: var(--stroke-outstanding-base);
+      box-shadow: var(--effect-outline-activeFocus);
     }
   }
 
   &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-    border-color: $red;
+    border-color: var(--stroke-serious-base);
     > .ant-input {
-      color: $red;
+      color: var(--text-colorful-serious);
     }
 
     &:hover,
     &.__pseudo-states-hover {
-      border-color: $red;
-      box-shadow: $shadow-light-hover;
+      border-color: var(--stroke-serious-base);
+      box-shadow: var(--effect-outline-hover);
     }
 
     &:active,
@@ -595,15 +601,15 @@ export const InputStyle = css`
     &.ant-input-affix-wrapper-focused,
     &.__pseudo-states-active,
     &.__pseudo-states-focus {
-      border-color: $red;
-      box-shadow: $shadow-light-error;
+      border-color: var(--stroke-serious-base);
+      box-shadow: var(--effect-outline-error);
     }
   }
 
   &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
-    background: $fills-trans-terdiary-light;
-    color: $text-light-tertiary;
-    border-color: $strokes-light-trans-3;
+    background: var(--fill-neutral-trans-3);
+    color: var(--text-neutral-quaternary);
+    border-color: var(--stroke-neutral-trans-3);
   }
 
   @at-root {
@@ -637,7 +643,7 @@ export const InputStyle = css`
 
 export const KitInputStyle = css`
   &.input-tags {
-    border: 1px solid rgba(213, 219, 227, 0.6);
+    border: 1px solid var(--stroke-neutral-trans-2);
     border-radius: 4px;
   }
   &.input-tags {
@@ -648,8 +654,8 @@ export const KitInputStyle = css`
     transition: border 150ms;
 
     &:hover {
-      border-color: $blue-60;
-      box-shadow: 0 0 0px 2px rgba($blue-60, 0.1);
+      border-color: var(--stroke-outstanding-base);
+      box-shadow: var(--effect-outline-hover);
     }
 
     &.kit-input-suffix-wrapper {
@@ -669,11 +675,11 @@ export const KitInputStyle = css`
       top: 50%;
       transform: translateY(-50%);
       .anticon-close-circle {
-        color: rgba(0, 0, 0, 0.25);
+        color: var(--text-neutral-quaternary);
         font-size: 12px;
         cursor: pointer;
         &:hover {
-          color: rgba(0, 0, 0, 0.45);
+          color: var(--text-neutral-tertiary);
         }
       }
     }
@@ -772,7 +778,7 @@ export const ContentWrapper = styled.div`
 export const Desc = styled.div`
   font-size: 14px;
   font-weight: 500;
-  color: #3e4652;
+  color: var(--text-neutral-primary);
   line-height: 18px;
 
   & + & {
@@ -786,7 +792,7 @@ export const Desc = styled.div`
 
 export const LightDesc = styled(Desc)`
   font-size: 12px;
-  color: $gray-a60-8;
+  color: var(--text-neutral-tertiary);
   margin-top: 12px;
 `;
 
@@ -804,7 +810,7 @@ export const radioStyle = css`
     font-size: 14px;
     font-weight: 500;
     line-height: 32px;
-    color: #3e4652;
+    color: var(--text-neutral-primary);
   }
 `;
 
@@ -812,8 +818,8 @@ export const CannotOperationInfo = css`
   margin-top: 16px;
   padding: 8px;
   border-radius: 6px;
-  background: $fills-element-light-container-general;
-  color: $text-light-secondary;
+  background: var(--fill-neutral-trans-2);
+  color: var(--text-neutral-tertiary);
   font-size: 12px;
   div {
     line-height: 20px;

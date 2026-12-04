@@ -3,7 +3,7 @@ import { css } from "@linaria/core";
 import { styled } from "@linaria/react";
 import Icon from "@src/core/Icon";
 import { Typo } from "@src/core/Typo";
-import { Color } from "@src/styles/token";
+import { Color } from "@src/styles/token/color";
 import { Tag as AntdTag } from "antd";
 import cs from "classnames";
 import React from "react";
@@ -29,14 +29,14 @@ const StatusCapsuleStyle = css`
   height: 22px;
 
   &.ant-tag.#{$prefix}.off-white {
-    background-color: $fill-neutral-trans-1 !important;
+    background-color: var(--fill-neutral-trans-1) !important;
     &.tag-hover:hover,
     &.__pseudo-states-hover {
-      background-color: $fill-neutral-trans-2 !important;
+      background-color: var(--fill-neutral-trans-2) !important;
     }
   }
   &.ant-tag.#{$prefix} {
-    color: $text-neutral-primary;
+    color: var(--text-neutral-primary);
     .#{$prefix}-icon {
       margin-right: 6px;
     }
@@ -45,53 +45,53 @@ const StatusCapsuleStyle = css`
       color: ${Color.text.neutral.tertiary};
     }
     &.ant-tag-blue {
-      background-color: $fill-outstanding-light;
+      background-color: var(--fill-outstanding-capsule);
       .#{$prefix}-icon {
-        background-color: $fill-outstanding-base;
+        background-color: var(--fill-outstanding-indicator);
       }
       &.tag-hover:hover,
       &.__pseudo-states-hover {
-        background-color: $fill-outstanding-light-hover;
+        background-color: var(--fill-outstanding-capsulehover);
       }
     }
     &.ant-tag-red {
-      background-color: $fill-serious-light;
+      background-color: var(--fill-serious-capsule);
       .#{$prefix}-icon {
-        background-color: $fill-serious-base;
+        background-color: var(--fill-serious-indicator);
       }
       &.tag-hover:hover,
       &.__pseudo-states-hover {
-        background-color: $fill-serious-light-hover;
+        background-color: var(--fill-serious-capsulehover);
       }
     }
     &.ant-tag-yellow {
-      background-color: $fill-notice-light;
+      background-color: var(--fill-notice-capsule);
       .#{$prefix}-icon {
-        background-color: $fill-notice-base;
+        background-color: var(--fill-notice-indicator);
       }
       &.tag-hover:hover,
       &.__pseudo-states-hover {
-        background-color: $fill-notice-light-hover;
+        background-color: var(--fill-notice-capsulehover);
       }
     }
     &.ant-tag-green {
-      background-color: $fill-positive-light;
+      background-color: var(--fill-positive-capsule);
       .#{$prefix}-icon {
-        background-color: $fill-positive-base;
+        background-color: var(--fill-positive-indicator);
       }
       &.tag-hover:hover,
       &.__pseudo-states-hover {
-        background-color: $fill-positive-light-hover;
+        background-color: var(--fill-positive-capsulehover);
       }
     }
     &.ant-tag-gray {
-      background-color: $fill-neutral-trans-2;
+      background-color: var(--fill-neutral-capsule);
       .#{$prefix}-icon:not(.ui-kit-status-capsule-icon-loading) {
-        background-color: $gray-70;
+        background-color: var(--fill-neutral-indicator);
       }
       &.tag-hover:hover,
       &.__pseudo-states-hover {
-        background-color: $fill-neutral-trans-3-trans-2-hover;
+        background-color: var(--fill-neutral-capsulehover);
       }
     }
   }

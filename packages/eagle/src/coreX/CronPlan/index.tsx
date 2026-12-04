@@ -34,10 +34,10 @@ const CronPlanWrapper = css`
   width: 648px;
 
   &.active {
-    border-color: $blue-60;
+    border-color: var(--stroke-outstanding-base);
 
     > header {
-      background: rgba($blue-60, 0.1);
+      background: var(--fill-outstanding-light);
     }
   }
 
@@ -48,7 +48,7 @@ const CronPlanWrapper = css`
   .field-item {
     display: flex;
     padding: 10px 0;
-    border-bottom: 1px solid rgba(213, 219, 227, 0.6);
+    border-bottom: 1px solid var(--stroke-neutral-trans-2);
 
     &:last-child {
       border-bottom: none;
@@ -58,12 +58,12 @@ const CronPlanWrapper = css`
     label {
       line-height: 32px;
       width: 100px;
-      color: rgba(62, 70, 82, 0.6);
+      color: var(--text-neutral-secondary);
     }
   }
 
   .help {
-    color: rgba(62, 70, 82, 0.6);
+    color: var(--text-neutral-secondary);
     margin-top: 5px;
   }
 
@@ -84,7 +84,7 @@ const CronPlanHeader = css`
   }
 
   .retain {
-    color: rgba(129, 138, 153, 0.6);
+    color: var(--text-neutral-tertiary);
   }
 
   div.left {
@@ -120,7 +120,7 @@ const CronPlanHeader = css`
   .close {
     padding-left: 14px;
     margin-left: 14px;
-    border-left: 1px solid rgba(129, 138, 153, 0.6);
+    border-left: 1px solid var(--stroke-neutral-trans-2);
     cursor: pointer;
   }
 `;
@@ -128,22 +128,22 @@ const CronPlanHeader = css`
 const ModeTabs = css`
   .ant-btn.ant-btn-link {
     padding: 1px 10px;
-    color: rgba(62, 70, 82, 0.6);
+    color: var(--text-neutral-secondary);
     border-radius: 4px;
 
     &.active {
-      background: rgba(0, 128, 255, 0.1);
-      color: $blue;
+      background: var(--fill-outstanding-light);
+      color: var(--text-colorful-outstanding);
     }
   }
 
   padding-bottom: 4px;
-  border-bottom: 1px solid rgba(213, 219, 227, 0.6);
+  border-bottom: 1px solid var(--stroke-neutral-trans-2);
 `;
 
 const Wrapper = css`
   padding: 10px 0;
-  border-bottom: 1px solid rgba(213, 219, 227, 0.6);
+  border-bottom: 1px solid var(--stroke-neutral-trans-2);
 
   .ant-input,
   .ant-picker {
@@ -154,26 +154,26 @@ const Wrapper = css`
 
   .options {
     padding: 12px 0 12px 16px;
-    border-left: 2px solid rgba(129, 138, 153, 0.6);
+    border-left: 2px solid var(--stroke-neutral-trans-2);
     margin: 5px 0 5px 8px;
   }
   .week-day-option,
   .month-day-option {
-    background: #f5f7fa;
+    background: var(--fill-neutral-opaque-1);
     box-sizing: border-box;
     border-radius: 16px;
     margin-right: 8px;
 
     &:focus {
       color: inherit;
-      border-color: #d9d9d9;
+      border-color: var(--stroke-neutral-opaque-2);
     }
   }
   .week-day-option {
     &.active {
-      background-color: $blue;
-      border-color: $blue;
-      color: $white;
+      background-color: var(--fill-outstanding-base);
+      border-color: var(--fill-outstanding-base);
+      color: var(--text-neutral-ontint);
     }
     &.en-text {
       width: 110px;
@@ -186,9 +186,9 @@ const Wrapper = css`
     margin-bottom: 8px;
 
     &.active {
-      background-color: $blue;
-      border-color: $blue;
-      color: $white;
+      background-color: var(--fill-outstanding-bright);
+      border-color: var(--fill-outstanding-bright);
+      color: var(--text-neutral-ontint);
     }
   }
 `;

@@ -54,49 +54,49 @@ const TokenStyle = css`
       }
     }
     &.ant-tag-blue {
-      color: $fills-light-general-general;
-      background-color: $fills-light-general-general-light;
+      color: var(--text-colorful-outstanding);
+      background-color: var(--fill-outstanding-light);
     }
     &.ant-tag-red {
-      color: $fills-light-serious-serious;
-      background-color: $fills-light-serious-serious-light;
+      color: var(--text-colorful-serious);
+      background-color: var(--fill-serious-light);
     }
     &.ant-tag-yellow {
-      color: $fills-light-notice-notice-dark;
-      background-color: $fills-light-notice-notice-light;
+      color: var(--text-colorful-noticedark);
+      background-color: var(--fill-notice-light);
     }
     &.ant-tag-green {
-      color: $fills-light-positive-positive-dark;
-      background-color: $fills-light-positive-positive-light;
+      color: var(--text-colorful-positivedark);
+      background-color: var(--fill-positive-light);
     }
     &.ant-tag-gray {
-      color: $text-light-super;
-      background-color: $fills-element-light-container-general;
+      color: var(--text-neutral-super);
+      background-color: var(--fill-neutral-trans-2);
     }
     &.ant-tag-purple {
-      color: $text-colorful-purple;
-      background-color: $fill-purple-light;
+      color: var(--text-colorful-purple);
+      background-color: var(--fill-purple-light);
     }
 
     &.ui-kit-token-checked {
-      color: $text-light-on-tint;
+      color: var(--text-neutral-ontint);
       &.ant-tag-red {
-        background-color: $fills-light-serious-serious;
+        background-color: var(--fill-serious-base);
       }
       &.ant-tag-yellow {
-        background-color: $fills-light-notice-notice;
+        background-color: var(--fill-notice-base);
       }
       &.ant-tag-green {
-        background-color: $fills-light-positive-positive;
+        background-color: var(--fill-positive-base);
       }
       &.ant-tag-blue {
-        background-color: $fills-light-general-general;
+        background-color: var(--fill-outstanding-base);
       }
       &.ant-tag-gray {
-        background-color: $gray-70;
+        background-color: var(--gray-gray-70);
       }
       &.ant-tag-purple {
-        background-color: $fill-purple-base;
+        background-color: var(--fill-purple-base);
       }
     }
   }
