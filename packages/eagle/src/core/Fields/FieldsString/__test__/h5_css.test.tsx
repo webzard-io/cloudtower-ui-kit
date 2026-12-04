@@ -102,6 +102,7 @@ describe("Input h5_css", () => {
       ,
         &.ant-input {
           padding: 5px 12px;
+          font-size: 13px;
           line-height: 20px;
           color: var(--text-neutral-primary);
           border-radius: 5px;
@@ -114,11 +115,13 @@ describe("Input h5_css", () => {
 
         &.ant-input.ant-input-lg {
           padding: 8px 16px;
+          font-size: 14px;
           line-height: 22px;
         }
 
         &.ant-input.ant-input-sm {
           padding: 2px 8px;
+          font-size: 12px;
           line-height: 18px;
         }
 
@@ -178,8 +181,15 @@ describe("Input h5_css", () => {
           padding: 5px 12px;
           border-radius: 5px;
           border-color: var(--stroke-neutral-trans-3);
+          font-size: 13px;
           line-height: 20px;
           color: var(--text-neutral-primary);
+
+          .ant-input {
+            font-size: inherit;
+            line-height: inherit;
+            color: inherit;
+          }
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -238,11 +248,13 @@ describe("Input h5_css", () => {
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-lg {
           padding: 8px 16px;
+          font-size: 14px;
           line-height: 22px;
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-sm {
           padding: 2px 8px;
+          font-size: 12px;
           line-height: 18px;
         }
 
@@ -739,6 +751,7 @@ describe("Input h5_css", () => {
       ,
         &.ant-input {
           padding: 5px 12px;
+          font-size: 13px;
           line-height: 20px;
           color: var(--text-neutral-primary);
           border-radius: 5px;
@@ -751,11 +764,13 @@ describe("Input h5_css", () => {
 
         &.ant-input.ant-input-lg {
           padding: 8px 16px;
+          font-size: 14px;
           line-height: 22px;
         }
 
         &.ant-input.ant-input-sm {
           padding: 2px 8px;
+          font-size: 12px;
           line-height: 18px;
         }
 
@@ -815,8 +830,15 @@ describe("Input h5_css", () => {
           padding: 5px 12px;
           border-radius: 5px;
           border-color: var(--stroke-neutral-trans-3);
+          font-size: 13px;
           line-height: 20px;
           color: var(--text-neutral-primary);
+
+          .ant-input {
+            font-size: inherit;
+            line-height: inherit;
+            color: inherit;
+          }
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -875,11 +897,13 @@ describe("Input h5_css", () => {
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-lg {
           padding: 8px 16px;
+          font-size: 14px;
           line-height: 22px;
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-sm {
           padding: 2px 8px;
+          font-size: 12px;
           line-height: 18px;
         }
 
