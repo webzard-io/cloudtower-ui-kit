@@ -1,9 +1,10 @@
 import { cx } from "@linaria/core";
+import { useEagleTheme } from "@src/core/ConfigProvider";
 import { Typo } from "@src/core/Typo";
 import React from "react";
 
 import { Button } from "..";
-import { BlankStateWrapper } from "./style";
+import { BlankStateDarkBackground, BlankStateWrapper } from "./style";
 import { IBlankStateProps, SizeType } from "./type";
 
 const SIZE_FONT_MAP: Record<
@@ -46,13 +47,22 @@ const BlankState = ({
   size = "medium",
   "data-testid": dataTestId,
 }: IBlankStateProps) => {
+  const theme = useEagleTheme();
   const fontStyle = SIZE_FONT_MAP[size];
   const buttonSize = size === "large" || size === "medium" ? "middle" : "small";
 
   return (
     <div
       data-testid={dataTestId}
-      className={cx(className, BlankStateWrapper, size, backgroundColor)}
+      className={cx(
+        className,
+        BlankStateWrapper,
+        size,
+        backgroundColor,
+        backgroundColor === "gray" &&
+          theme === "dark" &&
+          BlankStateDarkBackground,
+      )}
       style={{
         width: typeof width === "number" ? `${width}px` : width,
         height: typeof height === "number" ? `${height}px` : height,

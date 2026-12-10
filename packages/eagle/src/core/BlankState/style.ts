@@ -24,9 +24,6 @@ export const BlankStateWrapper = css`
   }
   &.gray {
     background-color: var(--fill-neutral-trans-1);
-    :where(:root[data-theme="dark"]) & {
-      background-color: var(--fill-neutral-lightwhite);
-    }
   }
   &.white {
     background-color: var(--fill-neutral-lightwhite);
@@ -48,5 +45,11 @@ export const BlankStateWrapper = css`
   }
   .action-button.small {
     margin-top: 8px;
+  }
+`;
+
+export const BlankStateDarkBackground = css`
+  &.gray {
+    background-color: var(--fill-neutral-lightwhite);
   }
 `;
