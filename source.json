@@ -1,0 +1,12 @@
+{
+  "commit": "b5c6449285124891148e628d91166cb14c572d95",
+  "tower": "6ac7296da087c0114e33cccca4fa4082f1d40458",
+  "eagle": "4110.0.14",
+  "fixture": "React SSR of built BlankState + built style.css/token.css; actual Tower/SRE prefixers; local light token reset",
+  "pages": [
+    "light",
+    "dark",
+    "local-light",
+    "prefixes"
+  ]
+}

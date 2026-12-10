@@ -1,0 +1,68 @@
+[
+  {
+    "id": 0,
+    "bundle": "style",
+    "mode": "raw",
+    "colors": {
+      "dark": "rgba(166, 188, 218, 0.06)",
+      "light": "rgba(237, 241, 250, 0.6)",
+      "white": "rgba(166, 188, 218, 0.06)",
+      "transparent": "rgba(0, 0, 0, 0)"
+    }
+  },
+  {
+    "id": 1,
+    "bundle": "style",
+    "mode": "tower",
+    "colors": {
+      "dark": "rgba(166, 188, 218, 0.06)",
+      "light": "rgba(237, 241, 250, 0.6)",
+      "white": "rgba(166, 188, 218, 0.06)",
+      "transparent": "rgba(0, 0, 0, 0)"
+    }
+  },
+  {
+    "id": 2,
+    "bundle": "style",
+    "mode": "island",
+    "colors": {
+      "dark": "rgba(166, 188, 218, 0.06)",
+      "light": "rgba(237, 241, 250, 0.6)",
+      "white": "rgba(166, 188, 218, 0.06)",
+      "transparent": "rgba(0, 0, 0, 0)"
+    }
+  },
+  {
+    "id": 3,
+    "bundle": "components",
+    "mode": "raw",
+    "colors": {
+      "dark": "rgba(166, 188, 218, 0.06)",
+      "light": "rgba(237, 241, 250, 0.6)",
+      "white": "rgba(166, 188, 218, 0.06)",
+      "transparent": "rgba(0, 0, 0, 0)"
+    }
+  },
+  {
+    "id": 4,
+    "bundle": "components",
+    "mode": "tower",
+    "colors": {
+      "dark": "rgba(166, 188, 218, 0.06)",
+      "light": "rgba(237, 241, 250, 0.6)",
+      "white": "rgba(166, 188, 218, 0.06)",
+      "transparent": "rgba(0, 0, 0, 0)"
+    }
+  },
+  {
+    "id": 5,
+    "bundle": "components",
+    "mode": "island",
+    "colors": {
+      "dark": "rgba(166, 188, 218, 0.06)",
+      "light": "rgba(237, 241, 250, 0.6)",
+      "white": "rgba(166, 188, 218, 0.06)",
+      "transparent": "rgba(0, 0, 0, 0)"
+    }
+  }
+]
