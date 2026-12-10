@@ -9,9 +9,6 @@ export const BlankStateWrapper = css`
   align-items: center;
   justify-content: center;
   color: var(--text-neutral-quaternary);
-  :where(:root[data-theme="dark"]) & {
-    color: var(--text-neutral-tertiary);
-  }
   &.large {
     max-width: 648px;
   }
