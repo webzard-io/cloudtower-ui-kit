@@ -86,7 +86,7 @@ describe("InputGroup h5_css", () => {
             class=ant-select,
         &.ant-select,
         &.ant-select div.ant-select-selector {
-          border-radius: 6px;
+          border-radius: 5px;
         }
 
         &.ant-select-multiple .ant-select-selector > span {
@@ -99,16 +99,21 @@ describe("InputGroup h5_css", () => {
             &[data-size="small"] {
             }
             &[data-size="middle"] {
-              height: 30px;
+              height: 32px;
             }
             &[data-size="large"] {
             }
-            color: $text-primary-light;
-            border-color: $strokes-light-trans-2;
+            color: var(--text-neutral-primary);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
             font-size: 13px;
+
+            /* 默认态描边/底色画在 selector 上（外层 .ant-select 本身没有边框） */
+            .ant-select-selector {
+              border-color: var(--stroke-neutral-trans-3);
+              background: var(--fill-neutral-white);
+            }
 
             &.ant-select-lg {
               height: 38px;
@@ -121,19 +126,19 @@ describe("InputGroup h5_css", () => {
             }
 
             .ant-select-arrow-loading {
-              color: $fills-light-general-general;
+              color: var(--fill-outstanding-base);
             }
 
             &:not(.ant-select-disabled) {
               &:hover .ant-select-selector,
               &.__pseudo-states-hover .ant-select-selector {
-                border-color: $strokes-light-trans-4;
-                box-shadow: $shadow-light-hover;
+                border-color: var(--stroke-neutral-trans-4);
+                box-shadow: var(--effect-outline-hover);
               }
 
               &:hover .ant-select-arrow,
               &.__pseudo-states-hover .ant-select-arrow {
-                color: $fills-light-general-general;
+                color: var(--fill-outstanding-base);
               }
 
               &:active,
@@ -143,8 +148,8 @@ describe("InputGroup h5_css", () => {
               &.__pseudo-states-active,
               &.__pseudo-states-focus {
                 .ant-select-selector {
-                  border-color: $fills-light-general-general;
-                  box-shadow: $shadow-light-active;
+                  border-color: var(--stroke-outstanding-base);
+                  box-shadow: var(--effect-outline-activeFocus);
                 }
               }
 
@@ -153,20 +158,29 @@ describe("InputGroup h5_css", () => {
               }
             }
 
-            &.ant-select-disabled .ant-select-selector {
-              background: $fills-light-trans-3;
-              border-color: $strokes-light-trans-3;
-              cursor: "not-allowed";
+            &.ant-select-disabled {
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+
+              .ant-select-selector {
+                background: var(--fill-neutral-trans-3);
+                border-color: transparent;
+              }
+
+              .ant-select-selection-item,
+              .ant-select-arrow {
+                opacity: 0.5;
+              }
             }
           }
           &.select-error:not(.ant-select-disabled) {
             .ant-select-selector {
-              border-color: $fills-light-serious-serious !important;
+              border-color: var(--stroke-serious-base) !important;
             }
 
             &:hover .ant-select-arrow,
             &.__pseudo-states-hover .ant-select-arrow {
-              color: $text-light-super;
+              color: var(--text-neutral-super);
             }
 
             &:active,
@@ -176,8 +190,8 @@ describe("InputGroup h5_css", () => {
             &.__pseudo-states-focus,
             &.__pseudo-states-active {
               .ant-select-selector {
-                border-color: $fills-light-general-general;
-                box-shadow: $shadow-light-error;
+                border-color: var(--fill-outstanding-base);
+                box-shadow: var(--effect-outline-error);
               }
             }
 
@@ -251,23 +265,31 @@ describe("InputGroup h5_css", () => {
             class=ant-input,
         &.ant-input {
           padding: 5px 12px;
+          font-size: 13px;
           line-height: 20px;
-          color: $text-primary-light;
-          border-radius: 6px;
-          border-color: $strokes-light-trans-3;
+          color: var(--text-neutral-primary);
+          background: var(--fill-neutral-white);
+          border-radius: 5px;
+          border-color: var(--stroke-neutral-trans-3);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
             box-shadow 160ms ease 8ms;
+
+          &::placeholder {
+            color: var(--text-neutral-quaternary);
+          }
         }
 
         &.ant-input.ant-input-lg {
           padding: 8px 16px;
+          font-size: 14px;
           line-height: 22px;
         }
 
         &.ant-input.ant-input-sm {
           padding: 2px 8px;
+          font-size: 12px;
           line-height: 18px;
         }
 
@@ -275,8 +297,8 @@ describe("InputGroup h5_css", () => {
         &.ant-input-number:not([disabled]) {
           &:hover,
           &.__pseudo-states-hover {
-            border-color: $strokes-light-trans-4;
-            box-shadow: $shadow-light-hover;
+            border-color: var(--stroke-neutral-trans-4);
+            box-shadow: var(--effect-outline-hover);
             z-index: $input-hover-index;
           }
 
@@ -284,8 +306,8 @@ describe("InputGroup h5_css", () => {
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: $blue;
-            box-shadow: $shadow-light-active;
+            border-color: var(--stroke-outstanding-base);
+            box-shadow: var(--effect-outline-activeFocus);
             z-index: $input-hover-index;
           }
         }
@@ -293,65 +315,126 @@ describe("InputGroup h5_css", () => {
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
         &.ant-input-number.error:not([disabled]) {
-          border-color: $red;
-          color: $red;
+          border-color: var(--stroke-serious-base);
+          color: var(--text-colorful-serious);
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: $red;
-            box-shadow: $shadow-light-hover;
+            border-color: var(--stroke-serious-base);
+            box-shadow: var(--effect-outline-hover);
           }
 
           &:active,
           &:focus,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: $red;
-            box-shadow: $shadow-light-error;
+            border-color: var(--stroke-serious-base);
+            box-shadow: var(--effect-outline-error);
           }
         }
 
+        /* Disabled is fill-only: no visible stroke, neutral fill carries the boundary */
         &.ant-input[disabled],
         &.ant-input.ant-input-disabled,
         &.ant-input-number[disabled],
-        &.ant-input-number.ant-input-number-disabled {
-          background: $fills-trans-terdiary-light;
-          color: $text-light-tertiary;
-          border-color: $strokes-light-trans-3;
+        &.ant-input-number.ant-input-number-disabled,
+        &.ant-picker.ant-picker-disabled {
+          background: var(--fill-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          cursor: not-allowed;
         }
 
         &.ant-input-affix-wrapper {
           padding: 5px 12px;
-          border-radius: 6px;
-          border-color: $strokes-light-trans-3;
+          background: var(--fill-neutral-white);
+          border-radius: 5px;
+          border-color: var(--stroke-neutral-trans-3);
+          font-size: 13px;
           line-height: 20px;
-          color: $text-primary-light;
+          color: var(--text-neutral-primary);
+
+          .ant-input {
+            font-size: inherit;
+            line-height: inherit;
+            color: inherit;
+          }
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
             box-shadow 160ms ease 8ms;
 
-          .ant-input-suffix,
+          .ant-input-suffix {
+            color: var(--text-neutral-secondary);
+          }
+
           .ant-input-prefix {
-            color: $text-secondary-light;
+            color: var(--text-neutral-tertiary);
+          }
+        }
+
+        /* TimePicker 复用 InputStyle，尺寸/描边/圆角与 Text Field 对齐 */
+        &.ant-picker {
+          height: 32px;
+          padding: 5px 12px;
+          line-height: 20px;
+          border-radius: 5px;
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            height 240ms ease 8ms,
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
+
+          .ant-picker-suffix,
+          .ant-picker-clear {
+            color: var(--text-neutral-tertiary);
+          }
+        }
+
+        &.ant-picker.ant-picker-large {
+          height: 40px;
+          padding: 8px 16px;
+          line-height: 22px;
+        }
+
+        &.ant-picker.ant-picker-small {
+          height: 24px;
+          padding: 2px 8px;
+          line-height: 18px;
+        }
+
+        &.ant-picker:not(.ant-picker-disabled) {
+          &:hover,
+          &.__pseudo-states-hover {
+            border-color: var(--stroke-neutral-trans-4);
+            box-shadow: var(--effect-outline-hover);
+          }
+
+          &.ant-picker-focused,
+          &.__pseudo-states-active,
+          &.__pseudo-states-focus {
+            border-color: var(--stroke-outstanding-base);
+            box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-lg {
           padding: 8px 16px;
+          font-size: 14px;
           line-height: 22px;
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-sm {
           padding: 2px 8px;
+          font-size: 12px;
           line-height: 18px;
         }
 
         &.ant-input-affix-wrapper:not(.ant-input-affix-wrapper-disabled) {
           &:hover,
           &.__pseudo-states-hover {
-            border-color: $strokes-light-trans-4;
-            box-shadow: $shadow-light-hover;
+            border-color: var(--stroke-neutral-trans-4);
+            box-shadow: var(--effect-outline-hover);
           }
 
           &:active,
@@ -359,21 +442,21 @@ describe("InputGroup h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: $blue;
-            box-shadow: $shadow-light-active;
+            border-color: var(--stroke-outstanding-base);
+            box-shadow: var(--effect-outline-activeFocus);
           }
         }
 
         &.ant-input-affix-wrapper.error:not(.ant-input-affix-wrapper-disabled) {
-          border-color: $red;
+          border-color: var(--stroke-serious-base);
           > .ant-input {
-            color: $red;
+            color: var(--text-colorful-serious);
           }
 
           &:hover,
           &.__pseudo-states-hover {
-            border-color: $red;
-            box-shadow: $shadow-light-hover;
+            border-color: var(--stroke-serious-base);
+            box-shadow: var(--effect-outline-hover);
           }
 
           &:active,
@@ -381,15 +464,21 @@ describe("InputGroup h5_css", () => {
           &.ant-input-affix-wrapper-focused,
           &.__pseudo-states-active,
           &.__pseudo-states-focus {
-            border-color: $red;
-            box-shadow: $shadow-light-error;
+            border-color: var(--stroke-serious-base);
+            box-shadow: var(--effect-outline-error);
           }
         }
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
-          background: $fills-trans-terdiary-light;
-          color: $text-light-tertiary;
-          border-color: $strokes-light-trans-3;
+          background: var(--fill-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          cursor: not-allowed;
+
+          .ant-input {
+            background: transparent;
+            color: var(--text-neutral-tertiary);
+          }
         }
 
         @at-root {

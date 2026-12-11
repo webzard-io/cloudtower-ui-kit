@@ -1,3 +1,4 @@
+import { Color } from "@src/styles/token/color";
 import { useKitDispatch } from "@src/core/KitStoreProvider";
 import LineChartLegend from "@src/core/LineChart/LineChartLegend";
 import {
@@ -120,7 +121,7 @@ interface IHoveredThresholdIntersection {
   top: number;
 }
 
-const DEFAULT_THRESHOLD_LINE_STROKE = "#ff4d4f";
+const DEFAULT_THRESHOLD_LINE_STROKE = Color.stroke.serious.base;
 const DEFAULT_THRESHOLD_LINE_DASHARRAY = "4 4";
 
 const RenderChart = (
@@ -549,7 +550,9 @@ const RenderChart = (
       <ChartContentWrapper style={{ height }}>
         <ResponsiveContainer height="100%">
           <AreaChart
-            style={{ backgroundColor: "white" }}
+            style={{
+              backgroundColor: Color.fill.neutral.white,
+            }}
             margin={
               showLegend
                 ? {
@@ -656,7 +659,7 @@ const RenderChart = (
                     stroke: item.legend.color,
                     r: 4,
                     strokeWidth: 2,
-                    fill: "white",
+                    fill: Color.fill.neutral.white,
                     strokeOpacity: 1,
                     fillOpacity: 1,
                   }}

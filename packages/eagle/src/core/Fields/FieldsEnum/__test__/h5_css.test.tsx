@@ -37,7 +37,7 @@ describe("FieldsEnum h5_css", () => {
           class=ant-select,
         &.ant-select,
         &.ant-select div.ant-select-selector {
-          border-radius: 6px;
+          border-radius: 5px;
         }
 
         &.ant-select-multiple .ant-select-selector > span {
@@ -50,16 +50,21 @@ describe("FieldsEnum h5_css", () => {
             &[data-size="small"] {
             }
             &[data-size="middle"] {
-              height: 30px;
+              height: 32px;
             }
             &[data-size="large"] {
             }
-            color: $text-primary-light;
-            border-color: $strokes-light-trans-2;
+            color: var(--text-neutral-primary);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
             font-size: 13px;
+
+            /* 默认态描边/底色画在 selector 上（外层 .ant-select 本身没有边框） */
+            .ant-select-selector {
+              border-color: var(--stroke-neutral-trans-3);
+              background: var(--fill-neutral-white);
+            }
 
             &.ant-select-lg {
               height: 38px;
@@ -72,19 +77,19 @@ describe("FieldsEnum h5_css", () => {
             }
 
             .ant-select-arrow-loading {
-              color: $fills-light-general-general;
+              color: var(--fill-outstanding-base);
             }
 
             &:not(.ant-select-disabled) {
               &:hover .ant-select-selector,
               &.__pseudo-states-hover .ant-select-selector {
-                border-color: $strokes-light-trans-4;
-                box-shadow: $shadow-light-hover;
+                border-color: var(--stroke-neutral-trans-4);
+                box-shadow: var(--effect-outline-hover);
               }
 
               &:hover .ant-select-arrow,
               &.__pseudo-states-hover .ant-select-arrow {
-                color: $fills-light-general-general;
+                color: var(--fill-outstanding-base);
               }
 
               &:active,
@@ -94,8 +99,8 @@ describe("FieldsEnum h5_css", () => {
               &.__pseudo-states-active,
               &.__pseudo-states-focus {
                 .ant-select-selector {
-                  border-color: $fills-light-general-general;
-                  box-shadow: $shadow-light-active;
+                  border-color: var(--stroke-outstanding-base);
+                  box-shadow: var(--effect-outline-activeFocus);
                 }
               }
 
@@ -104,20 +109,29 @@ describe("FieldsEnum h5_css", () => {
               }
             }
 
-            &.ant-select-disabled .ant-select-selector {
-              background: $fills-light-trans-3;
-              border-color: $strokes-light-trans-3;
-              cursor: "not-allowed";
+            &.ant-select-disabled {
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+
+              .ant-select-selector {
+                background: var(--fill-neutral-trans-3);
+                border-color: transparent;
+              }
+
+              .ant-select-selection-item,
+              .ant-select-arrow {
+                opacity: 0.5;
+              }
             }
           }
           &.select-error:not(.ant-select-disabled) {
             .ant-select-selector {
-              border-color: $fills-light-serious-serious !important;
+              border-color: var(--stroke-serious-base) !important;
             }
 
             &:hover .ant-select-arrow,
             &.__pseudo-states-hover .ant-select-arrow {
-              color: $text-light-super;
+              color: var(--text-neutral-super);
             }
 
             &:active,
@@ -127,8 +141,8 @@ describe("FieldsEnum h5_css", () => {
             &.__pseudo-states-focus,
             &.__pseudo-states-active {
               .ant-select-selector {
-                border-color: $fills-light-general-general;
-                box-shadow: $shadow-light-error;
+                border-color: var(--fill-outstanding-base);
+                box-shadow: var(--effect-outline-error);
               }
             }
 
@@ -240,7 +254,7 @@ describe("FieldsEnum h5_css", () => {
           class=ant-select,
         &.ant-select,
         &.ant-select div.ant-select-selector {
-          border-radius: 6px;
+          border-radius: 5px;
         }
 
         &.ant-select-multiple .ant-select-selector > span {
@@ -253,16 +267,21 @@ describe("FieldsEnum h5_css", () => {
             &[data-size="small"] {
             }
             &[data-size="middle"] {
-              height: 30px;
+              height: 32px;
             }
             &[data-size="large"] {
             }
-            color: $text-primary-light;
-            border-color: $strokes-light-trans-2;
+            color: var(--text-neutral-primary);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
             font-size: 13px;
+
+            /* 默认态描边/底色画在 selector 上（外层 .ant-select 本身没有边框） */
+            .ant-select-selector {
+              border-color: var(--stroke-neutral-trans-3);
+              background: var(--fill-neutral-white);
+            }
 
             &.ant-select-lg {
               height: 38px;
@@ -275,19 +294,19 @@ describe("FieldsEnum h5_css", () => {
             }
 
             .ant-select-arrow-loading {
-              color: $fills-light-general-general;
+              color: var(--fill-outstanding-base);
             }
 
             &:not(.ant-select-disabled) {
               &:hover .ant-select-selector,
               &.__pseudo-states-hover .ant-select-selector {
-                border-color: $strokes-light-trans-4;
-                box-shadow: $shadow-light-hover;
+                border-color: var(--stroke-neutral-trans-4);
+                box-shadow: var(--effect-outline-hover);
               }
 
               &:hover .ant-select-arrow,
               &.__pseudo-states-hover .ant-select-arrow {
-                color: $fills-light-general-general;
+                color: var(--fill-outstanding-base);
               }
 
               &:active,
@@ -297,8 +316,8 @@ describe("FieldsEnum h5_css", () => {
               &.__pseudo-states-active,
               &.__pseudo-states-focus {
                 .ant-select-selector {
-                  border-color: $fills-light-general-general;
-                  box-shadow: $shadow-light-active;
+                  border-color: var(--stroke-outstanding-base);
+                  box-shadow: var(--effect-outline-activeFocus);
                 }
               }
 
@@ -307,20 +326,29 @@ describe("FieldsEnum h5_css", () => {
               }
             }
 
-            &.ant-select-disabled .ant-select-selector {
-              background: $fills-light-trans-3;
-              border-color: $strokes-light-trans-3;
-              cursor: "not-allowed";
+            &.ant-select-disabled {
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+
+              .ant-select-selector {
+                background: var(--fill-neutral-trans-3);
+                border-color: transparent;
+              }
+
+              .ant-select-selection-item,
+              .ant-select-arrow {
+                opacity: 0.5;
+              }
             }
           }
           &.select-error:not(.ant-select-disabled) {
             .ant-select-selector {
-              border-color: $fills-light-serious-serious !important;
+              border-color: var(--stroke-serious-base) !important;
             }
 
             &:hover .ant-select-arrow,
             &.__pseudo-states-hover .ant-select-arrow {
-              color: $text-light-super;
+              color: var(--text-neutral-super);
             }
 
             &:active,
@@ -330,8 +358,8 @@ describe("FieldsEnum h5_css", () => {
             &.__pseudo-states-focus,
             &.__pseudo-states-active {
               .ant-select-selector {
-                border-color: $fills-light-general-general;
-                box-shadow: $shadow-light-error;
+                border-color: var(--fill-outstanding-base);
+                box-shadow: var(--effect-outline-error);
               }
             }
 
@@ -443,7 +471,7 @@ describe("FieldsEnum h5_css", () => {
           class=ant-select,
         &.ant-select,
         &.ant-select div.ant-select-selector {
-          border-radius: 6px;
+          border-radius: 5px;
         }
 
         &.ant-select-multiple .ant-select-selector > span {
@@ -456,16 +484,21 @@ describe("FieldsEnum h5_css", () => {
             &[data-size="small"] {
             }
             &[data-size="middle"] {
-              height: 30px;
+              height: 32px;
             }
             &[data-size="large"] {
             }
-            color: $text-primary-light;
-            border-color: $strokes-light-trans-2;
+            color: var(--text-neutral-primary);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
             font-size: 13px;
+
+            /* 默认态描边/底色画在 selector 上（外层 .ant-select 本身没有边框） */
+            .ant-select-selector {
+              border-color: var(--stroke-neutral-trans-3);
+              background: var(--fill-neutral-white);
+            }
 
             &.ant-select-lg {
               height: 38px;
@@ -478,19 +511,19 @@ describe("FieldsEnum h5_css", () => {
             }
 
             .ant-select-arrow-loading {
-              color: $fills-light-general-general;
+              color: var(--fill-outstanding-base);
             }
 
             &:not(.ant-select-disabled) {
               &:hover .ant-select-selector,
               &.__pseudo-states-hover .ant-select-selector {
-                border-color: $strokes-light-trans-4;
-                box-shadow: $shadow-light-hover;
+                border-color: var(--stroke-neutral-trans-4);
+                box-shadow: var(--effect-outline-hover);
               }
 
               &:hover .ant-select-arrow,
               &.__pseudo-states-hover .ant-select-arrow {
-                color: $fills-light-general-general;
+                color: var(--fill-outstanding-base);
               }
 
               &:active,
@@ -500,8 +533,8 @@ describe("FieldsEnum h5_css", () => {
               &.__pseudo-states-active,
               &.__pseudo-states-focus {
                 .ant-select-selector {
-                  border-color: $fills-light-general-general;
-                  box-shadow: $shadow-light-active;
+                  border-color: var(--stroke-outstanding-base);
+                  box-shadow: var(--effect-outline-activeFocus);
                 }
               }
 
@@ -510,20 +543,29 @@ describe("FieldsEnum h5_css", () => {
               }
             }
 
-            &.ant-select-disabled .ant-select-selector {
-              background: $fills-light-trans-3;
-              border-color: $strokes-light-trans-3;
-              cursor: "not-allowed";
+            &.ant-select-disabled {
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+
+              .ant-select-selector {
+                background: var(--fill-neutral-trans-3);
+                border-color: transparent;
+              }
+
+              .ant-select-selection-item,
+              .ant-select-arrow {
+                opacity: 0.5;
+              }
             }
           }
           &.select-error:not(.ant-select-disabled) {
             .ant-select-selector {
-              border-color: $fills-light-serious-serious !important;
+              border-color: var(--stroke-serious-base) !important;
             }
 
             &:hover .ant-select-arrow,
             &.__pseudo-states-hover .ant-select-arrow {
-              color: $text-light-super;
+              color: var(--text-neutral-super);
             }
 
             &:active,
@@ -533,8 +575,8 @@ describe("FieldsEnum h5_css", () => {
             &.__pseudo-states-focus,
             &.__pseudo-states-active {
               .ant-select-selector {
-                border-color: $fills-light-general-general;
-                box-shadow: $shadow-light-error;
+                border-color: var(--fill-outstanding-base);
+                box-shadow: var(--effect-outline-error);
               }
             }
 

@@ -54,11 +54,13 @@
 
 .ant-picker {
   &.ant-picker-disabled {
-    background: $fills-trans-terdiary-light;
-    border-color: $strokes-light-trans-2;
+    background: var(--fill-neutral-trans-3);
+    border-color: transparent;
+    color: var(--text-neutral-tertiary);
+    cursor: not-allowed;
   }
   &.error:not(.ant-picker-disabled) {
-    border-color: $red;
+    border-color: var(--stroke-serious-base);
   }
 }
 
@@ -82,7 +84,7 @@
     height: 20px;
     line-height: 20px;
     font-size: 20px;
-    color: #3e4652;
+    color: var(--text-neutral-primary);
     position: unset;
 
     .anticon-close-circle {
@@ -103,18 +105,18 @@
         display: flex;
         align-items: center;
         .anticon-exclamation-circle {
-          color: $red-60;
+          color: var(--text-colorful-serious);
           margin-right: 5px;
         }
         .modal-error {
           margin-right: 12px;
           font-size: 13px;
           line-height: 20px;
-          color: $red-60;
+          color: var(--text-colorful-serious);
           text-align: left;
         }
         .prev-step {
-          color: $blue-60;
+          color: var(--text-colorful-outstanding);
           cursor: pointer;
           margin-right: 16px;
           flex-shrink: 0;
@@ -129,10 +131,10 @@
         &.footer-cancel-button,
         &.ant-btn-ghost {
           background: transparent;
-          color: rgba(62, 70, 82, 0.6);
+          color: var(--text-neutral-secondary);
 
           &:hover {
-            background: rgba(223, 228, 235, 0.6);
+            background: var(--fill-neutral-trans-2);
           }
         }
       }
@@ -156,10 +158,10 @@
   }
 
   .form-field-title {
-    color: $gray-80;
+    color: var(--text-neutral-primary);
     font-weight: bold;
     padding-bottom: 6px;
-    border-bottom: 1px solid rgba(213, 219, 227, 0.6);
+    border-bottom: 1px solid var(--stroke-neutral-trans-2);
     margin-bottom: 16px;
 
     &:not(:first-of-type) {
@@ -179,7 +181,7 @@
     border: none;
 
     .ant-modal-title {
-      color: $gray-120;
+      color: var(--text-neutral-primary);
       font-size: 32px;
       line-height: 40px;
       font-weight: 700;
@@ -199,7 +201,7 @@
   }
 
   .ant-modal-footer {
-    background: $fills-trans-primary-light;
+    background: var(--fill-neutral-trans-1);
     padding: 15px 0;
   }
 }
@@ -274,7 +276,7 @@ $footer-height: 64px;
   .ant-modal-footer {
     padding: 16px 24px;
     border-top: none;
-    box-shadow: inset 0px 1px 0px rgba(235, 239, 245, 0.6);
+    box-shadow: inset 0px 1px 0px var(--stroke-neutral-trans-2);
   }
 }
 
@@ -307,14 +309,14 @@ $footer-height: 64px;
   .ant-modal-footer {
     padding: 32px 60px;
     border-top: none;
-    box-shadow: inset 0px 1px 0px rgba(235, 239, 245, 0.6);
+    box-shadow: inset 0px 1px 0px var(--stroke-neutral-trans-2);
   }
 }
 
 .ant-dropdown-menu-item-divider,
 .ant-dropdown-menu-submenu-title-divider {
   margin: 4px 12px;
-  background: rgba(235, 239, 245, 0.6);
+  background: var(--stroke-neutral-trans-1);
 }
 
 .select.select-event-none {
@@ -322,12 +324,12 @@ $footer-height: 64px;
 
   .ant-select-selector {
     pointer-events: none;
-    border-color: #d9d9d9 !important;
-    background: $gray-40;
+    border-color: var(--stroke-neutral-opaque-2) !important;
+    background: var(--gray-gray-40);
 
     .ant-select-selection-item {
       pointer-events: auto;
-      background: $white;
+      background: var(--fill-neutral-white);
     }
     .ant-select-selection-search input {
       display: none;
@@ -341,10 +343,10 @@ $footer-height: 64px;
 }
 
 .select:focus .ant-select-selection {
-  border-color: #29adff;
+  border-color: var(--stroke-outstanding-base);
   border-right-width: 1px !important;
   outline: 0;
-  box-shadow: 0 0 0 2px rgba(0, 150, 255, 0.2);
+  box-shadow: var(--effect-outline-activeFocus);
 }
 
 .ant-tabs-nav {
@@ -355,18 +357,18 @@ $footer-height: 64px;
     height: 26px;
     margin-right: 16px;
     padding: 0px;
-    color: $text-secondary-light;
+    color: var(--text-neutral-tertiary);
 
     &:hover {
-      color: $blue-60;
+      color: var(--text-colorful-outstanding);
     }
   }
 
   .ant-tabs-tab-active {
-    color: $blue-60 !important;
+    color: var(--text-colorful-outstanding) !important;
   }
   &:before {
-    border-bottom: 1px solid rgba(211, 218, 235, 0.6) !important;
+    border-bottom: 1px solid var(--stroke-neutral-trans-2) !important;
   }
 }
 
@@ -375,7 +377,7 @@ $footer-height: 64px;
 }
 
 .ant-input:focus {
-  border-color: $blue-60;
+  border-color: var(--stroke-outstanding-base);
 }
 
 .vertical-align-middle {
@@ -384,12 +386,12 @@ $footer-height: 64px;
 
 // FIXME: remove later should be in tower/ui only
 .dashed-border-bottom {
-  border-bottom: 1px dashed $strokes-translucent-2-light;
+  border-bottom: 1px dashed var(--gray-gray-a60-7);
 }
 
 .ant-upload-drag {
-  background: #f5f7fa;
-  border: 1px dashed rgba(129, 138, 153, 0.6);
+  background: var(--fill-neutral-opaque-1);
+  border: 1px dashed var(--stroke-neutral-trans-4);
   box-sizing: border-box;
   border-radius: 4px;
   padding: 12px;
@@ -472,7 +474,7 @@ $footer-height: 64px;
 }
 
 .ant-modal-mask {
-  background: rgba(107, 125, 153, 0.3);
+  background: var(--fill-neutral-trans-5);
   transition: background 320ms ease;
 }
 
@@ -493,50 +495,50 @@ $footer-height: 64px;
     position: initial;
     margin-left: 8px;
     .ant-alert-close-text {
-      color: $text-light-general;
+      color: var(--text-colorful-outstanding);
       line-height: 18px;
     }
   }
 }
 
 .ant-alert-warning {
-  background: rgba(255, 187, 0, 0.1);
+  background: var(--fill-notice-light);
   .ant-alert-message {
-    color: $fills-light-notice-notice-dark;
+    color: var(--text-colorful-noticedark);
   }
 }
 
 .ant-alert-error {
-  background: rgba(255, 74, 74, 0.1);
+  background: var(--fill-serious-light);
   .ant-alert-message {
-    color: $text-light-serious;
+    color: var(--text-colorful-serious);
   }
 }
 
 .ant-alert-success {
-  background: rgba(30, 201, 127, 0.1);
+  background: var(--fill-positive-light);
   .ant-alert-message {
-    color: $fills-light-positive-positive-dark;
+    color: var(--text-colorful-positivedark);
   }
 }
 
 .ant-alert-info {
-  background: rgba(0, 136, 255, 0.1);
+  background: var(--fill-outstanding-light);
   .ant-alert-message {
-    color: $fills-light-general-general-dark;
+    color: var(--text-colorful-outstanding);
   }
 }
 
 .ant-alert-info.action:not(.alert-normal) {
   .ant-alert-message {
-    color: $text-light-primary;
+    color: var(--text-neutral-primary);
   }
 }
 
 .alert-normal {
-  background: $gray-a60-2;
+  background: var(--fill-neutral-trans-2);
   .ant-alert-message {
-    color: $text-neutral-secondary-light;
+    color: var(--text-neutral-secondary);
   }
 }
 
@@ -591,10 +593,10 @@ $footer-height: 64px;
   }
 
   .ant-select-item-option {
-    color: $text-light-primary;
+    color: var(--text-neutral-primary);
   }
   .ant-select-item-option-disabled {
-    background-color: $fills-element-light-container-general;
+    background-color: var(--fill-neutral-trans-2);
     opacity: 0.5;
   }
 }
@@ -607,16 +609,16 @@ $footer-height: 64px;
   min-width: 18px;
   right: 4px;
   top: 4px;
-  box-shadow: 0px 1px 2px rgba(184, 192, 204, 0.6);
+  box-shadow: var(--effect-shadow-listItem-selected);
   border-radius: 40px;
-  color: #ffffff;
+  color: var(--text-neutral-ontint);
   padding: 0 5px;
   font-size: 12px;
   line-height: 18px;
   height: 18px;
 }
 
-@include Autofill;
+@include Autofill(var(--fill-neutral-white));
 
 td .ant-btn-link {
   border: 0;
@@ -625,19 +627,19 @@ td .ant-btn-link {
 
 .badge-error {
   .ant-badge-count {
-    background: radial-gradient(100% 100% at 0% 100%, #ff5c78 0%, #dc0000 100%);
+    background: var(--gradient-red-1);
   }
 }
 
 .badge-warning {
   .ant-badge-count {
-    background: radial-gradient(100% 100% at 0% 100%, #ffd505 0%, #f39600 100%);
+    background: var(--gradient-yellow-1);
   }
 }
 
 .badge-info {
   .ant-badge-count {
-    background: radial-gradient(100% 100% at 0% 100%, #5bcaff 0%, #0066ff 100%);
+    background: var(--gradient-blue-1);
   }
 }
 
@@ -661,108 +663,98 @@ td .ant-btn-link {
 
 // FIXME: what's this ??
 .menu-shadow-box {
-  box-shadow:
-    rgba(45, 58, 86, 0.3) 0px 25px 80px 0px,
-    rgba(107, 125, 153, 0.18) 0px 0px 20px 0px;
+  box-shadow: var(--effect-shadow-menu-default);
 }
 .menu-shadow-filter {
-  filter: drop-shadow(rgba(45, 58, 86, 0.3) 0px 25px 80px)
-    drop-shadow(rgba(107, 125, 153, 0.18) 0px 0px 20px);
+  filter: drop-shadow(0px 12px 40px var(--dim-undermenu))
+    drop-shadow(0px 0px 10px var(--dim-undermenu));
 }
 .menu-shadow-above-button-box {
-  box-shadow:
-    0px -12px 40px 0px rgba(45, 58, 86, 0.3),
-    0px 0px 10px 0px rgba(107, 125, 153, 0.18);
+  box-shadow: var(--effect-shadow-menu-above);
 }
 .menu-shadow-above-button-filter {
-  filter: drop-shadow(0px -12px 40px rgba(45, 58, 86, 0.3))
-    drop-shadow(0px 0px 10px rgba(107, 125, 153, 0.18));
+  filter: drop-shadow(0px -12px 40px var(--dim-undermenu))
+    drop-shadow(0px 0px 10px var(--dim-undermenu));
 }
 
 .panel-shadow-box {
-  box-shadow:
-    rgba(45, 58, 86, 0.3) 0px 25px 80px 0px,
-    rgba(107, 125, 153, 0.18) 0px 0px 20px 0px;
+  box-shadow: var(--effect-shadow-previewPanel-default);
 }
 .panel-shadow-filter {
-  filter: drop-shadow(rgba(45, 58, 86, 0.3) 0px 25px 80px)
-    drop-shadow(rgba(107, 125, 153, 0.18) 0px 0px 20px);
+  filter: drop-shadow(0px 25px 80px var(--dim-undermenu))
+    drop-shadow(0px 0px 20px var(--dim-undermenu));
 }
 .panel-shadow-above-button-box {
-  box-shadow:
-    0px -25px 80px 0px rgba(45, 58, 86, 0.3),
-    0px 0px 20px 0px rgba(107, 125, 153, 0.18);
+  box-shadow: var(--effect-shadow-previewPanel-above);
 }
 .panel-shadow-above-button-filter {
-  filter: drop-shadow(0px -25px 80px rgba(45, 58, 86, 0.3))
-    drop-shadow(0px 0px 20px rgba(107, 125, 153, 0.18));
+  filter: drop-shadow(0px -25px 80px var(--dim-undermenu))
+    drop-shadow(0px 0px 20px var(--dim-undermenu));
 }
 
 .card-shadow-box {
-  box-shadow:
-    rgba(10, 37, 85, 0.18) 0px 8px 16px 0px,
-    rgba(10, 37, 85, 0.18) 0px 0px 4px -2px;
+  box-shadow: var(--effect-shadow-dashboardCard-hoverFloat);
 }
 .card-shadow-filter {
-  filter: drop-shadow(rgba(10, 37, 85, 0.18) 0px 8px 16px)
-    drop-shadow(rgba(10, 37, 85, 0.18) 0px 0px 4px);
+  filter: drop-shadow(0px 8px 16px var(--dim-undermenu))
+    drop-shadow(0px 0px 4px var(--dim-undermenu));
 }
 
 .push-button-cta-box {
-  box-shadow: 0px 1px 2px 0px rgba(44, 56, 82, 0.18);
+  box-shadow: var(--effect-shadow-button-cta);
 }
 .push-button-cta-filter {
-  filter: drop-shadow(0px 1px 2px 0px rgba(44, 56, 82, 0.18));
+  filter: drop-shadow(0px 1px 2px var(--dim-undermenu));
 }
 .push-button-ordinary-box {
-  box-shadow: 0px 1px 2px -1px rgba(44, 56, 82, 0.18);
+  box-shadow: var(--effect-shadow-button-ordinary);
 }
 .push-button-ordinary-filter {
-  filter: drop-shadow(0px 1px 2px -1px rgba(44, 56, 82, 0.18));
+  filter: drop-shadow(0px 1px 2px var(--dim-undermenu));
 }
 
 .button-grow-blue-box {
-  box-shadow: 0px 2px 8px 0px rgba(0, 136, 255, 0.1);
+  box-shadow: 0px 2px 8px 0px var(--fill-outstanding-light);
 }
 .button-grow-blue-filter {
-  filter: drop-shadow(0px 2px 8px 0px rgba(0, 136, 255, 0.1));
+  filter: drop-shadow(0px 2px 8px 0px var(--fill-outstanding-light));
 }
 .button-grow-green-box {
-  box-shadow: 0px 2px 8px 0px rgba(30, 201, 127, 0.1);
+  box-shadow: 0px 2px 8px 0px var(--fill-positive-light);
 }
 .button-grow-green-filter {
-  filter: drop-shadow(0px 2px 8px 0px rgba(30, 201, 127, 0.1));
+  filter: drop-shadow(0px 2px 8px 0px var(--fill-positive-light));
 }
 .button-grow-yellow-box {
-  box-shadow: 0px 2px 8px 0px rgba(255, 187, 0, 0.1);
+  box-shadow: 0px 2px 8px 0px var(--fill-notice-light);
 }
 .button-grow-yellow-filter {
-  filter: drop-shadow(0px 2px 8px 0px rgba(255, 187, 0, 0.1));
+  filter: drop-shadow(0px 2px 8px 0px var(--fill-notice-light));
 }
 .button-grow-red-box {
-  box-shadow: 0px 2px 8px 0px rgba(255, 74, 74, 0.1);
+  box-shadow: 0px 2px 8px 0px var(--fill-serious-light);
 }
 .button-grow-red-filter {
-  filter: drop-shadow(0px 2px 8px 0px rgba(255, 74, 74, 0.1));
+  filter: drop-shadow(0px 2px 8px 0px var(--fill-serious-light));
 }
 
 .dropdown-button-for-select-hover-box {
-  box-shadow: 0px 0px 0px 4px rgba(225, 230, 241, 0.6);
+  box-shadow: var(--effect-outline-hover);
 }
 .dropdown-button-for-select-hover-filter {
-  filter: drop-shadow(0px 0px 0px 4px rgba(225, 230, 241, 0.6));
+  filter: drop-shadow(0px 0px 0px 4px var(--stroke-neutral-trans-1));
 }
 .dropdown-button-for-select-active-and-focus-box {
-  box-shadow: 0px 0px 0px 4px rgba(0, 136, 255, 0.16);
+  box-shadow: var(--effect-outline-activeFocus);
 }
 .dropdown-button-for-select-active-and-focus-filter {
-  filter: drop-shadow(0px 0px 0px 4px rgba(0, 136, 255, 0.16));
+  filter: drop-shadow(0px 0px 0px 4px var(--fill-outstanding-lighthover));
 }
 .dropdown-button-for-select-active-and-focus-error-box {
-  box-shadow: 0px 0px 0px 4px rgba(255, 74, 74, 0.16);
+  box-shadow: var(--effect-outline-error);
 }
 .dropdown-button-for-select-active-and-focus-error-filter {
-  filter: drop-shadow(0px 0px 0px 4px rgba(255, 74, 74, 0.16));
+  filter: drop-shadow(0px 0px 0px 4px var(--fill-serious-lighthover));
 }
 
 .ant-tag {
@@ -777,59 +769,59 @@ td .ant-btn-link {
     display: none;
   }
   &.ant-tag-red {
-    color: $fills-light-serious-serious;
-    background-color: $fills-light-serious-serious-light;
+    color: var(--text-colorful-serious);
+    background-color: var(--fill-serious-light);
     &.tag-hover:hover,
     &.__pseudo-states-hover {
-      background-color: $fills-interaction-light-serious-hover;
+      background-color: var(--fill-serious-lighthover);
     }
   }
   &.ant-tag-red-ontint {
-    color: $fills-light-serious-serious-bright;
-    background-color: $fills-light-serious-serious-light-active;
+    color: var(--fill-serious-bright);
+    background-color: var(--fill-serious-lightactive);
   }
   &.ant-tag-yellow {
-    color: $fills-light-notice-notice-dark;
-    background-color: $fills-light-notice-notice-light;
+    color: var(--text-colorful-noticedark);
+    background-color: var(--fill-notice-light);
     &.tag-hover:hover,
     &.__pseudo-states-hover {
-      background-color: $fills-light-notice-notice-light-hover;
+      background-color: var(--fill-notice-lighthover);
     }
   }
   &.ant-tag-green {
-    color: $fills-light-positive-positive-dark;
-    background-color: $fills-light-positive-positive-light;
+    color: var(--text-colorful-positivedark);
+    background-color: var(--fill-positive-light);
     &.tag-hover:hover,
     &.__pseudo-states-hover {
-      background-color: $fills-light-positive-positive-light-hover;
+      background-color: var(--fill-positive-lighthover);
     }
   }
   &.ant-tag-green-ontint {
-    color: $fills-light-positive-positive-bright;
-    background-color: $fills-light-positive-positive-light-active;
+    color: var(--fill-positive-bright);
+    background-color: var(--fill-positive-lightactive);
   }
   &.ant-tag-blue {
-    color: $fills-light-general-general;
-    background-color: $fills-element-light-container-outstanding;
+    color: var(--text-colorful-outstanding);
+    background-color: var(--fill-outstanding-light);
     &.tag-hover:hover,
     &.__pseudo-states-hover {
-      background-color: $fills-element-light-container-outstanding-hover;
+      background-color: var(--fill-outstanding-lighthover);
     }
   }
   &.ant-tag-purple {
-    color: $text-light-storage;
-    background-color: $fills-element-light-container-storage;
+    color: var(--text-colorful-purple);
+    background-color: var(--fill-purple-light);
     &.tag-hover:hover,
     &.__pseudo-states-hover {
-      background-color: $fills-light-interaction-purple-hover;
+      background-color: var(--fill-purple-lighthover);
     }
   }
   &.ant-tag-gray {
-    color: $text-light-super;
-    background-color: $fills-element-light-container-general;
+    color: var(--text-neutral-super);
+    background-color: var(--fill-neutral-trans-2);
     &.tag-hover:hover,
     &.__pseudo-states-hover {
-      background-color: $fills-interaction-light-general-hover;
+      background-color: var(--fill-neutral-trans-3);
     }
   }
 }
@@ -986,4 +978,12 @@ td .ant-btn-link {
 .ant-tag[class],
 .ant-timeline[class] {
   font-variant-ligatures: no-contextual;
+}
+
+.ant-layout-sider {
+  .ant-menu-inline,
+  .ant-menu-vertical,
+  .ant-menu-vertical-left {
+    border-right: none;
+  }
 }

@@ -8,21 +8,32 @@ export const BlankStateWrapper = css`
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  color: $gray-a30-10;
+  color: var(--text-neutral-quaternary);
   &.large {
     max-width: 648px;
   }
   &.medium {
     max-width: 412px;
   }
+  &.small {
+    max-width: 592px;
+  }
+  &.area {
+    padding: 24px 32px;
+    border-radius: 8px;
+  }
   &.gray {
-    background-color: $fills-trans-primary-light;
+    background-color: var(--fill-neutral-trans-1);
   }
   &.white {
-    background-color: $fills-light-light-white;
+    background-color: var(--fill-neutral-lightwhite);
   }
   .title {
     margin-bottom: 4px;
+  }
+  &.small .title,
+  &.area .title {
+    margin-bottom: 2px;
   }
   .title,
   .desc {
@@ -34,5 +45,11 @@ export const BlankStateWrapper = css`
   }
   .action-button.small {
     margin-top: 8px;
+  }
+`;
+
+export const BlankStateDarkBackground = css`
+  &.gray {
+    background-color: var(--fill-neutral-lightwhite);
   }
 `;
