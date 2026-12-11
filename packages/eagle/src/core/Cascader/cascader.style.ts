@@ -45,7 +45,13 @@ export const CascaderDefaultHeaderSearch = css`
 `;
 
 export const CascaderInputStyle = css`
-  &.${Antd5PrefixCls}-cascader .${Antd5PrefixCls}-cascader-selector {
+  /* The root class is applied to the antd5 Cascader; doubling it keeps these
+     tokens ahead of antd5's runtime CSS-in-JS defaults. */
+  &.${Antd5PrefixCls}-cascader.${Antd5PrefixCls}-cascader
+    .${Antd5PrefixCls}-cascader-selector {
+    background: var(--fill-neutral-white);
+    border-color: var(--stroke-neutral-trans-3);
+    border-radius: 5px;
     padding: 4px;
     &:after {
       line-height: normal;
@@ -63,6 +69,7 @@ export const CascaderInputStyle = css`
       }
     }
     .${Antd5PrefixCls}-cascader-selection-placeholder {
+      color: var(--text-neutral-quaternary);
       font-size: 13px;
       line-height: 20px;
     }
