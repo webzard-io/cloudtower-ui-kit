@@ -74,6 +74,9 @@ export const ConfigProvider: React.FC<React.PropsWithChildren<ConfigProps>> = ({
     i18n.on("languageChanged", adjustDateLocale);
     // init
     adjustDateLocale(i18n.language as ParrotLngs);
+    return () => {
+      i18n.off("languageChanged", adjustDateLocale);
+    };
   }, [i18n]);
 
   const patchEnLocale = useAntdPatchEnLocales(enUS);
