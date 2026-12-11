@@ -18,7 +18,7 @@ const TabMenuStyle = css`
   .tab-bar {
     flex-shrink: 0;
     display: flex;
-    border-bottom: 1px solid var(--stroke-neutral-trans-3);
+    border-bottom: 1px solid var(--stroke-neutral-trans-2);
   }
 
   .tab-content {
