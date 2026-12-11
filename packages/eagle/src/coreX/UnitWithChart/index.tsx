@@ -52,7 +52,7 @@ export const UnitWrapper = css`
   min-width: 40px;
 
   .unit {
-    color: var(--text-neutral-primary) !important;
+    color: var(--text-neutral-secondary) !important;
   }
 `;
 
