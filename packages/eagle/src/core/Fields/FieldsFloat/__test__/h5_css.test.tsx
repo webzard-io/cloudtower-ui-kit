@@ -36,12 +36,17 @@ describe("FieldsFloat h5_css", () => {
           font-size: 13px;
           line-height: 20px;
           color: var(--text-neutral-primary);
+          background: var(--fill-neutral-white);
           border-radius: 5px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
             box-shadow 160ms ease 8ms;
+
+          &::placeholder {
+            color: var(--text-neutral-quaternary);
+          }
         }
 
         &.ant-input.ant-input-lg {
@@ -110,6 +115,7 @@ describe("FieldsFloat h5_css", () => {
 
         &.ant-input-affix-wrapper {
           padding: 5px 12px;
+          background: var(--fill-neutral-white);
           border-radius: 5px;
           border-color: var(--stroke-neutral-trans-3);
           font-size: 13px;
@@ -126,7 +132,10 @@ describe("FieldsFloat h5_css", () => {
             border 160ms ease 8ms,
             box-shadow 160ms ease 8ms;
 
-          .ant-input-suffix,
+          .ant-input-suffix {
+            color: var(--text-neutral-secondary);
+          }
+
           .ant-input-prefix {
             color: var(--text-neutral-tertiary);
           }

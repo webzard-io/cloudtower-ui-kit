@@ -102,7 +102,10 @@ export const SearchInputStyle = css`
   .ant-input-suffix .counter-text {
     color: var(--text-neutral-ontint);
   }
-  &.ant-input-affix-wrapper {
+  /* Keep the dark toolbar surface; the shared InputStyle sets fill-neutral-white
+     on .ant-input-affix-wrapper, so this selector must stay one step stronger. */
+  &.ant-input-affix-wrapper.ant-input-affix-wrapper {
+    background-color: var(--fill-neutral-tooltip);
     border-bottom-right-radius: 0px;
     border-bottom-left-radius: 0px;
   }
