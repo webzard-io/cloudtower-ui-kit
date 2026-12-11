@@ -114,12 +114,12 @@ export const tableStyleCover = css`
 
     .time-wrapper .date,
     .value {
-      color: var(--gray-gray-80);
+      color: var(--text-neutral-primary);
     }
 
     .time-wrapper .time,
     .unit {
-      color: var(--text-neutral-tertiary);
+      color: var(--text-neutral-secondary);
     }
 
     .ant-table-selection {
