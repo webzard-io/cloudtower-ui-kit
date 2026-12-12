@@ -12922,5 +12922,75 @@
     "svgFileName": "info-i-circle-fill-16-gray-regular.svg",
     "hash": "1e26128975f3959b104811d77a4c4b6a",
     "lastUpdated": "2026-11-25T03:00:43.671Z"
+  },
+  "20327:58": {
+    "componentSetName": "Icon / dark.mode",
+    "name": "Size=16, Fill=Gradient - Gray",
+    "svgFileName": "dark-mode-16-gradient-gray.svg",
+    "hash": "cd6f2935cbf3992956ccca15b6ce9b8f",
+    "lastUpdated": "2026-12-12T13:28:51.401Z"
+  },
+  "20327:60": {
+    "componentSetName": "Icon / dark.mode",
+    "name": "Size=16, Fill=Ontint",
+    "svgFileName": "dark-mode-16-ontint.svg",
+    "hash": "f8114913de2221e0626db734bfcdd62d",
+    "lastUpdated": "2026-12-12T13:28:51.401Z"
+  },
+  "20327:62": {
+    "componentSetName": "Icon / dark.mode",
+    "name": "Size=16, Fill=Gradient - Blue",
+    "svgFileName": "dark-mode-16-gradient-blue.svg",
+    "hash": "24dd24c2ef3b42a9429c8de40bf008da",
+    "lastUpdated": "2026-12-12T13:28:51.401Z"
+  },
+  "20327:64": {
+    "componentSetName": "Icon / dark.mode",
+    "name": "Size=24, Fill=Gradient - Gray",
+    "svgFileName": "dark-mode-24-gradient-gray.svg",
+    "hash": "2ad46d54762a3ae8976f4075c392a471",
+    "lastUpdated": "2026-12-12T13:28:51.402Z"
+  },
+  "20327:66": {
+    "componentSetName": "Icon / dark.mode",
+    "name": "Size=24, Fill=Gradient - Blue",
+    "svgFileName": "dark-mode-24-gradient-blue.svg",
+    "hash": "16a00b12072f247237688df26cfed562",
+    "lastUpdated": "2026-12-12T13:28:51.402Z"
+  },
+  "20328:2012": {
+    "componentSetName": "Icon / light.mode",
+    "name": "Size=24, Fill=Gradient - Blue",
+    "svgFileName": "light-mode-24-gradient-blue.svg",
+    "hash": "dd105cc236342ba6c53e405e7e4ff44a",
+    "lastUpdated": "2026-12-12T13:28:51.402Z"
+  },
+  "20328:2014": {
+    "componentSetName": "Icon / light.mode",
+    "name": "Size=24, Fill=Gradient - Gray",
+    "svgFileName": "light-mode-24-gradient-gray.svg",
+    "hash": "17d8d77efc78cda6c891fe2f5f5243b5",
+    "lastUpdated": "2026-12-12T13:28:51.402Z"
+  },
+  "20328:2016": {
+    "componentSetName": "Icon / light.mode",
+    "name": "Size=16, Fill=Gradient - Blue",
+    "svgFileName": "light-mode-16-gradient-blue.svg",
+    "hash": "0f8b2c925350dd17449088cfb80edd0a",
+    "lastUpdated": "2026-12-12T13:28:51.402Z"
+  },
+  "20328:2018": {
+    "componentSetName": "Icon / light.mode",
+    "name": "Size=16, Fill=Gradient - Gray",
+    "svgFileName": "light-mode-16-gradient-gray.svg",
+    "hash": "1c8db2adff4e10272c4f8130c778727c",
+    "lastUpdated": "2026-12-12T13:28:51.402Z"
+  },
+  "20328:2020": {
+    "componentSetName": "Icon / light.mode",
+    "name": "Size=16, Fill=Ontint",
+    "svgFileName": "light-mode-16-ontint.svg",
+    "hash": "4211dbca1d9f6b7adff6a5d1705760aa",
+    "lastUpdated": "2026-12-12T13:28:51.402Z"
   }
 }
