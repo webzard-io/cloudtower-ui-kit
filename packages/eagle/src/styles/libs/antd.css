@@ -23668,10 +23668,10 @@ span.ant-radio + * {
   font-weight: 600;
 }
 .ant-select-item-option-selected:not(.ant-select-item-option-disabled) {
-  background-color: #e6f7ff;
+  background-color: #0088FF1A;
 }
 .ant-select-item-option-selected:not(.ant-select-item-option-disabled):where(:root[data-theme="dark"] *) {
-  background-color: #14253f;
+  background-color: rgba(99, 173, 255, 0.08);
 }
 .ant-select-item-option-selected:not(.ant-select-item-option-disabled) .ant-select-item-option-state {
   color: #0080FF;
