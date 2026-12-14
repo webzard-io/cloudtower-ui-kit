@@ -96,6 +96,10 @@
     "antd5": "colorBgElevated"
   },
   {
+    "source": "fill-outstanding-light",
+    "antd4": "select-item-selected-bg"
+  },
+  {
     "source": "stroke-neutral-opaque-2",
     "antd4": "border-color-base",
     "antd5": "colorBorder"
