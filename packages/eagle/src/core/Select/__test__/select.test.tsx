@@ -1,7 +1,7 @@
 import { render } from "@testing-library/react";
 import { Select as AntdSelect } from "antd";
 import React from "react";
-import { describe, it } from "vitest";
+import { describe, it, vi } from "vitest";
 
 import Select from "..";
 
@@ -37,5 +37,24 @@ describe("Select search input data-testid", () => {
     expect(getSearchInput(container)?.getAttribute("data-testid")).toBe(
       "Cluster A",
     );
+  });
+});
+
+describe("Select isLoadingValue", () => {
+  it("does not pass isLoadingValue to the DOM", ({ expect }) => {
+    const errorSpy = vi.spyOn(console, "error").mockImplementation(() => {});
+    render(
+      <Select
+        isLoadingValue
+        input={{ value: undefined, onChange: () => {} }}
+      />,
+    );
+
+    const unknownPropWarnings = errorSpy.mock.calls.filter((args) =>
+      args.some((arg) => String(arg).includes("isLoadingValue")),
+    );
+    errorSpy.mockRestore();
+
+    expect(unknownPropWarnings).toHaveLength(0);
   });
 });
