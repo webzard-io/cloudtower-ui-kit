@@ -1,4 +1,4 @@
-import { CSSProperties } from "react";
+import { CSSProperties, ReactElement, ReactNode } from "react";
 
 export type SizeType = "large" | "medium" | "small" | "area" | "xSmall";
 
@@ -30,11 +30,11 @@ export interface IBlankStateProps {
   /**
    * 标题
    */
-  title: string;
+  title: ReactNode;
   /**
    * 描述信息
    */
-  description?: string;
+  description?: ReactNode;
   /**
    * 操作按钮
    */
@@ -42,7 +42,11 @@ export interface IBlankStateProps {
     /**
      * 操作按钮文字
      */
-    label: string;
+    label: ReactNode;
+    /**
+     * 操作按钮前缀图标
+     */
+    prefixIcon?: ReactElement;
     /**
      * 操作按钮点击事件
      */

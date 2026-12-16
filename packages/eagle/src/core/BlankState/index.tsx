@@ -7,6 +7,9 @@ import { Button } from "..";
 import { BlankStateDarkBackground, BlankStateWrapper } from "./style";
 import { IBlankStateProps, SizeType } from "./type";
 
+export type { IBlankStateProps } from "./type";
+export type { SizeType as BlankStateSizeType } from "./type";
+
 const SIZE_FONT_MAP: Record<
   SizeType,
   {
@@ -79,6 +82,7 @@ const BlankState = ({
           size={buttonSize}
           className={cx("action-button", buttonSize)}
           data-testid={dataTestId ? `${dataTestId}-action` : undefined}
+          prefixIcon={action.prefixIcon}
           onClick={action.onClick}
         >
           {action.label}
