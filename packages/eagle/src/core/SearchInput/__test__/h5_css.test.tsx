@@ -53,6 +53,15 @@ describe("SearchInput h5_css", () => {
           line-height: 18px;
         }
 
+        &.ant-input-number {
+          color: var(--text-neutral-primary);
+          background: var(--fill-neutral-white);
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
+        }
+
         &.ant-input:not([disabled]),
         &.ant-input-number:not([disabled]) {
           &:hover,
@@ -360,6 +369,15 @@ describe("SearchInput h5_css", () => {
           line-height: 18px;
         }
 
+        &.ant-input-number {
+          color: var(--text-neutral-primary);
+          background: var(--fill-neutral-white);
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
+        }
+
         &.ant-input:not([disabled]),
         &.ant-input-number:not([disabled]) {
           &:hover,
@@ -665,6 +683,15 @@ describe("SearchInput h5_css", () => {
           padding: 2px 8px;
           font-size: 12px;
           line-height: 18px;
+        }
+
+        &.ant-input-number {
+          color: var(--text-neutral-primary);
+          background: var(--fill-neutral-white);
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
         }
 
         &.ant-input:not([disabled]),
@@ -978,6 +1005,15 @@ describe("SearchInput h5_css", () => {
           padding: 2px 8px;
           font-size: 12px;
           line-height: 18px;
+        }
+
+        &.ant-input-number {
+          color: var(--text-neutral-primary);
+          background: var(--fill-neutral-white);
+          border-color: var(--stroke-neutral-trans-3);
+          transition:
+            border 160ms ease 8ms,
+            box-shadow 160ms ease 8ms;
         }
 
         &.ant-input:not([disabled]),
