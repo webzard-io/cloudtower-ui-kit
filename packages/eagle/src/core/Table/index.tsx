@@ -418,10 +418,6 @@ export const tableStyleCover = css`
         font-size: 20px;
         line-height: 24px;
         color: var(--text-neutral-quaternary);
-
-        :where(:root[data-theme="dark"]) & {
-          color: var(--text-neutral-tertiary);
-        }
       }
     }
     th.ant-table-cell-scrollbar,
