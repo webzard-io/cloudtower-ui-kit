@@ -367,7 +367,7 @@ describe("SimplePagination h5_css", () => {
           align-items: center;
           margin-left: 4px;
           padding: 5px 12px 5px 0;
-          color: var(--text-neutral-tertiary);
+          color: var(--text-neutral-secondary);
         }
 
         .ant-input-number-input-wrap::before {
@@ -1709,7 +1709,7 @@ describe("SimplePagination h5_css", () => {
           align-items: center;
           margin-left: 4px;
           padding: 5px 12px 5px 0;
-          color: var(--text-neutral-tertiary);
+          color: var(--text-neutral-secondary);
         }
 
         .ant-input-number-input-wrap::before {
@@ -2638,7 +2638,7 @@ describe("SimplePagination h5_css", () => {
           align-items: center;
           margin-left: 4px;
           padding: 5px 12px 5px 0;
-          color: var(--text-neutral-tertiary);
+          color: var(--text-neutral-secondary);
         }
 
         .ant-input-number-input-wrap::before {
