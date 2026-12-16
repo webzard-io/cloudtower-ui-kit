@@ -144,3 +144,23 @@ it("does not expose generic size classes on the action button", () => {
   expect(smallAction).toHaveClass("action-button-small");
   expect(smallAction).not.toHaveClass("small");
 });
+
+it("supports ReactNode copy and an action prefix icon", () => {
+  render(
+    <BlankState
+      data-testid="blank"
+      title={<span data-testid="rich-title">Rich title</span>}
+      description={<span data-testid="rich-description">Rich description</span>}
+      action={{
+        label: "Action",
+        prefixIcon: <span data-testid="action-icon" />,
+        onClick: () => undefined,
+      }}
+    />,
+  );
+
+  expect(screen.getByTestId("rich-title")).toBeInTheDocument();
+  expect(screen.getByTestId("rich-description")).toBeInTheDocument();
+  expect(screen.getByTestId("action-icon")).toBeInTheDocument();
+  expect(screen.getByTestId("blank-action")).toHaveAccessibleName("Action");
+});
