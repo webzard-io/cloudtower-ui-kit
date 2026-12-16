@@ -30,12 +30,6 @@ export const SelectIconStyle = css`
       height: 16px;
     }
 
-    &.ant-select-disabled {
-      .select-suffix {
-        opacity: 0.5;
-      }
-    }
-
     &:not(.ant-select-disabled) {
       // open, not error
       &.ant-select-open:not(.select-error) {
