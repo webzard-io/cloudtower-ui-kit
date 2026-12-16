@@ -13,7 +13,7 @@ const GobackButtonStyle = css`
   cursor: pointer;
 
   .link-text {
-    color: var(--text-neutral-quaternary);
+    color: var(--text-neutral-tertiary);
   }
 
   &:hover .link-text {
