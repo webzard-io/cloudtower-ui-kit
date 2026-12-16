@@ -53,8 +53,9 @@ export const SelectIconStyle = css`
       }
 
       // not open, not error
+      // 状态互斥，优先级 active > hover > focus，避免同时显示多个箭头
       &:not(.ant-select-open):not(.select-error) {
-        &:hover {
+        &:hover:not(:active) {
           .select-suffix {
             display: none;
           }
@@ -72,7 +73,7 @@ export const SelectIconStyle = css`
           }
         }
 
-        &:focus {
+        &:focus:not(:hover):not(:active) {
           .select-suffix {
             display: none;
           }
@@ -112,7 +113,7 @@ export const SelectIconStyle = css`
           display: inline;
         }
 
-        &:hover {
+        &:hover:not(:active) {
           .select-suffix,
           .select-error-suffix {
             display: none;
@@ -132,7 +133,7 @@ export const SelectIconStyle = css`
           }
         }
 
-        &:focus {
+        &:focus:not(:hover):not(:active) {
           .select-suffix,
           .select-error-suffix {
             display: none;
