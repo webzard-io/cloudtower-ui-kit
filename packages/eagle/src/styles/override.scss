@@ -587,17 +587,41 @@ $footer-height: 64px;
     text-align: center;
   }
 
-  .select-content-empty {
-    cursor: default;
-    text-align: center;
-  }
-
   .ant-select-item-option {
     color: var(--text-neutral-primary);
   }
   .ant-select-item-option-disabled {
     background-color: var(--fill-neutral-trans-2);
     opacity: 0.5;
+  }
+
+  /*
+   * Empty state rendered as a disabled option by generated selects.
+   * The virtual list keeps antd's default 256px height; center the empty
+   * state in that area and override the disabled option background/opacity
+   * with the Empty State (XSmall) tokens.
+   */
+  .select-content-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 256px;
+    padding: 0 12px;
+    color: var(--text-neutral-quaternary);
+    font-size: 14px;
+    line-height: 20px;
+    background: transparent;
+    opacity: 1;
+    cursor: default;
+    text-align: center;
+  }
+
+  /*
+   * Hidden extra options keep the virtual list scrollable even when the
+   * only visible item is the empty state; lock scrolling so it stays visible.
+   */
+  &:has(.select-content-empty) [style*="overflow-y"] {
+    overflow: hidden !important;
   }
 }
 // FIXME: remove later should be in tower/ui only
