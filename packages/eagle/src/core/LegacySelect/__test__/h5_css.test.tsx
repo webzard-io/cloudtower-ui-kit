@@ -112,8 +112,12 @@ describe("LegacySelect h5_css", () => {
               border-color: transparent;
             }
 
-            .ant-select-selection-item,
+            .ant-select-selection-item {
+              color: var(--text-neutral-tertiary);
+            }
+
             .ant-select-arrow {
+              color: var(--text-neutral-tertiary);
               opacity: 0.5;
             }
           }
