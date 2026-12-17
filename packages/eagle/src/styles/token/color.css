@@ -295,8 +295,8 @@
 :root[data-theme="dark"] {
   --text-neutral-primary: #f7faff;
   --text-neutral-secondary: #c0cddd;
-  --text-neutral-tertiary: #a8b8cd;
-  --text-neutral-quaternary: #93a4ba;
+  --text-neutral-tertiary: #93a4ba;
+  --text-neutral-quaternary: #4b607c;
   --text-neutral-ontint: #ffffff;
   --text-neutral-super: #d3deeb;
   --text-colorful-outstanding: #80bcff;

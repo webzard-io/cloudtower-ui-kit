@@ -38,7 +38,7 @@ export const antdTokens = {
     "colorTextBase": "#f7faff",
     "colorTextHeading": "#f7faff",
     "colorTextSecondary": "#c0cddd",
-    "colorTextDisabled": "#93a4ba",
+    "colorTextDisabled": "#4b607c",
     "colorBgBase": "#182230",
     "colorBgLayout": "#101722",
     "colorBgContainer": "#182230",
