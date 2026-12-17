@@ -64,6 +64,59 @@ const ColorSegment = css`
   }
 `;
 
+// Style Guide 2026-12-17 dark remap: fill-neutral-white and
+// pagebackground-primary are the same value in dark, so the selected pill
+// needs an explicit lighter surface instead of relying on the light token.
+const DarkColorSegment = css`
+  :root[data-theme="dark"] & {
+    background-color: var(--fill-neutral-opaque-2);
+    box-shadow: inset 0 0 0 1px var(--stroke-neutral-trans-2);
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    .${Antd5PrefixCls}-segmented-item:not(.${Antd5PrefixCls}-segmented-item-disabled) {
+    color: var(--text-neutral-tertiary);
+    opacity: 1;
+  }
+
+  // Page-level overrides may pin the label colour/opacity for the light design;
+  // let the segment state drive both in dark mode.
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented .${Antd5PrefixCls}-segmented-item-label {
+    color: inherit;
+    opacity: 1;
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    .${Antd5PrefixCls}-segmented-item.${Antd5PrefixCls}-segmented-item-selected:not(
+      .${Antd5PrefixCls}-segmented-item-disabled
+    ) {
+    background-color: var(--fill-neutral-opaque-5);
+    box-shadow: 0 1px 2px var(--dim-undermenu);
+    color: var(--text-neutral-primary);
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented .${Antd5PrefixCls}-segmented-thumb {
+    background-color: var(--fill-neutral-opaque-5);
+    box-shadow: 0 1px 2px var(--dim-undermenu);
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    .${Antd5PrefixCls}-segmented-item:hover:not(.${Antd5PrefixCls}-segmented-item-selected):not(
+      .${Antd5PrefixCls}-segmented-item-disabled
+    ) {
+    background-color: var(--fill-neutral-opaque-3);
+    color: var(--text-neutral-secondary);
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    .${Antd5PrefixCls}-segmented-thumb
+    ~ .${Antd5PrefixCls}-segmented-item:hover:not(.${Antd5PrefixCls}-segmented-item-selected):not(
+      .${Antd5PrefixCls}-segmented-item-disabled
+    ) {
+    background-color: transparent;
+  }
+`;
+
 const SegmentControl = (props: ISegmentedControlProps) => {
   const { size = "middle", className } = props;
 
@@ -77,6 +130,7 @@ const SegmentControl = (props: ISegmentedControlProps) => {
         },
         Segment,
         ColorSegment,
+        DarkColorSegment,
       )}
       size={size}
       prefixCls={`${Antd5PrefixCls}-segmented`}
