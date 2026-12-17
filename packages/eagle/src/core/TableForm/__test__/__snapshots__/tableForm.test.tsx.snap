@@ -450,7 +450,7 @@ exports[`table form render > default data is undefined 1`] = `
   }
 
   &.ant-input:not([disabled]),
-  &.ant-input-number:not([disabled]) {
+  &.ant-input-number:not([disabled]):not(.ant-input-number-disabled) {
     &:hover,
     &.__pseudo-states-hover {
       border-color: var(--stroke-neutral-trans-4);
@@ -470,7 +470,7 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-input.error:not([disabled]),
   &.ant-picker.error:not([disabled]),
-  &.ant-input-number.error:not([disabled]) {
+  &.ant-input-number.error:not([disabled]):not(.ant-input-number-disabled) {
     border-color: var(--stroke-serious-base);
     color: var(--text-colorful-serious);
 
@@ -825,7 +825,7 @@ exports[`table form render > default data is undefined 1`] = `
   }
 
   &.ant-input:not([disabled]),
-  &.ant-input-number:not([disabled]) {
+  &.ant-input-number:not([disabled]):not(.ant-input-number-disabled) {
     &:hover,
     &.__pseudo-states-hover {
       border-color: var(--stroke-neutral-trans-4);
@@ -845,7 +845,7 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-input.error:not([disabled]),
   &.ant-picker.error:not([disabled]),
-  &.ant-input-number.error:not([disabled]) {
+  &.ant-input-number.error:not([disabled]):not(.ant-input-number-disabled) {
     border-color: var(--stroke-serious-base);
     color: var(--text-colorful-serious);
 
@@ -1200,7 +1200,7 @@ exports[`table form render > default data is undefined 1`] = `
   }
 
   &.ant-input:not([disabled]),
-  &.ant-input-number:not([disabled]) {
+  &.ant-input-number:not([disabled]):not(.ant-input-number-disabled) {
     &:hover,
     &.__pseudo-states-hover {
       border-color: var(--stroke-neutral-trans-4);
@@ -1220,7 +1220,7 @@ exports[`table form render > default data is undefined 1`] = `
 
   &.ant-input.error:not([disabled]),
   &.ant-picker.error:not([disabled]),
-  &.ant-input-number.error:not([disabled]) {
+  &.ant-input-number.error:not([disabled]):not(.ant-input-number-disabled) {
     border-color: var(--stroke-serious-base);
     color: var(--text-colorful-serious);
 
