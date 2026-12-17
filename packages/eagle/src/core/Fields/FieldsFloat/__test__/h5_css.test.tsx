@@ -306,6 +306,7 @@ describe("FieldsFloat h5_css", () => {
           flex: none;
           align-items: center;
           margin-left: 4px;
+          color: var(--text-neutral-secondary);
         }
 
         .ant-input-number-input-wrap::before {
@@ -315,6 +316,7 @@ describe("FieldsFloat h5_css", () => {
           align-items: center;
           margin-right: 4px;
           cursor: auto;
+          color: var(--text-neutral-tertiary);
         }
 
         .ant-input-number-input {
