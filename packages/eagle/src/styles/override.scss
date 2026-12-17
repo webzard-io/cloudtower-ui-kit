@@ -596,17 +596,12 @@ $footer-height: 64px;
   }
 
   /*
-   * Empty state rendered as a disabled option by generated selects.
-   * The virtual list keeps antd's default 256px height; center the empty
-   * state in that area and override the disabled option background/opacity
-   * with the Empty State (XSmall) tokens.
+   * Empty state rendered as a disabled option by generated selects:
+   * Empty State (XSmall) tokens without the disabled option look.
+   * Do not set `display`: callers hide this option with `display: none`
+   * at the same specificity.
    */
   .select-content-empty {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 256px;
-    padding: 0 12px;
     color: var(--text-neutral-quaternary);
     font-size: 14px;
     line-height: 20px;
@@ -617,11 +612,35 @@ $footer-height: 64px;
   }
 
   /*
-   * Hidden extra options keep the virtual list scrollable even when the
-   * only visible item is the empty state; lock scrolling so it stays visible.
+   * When the empty option is the only visible item (no prefixOptions /
+   * fetching-more / other visible option), fill the virtual list's own
+   * `listHeight` (256px default) and lock scrolling of the hidden
+   * `extraData` options — do not hard-code a height.
+   *
+   * antd 4.5.0's rc-virtual-list 1.1.6 renders the holder without the
+   * `rc-virtual-list-holder` class, so match the inline overflow-y holder
+   * that contains the empty option (dropdownRender content is excluded).
    */
-  &:has(.select-content-empty) [style*="overflow-y"] {
-    overflow: hidden !important;
+  &:has(.select-content-empty):not(
+      :has(.ant-select-item:not(.display-none):not(.select-content-empty))
+    ) {
+    .select-content-empty {
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+    }
+
+    div[style*="overflow-y"]:has(.select-content-empty) {
+      overflow-y: hidden !important;
+
+      > div {
+        height: 100% !important;
+      }
+
+      > div > div {
+        height: 100%;
+      }
+    }
   }
 }
 // FIXME: remove later should be in tower/ui only
