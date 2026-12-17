@@ -148,6 +148,21 @@ export const CascaderDropdown = css`
     .${CascaderDefaultHeaderContainer} {
       display: none;
     }
+
+    /*
+     * rc-cascader renders notFoundContent as a disabled pseudo option, so the
+     * empty state inherits the disabled text color and any consumer override
+     * for disabled items (for example opacity: 0.5). Restore the XSmall Empty
+     * State recipe so the text stays legible.
+     */
+    li.antd5-cascader-menu-item-disabled {
+      background-color: transparent;
+      color: var(--text-neutral-quaternary);
+      cursor: default;
+      font-size: 14px;
+      line-height: 20px;
+      opacity: 1;
+    }
   }
 
   ${(CheckboxStyleContent || "").replaceAll(
