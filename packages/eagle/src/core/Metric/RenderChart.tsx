@@ -201,6 +201,7 @@ const RenderChart = (props: IChartProps) => {
             dataKey="t"
             axisLine={false}
             tickLine={false}
+            tick={{ fill: "var(--text-neutral-secondary)" }}
             type="number"
             {...xAxisProps}
           />
@@ -210,6 +211,7 @@ const RenderChart = (props: IChartProps) => {
             allowDataOverflow
             axisLine={false}
             tickLine={false}
+            tick={{ fill: "var(--text-neutral-secondary)" }}
             orientation={yAxisAlign}
             {...yAxisProps}
           />

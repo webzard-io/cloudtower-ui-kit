@@ -578,6 +578,7 @@ const RenderChart = (
               dataKey="t"
               axisLine={false}
               tickLine={false}
+              tick={{ fill: "var(--text-neutral-secondary)" }}
               type="number"
               ticks={xTicks}
               domain={xDomain}
@@ -596,6 +597,7 @@ const RenderChart = (
                 dx: 20,
                 dy: 16,
                 fontSize: 12,
+                fill: "var(--text-neutral-secondary)",
               }}
               ticks={yTicks}
               tickFormatter={(tick) =>
