@@ -193,8 +193,9 @@ describe("Select h5_css", () => {
             }
 
             // not open, not error
+            // 状态互斥，优先级 active > hover > focus，避免同时显示多个箭头
             &:not(.ant-select-open):not(.select-error) {
-              &:hover {
+              &:hover:not(:active) {
                 .select-suffix {
                   display: none;
                 }
@@ -212,7 +213,7 @@ describe("Select h5_css", () => {
                 }
               }
 
-              &:focus {
+              &:focus:not(:hover):not(:active) {
                 .select-suffix {
                   display: none;
                 }
@@ -252,7 +253,7 @@ describe("Select h5_css", () => {
                 display: inline;
               }
 
-              &:hover {
+              &:hover:not(:active) {
                 .select-suffix,
                 .select-error-suffix {
                   display: none;
@@ -272,7 +273,7 @@ describe("Select h5_css", () => {
                 }
               }
 
-              &:focus {
+              &:focus:not(:hover):not(:active) {
                 .select-suffix,
                 .select-error-suffix {
                   display: none;
@@ -348,8 +349,8 @@ describe("Select h5_css", () => {
                 aria-owns=rc_select_TEST_OR_SSR_list
                 autocomplete=off
                 class=ant-select-selection-search-input
-                data-test=[object,Object]
-                data-testid=[object,Object]
+                data-test=VIRTIO
+                data-testid=VIRTIO
                 disabled=
                 id=rc_select_TEST_OR_SSR
                 readonly=
