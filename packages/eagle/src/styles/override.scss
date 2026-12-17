@@ -587,17 +587,60 @@ $footer-height: 64px;
     text-align: center;
   }
 
-  .select-content-empty {
-    cursor: default;
-    text-align: center;
-  }
-
   .ant-select-item-option {
     color: var(--text-neutral-primary);
   }
   .ant-select-item-option-disabled {
     background-color: var(--fill-neutral-trans-2);
     opacity: 0.5;
+  }
+
+  /*
+   * Empty state rendered as a disabled option by generated selects:
+   * Empty State (XSmall) tokens without the disabled option look.
+   * Do not set `display`: callers hide this option with `display: none`
+   * at the same specificity.
+   */
+  .select-content-empty {
+    color: var(--text-neutral-quaternary);
+    font-size: 14px;
+    line-height: 20px;
+    background: transparent;
+    opacity: 1;
+    cursor: default;
+    text-align: center;
+  }
+
+  /*
+   * When the empty option is the only visible item (no prefixOptions /
+   * fetching-more / other visible option), fill the virtual list's own
+   * `listHeight` (256px default) and lock scrolling of the hidden
+   * `extraData` options — do not hard-code a height.
+   *
+   * antd 4.5.0's rc-virtual-list 1.1.6 renders the holder without the
+   * `rc-virtual-list-holder` class, so match the inline overflow-y holder
+   * that contains the empty option (dropdownRender content is excluded).
+   */
+  &:has(.select-content-empty):not(
+      :has(.ant-select-item:not(.display-none):not(.select-content-empty))
+    ) {
+    .select-content-empty {
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+    }
+
+    div[style*="overflow-y"]:has(.select-content-empty) {
+      overflow-y: hidden !important;
+
+      > div {
+        height: 100% !important;
+      }
+
+      > div > div {
+        height: 100%;
+      }
+    }
   }
 }
 // FIXME: remove later should be in tower/ui only
