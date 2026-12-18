@@ -67,6 +67,9 @@ const ColorSegment = css`
 // Style Guide 2026-12-17 dark remap: fill-neutral-white and
 // pagebackground-primary are the same value in dark, so the selected pill
 // needs an explicit lighter surface instead of relying on the light token.
+// Keep the :root prefix: tower's unifiedPrefixer only recognises :root-led
+// theme selectors and would turn :where(:root...) into a non-matching
+// `.global-scope :where(...)` selector.
 const DarkColorSegment = css`
   :root[data-theme="dark"] & {
     background-color: var(--fill-neutral-opaque-2);
@@ -81,7 +84,11 @@ const DarkColorSegment = css`
 
   // Page-level overrides may pin the label colour/opacity for the light design;
   // let the segment state drive both in dark mode.
-  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented .${Antd5PrefixCls}-segmented-item-label {
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    :where(
+      .${Antd5PrefixCls}-segmented-item:not(.${Antd5PrefixCls}-segmented-item-disabled)
+    )
+    .${Antd5PrefixCls}-segmented-item-label {
     color: inherit;
     opacity: 1;
   }
