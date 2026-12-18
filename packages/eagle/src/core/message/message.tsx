@@ -229,8 +229,7 @@ export type ConfigOnClose = () => void;
 
 function isArgsProps(content: JointContent): content is ArgsProps {
   return (
-    Object.prototype.toString.call(content) === "[object Object]" &&
-    !!(content as ArgsProps).content
+    typeof content === "object" && content !== null && "content" in content
   );
 }
 

@@ -35,10 +35,10 @@ describe("SwitchWithText", () => {
         &.ant-switch {
           min-width: 40px;
           height: 24px;
-          background: $fills-trans-quinary-light;
+          background: var(--fill-neutral-trans-5);
           overflow: hidden;
           &:focus {
-            box-shadow: 0 0 0 2px $strokes-light-trans-1;
+            box-shadow: 0 0 0 2px var(--stroke-neutral-trans-1);
           }
         }
         &.ant-switch-small {
@@ -72,8 +72,11 @@ describe("SwitchWithText", () => {
           }
         }
 
+        // Dark mode --fill-positive-base is a deep green (#1d754b) that sits at 2.8:1 against the dark
+        // page and reads as "off"; the indicator green keeps the on-state at 8.1:1 there and is identical
+        // to base (#00BA5D) in light mode.
         &.ant-switch-checked {
-          background-color: $green-60;
+          background-color: var(--fill-positive-indicator);
         }
         &.ant-switch-checked .ant-switch-handle {
           left: calc(100% - 20px - 2px);
