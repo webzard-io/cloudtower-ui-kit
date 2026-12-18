@@ -56,3 +56,23 @@ it("defaults to light without a Provider even when the document root is dark", (
   );
   expect(screen.getByTestId("blank")).not.toHaveClass(BlankStateDarkBackground);
 });
+
+it("supports ReactNode copy and an action prefix icon", () => {
+  render(
+    <BlankState
+      data-testid="blank"
+      title={<span data-testid="rich-title">Rich title</span>}
+      description={<span data-testid="rich-description">Rich description</span>}
+      action={{
+        label: "Action",
+        prefixIcon: <span data-testid="action-icon" />,
+        onClick: () => undefined,
+      }}
+    />,
+  );
+
+  expect(screen.getByTestId("rich-title")).toBeInTheDocument();
+  expect(screen.getByTestId("rich-description")).toBeInTheDocument();
+  expect(screen.getByTestId("action-icon")).toBeInTheDocument();
+  expect(screen.getByTestId("blank-action")).toHaveAccessibleName("Action");
+});
