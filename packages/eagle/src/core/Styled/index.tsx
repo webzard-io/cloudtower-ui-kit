@@ -179,8 +179,7 @@ export const Dot = styled.span`
   display: inline-block;
   width: 4px;
   height: 4px;
-  background: var(--text-neutral-quaternary);
-  opacity: 0.4;
+  background: var(--text-neutral-tertiary);
   border-radius: 50%;
   margin: 0 4px;
 `;
