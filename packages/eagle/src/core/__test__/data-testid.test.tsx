@@ -89,6 +89,10 @@ describe("data-testid pass-through", () => {
   it("Empty passes data-testid", () => {
     const { container } = render(<Empty data-testid="my-empty" />);
     expectTestId(container, "my-empty");
+    expect(container.firstElementChild).toHaveAttribute(
+      "data-empty-state",
+      "true",
+    );
   });
 
   it("BlankState passes data-testid", () => {
@@ -96,6 +100,10 @@ describe("data-testid pass-through", () => {
       <BlankState data-testid="my-blank" title="No data" />,
     );
     expectTestId(container, "my-blank");
+    expect(container.firstElementChild).toHaveAttribute(
+      "data-empty-state",
+      "true",
+    );
   });
 
   it("AccordionCard passes data-testid", () => {

@@ -53,6 +53,7 @@ const BlankState = ({
 
   return (
     <div
+      data-empty-state="true"
       data-testid={dataTestId}
       className={cx(
         className,
