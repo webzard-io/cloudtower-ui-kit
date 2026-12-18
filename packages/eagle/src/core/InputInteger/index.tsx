@@ -52,7 +52,7 @@ export const AntdIntStyled = styled(AntdInputNumber)<{
     width: 100%;
     border-radius: 6px;
   }
-  &.ant-input-number:not([disabled]) {
+  &.ant-input-number:not([disabled]):not(.ant-input-number-disabled) {
     &:focus,
     &:active,
     &.ant-input-number-focused {

@@ -63,7 +63,7 @@ describe("SearchInput h5_css", () => {
         }
 
         &.ant-input:not([disabled]),
-        &.ant-input-number:not([disabled]) {
+        &.ant-input-number:not([disabled]):not(.ant-input-number-disabled) {
           &:hover,
           &.__pseudo-states-hover {
             border-color: var(--stroke-neutral-trans-4);
@@ -83,7 +83,7 @@ describe("SearchInput h5_css", () => {
 
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
-        &.ant-input-number.error:not([disabled]) {
+        &.ant-input-number.error:not([disabled]):not(.ant-input-number-disabled) {
           border-color: var(--stroke-serious-base);
           color: var(--text-colorful-serious);
 
@@ -379,7 +379,7 @@ describe("SearchInput h5_css", () => {
         }
 
         &.ant-input:not([disabled]),
-        &.ant-input-number:not([disabled]) {
+        &.ant-input-number:not([disabled]):not(.ant-input-number-disabled) {
           &:hover,
           &.__pseudo-states-hover {
             border-color: var(--stroke-neutral-trans-4);
@@ -399,7 +399,7 @@ describe("SearchInput h5_css", () => {
 
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
-        &.ant-input-number.error:not([disabled]) {
+        &.ant-input-number.error:not([disabled]):not(.ant-input-number-disabled) {
           border-color: var(--stroke-serious-base);
           color: var(--text-colorful-serious);
 
@@ -695,7 +695,7 @@ describe("SearchInput h5_css", () => {
         }
 
         &.ant-input:not([disabled]),
-        &.ant-input-number:not([disabled]) {
+        &.ant-input-number:not([disabled]):not(.ant-input-number-disabled) {
           &:hover,
           &.__pseudo-states-hover {
             border-color: var(--stroke-neutral-trans-4);
@@ -715,7 +715,7 @@ describe("SearchInput h5_css", () => {
 
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
-        &.ant-input-number.error:not([disabled]) {
+        &.ant-input-number.error:not([disabled]):not(.ant-input-number-disabled) {
           border-color: var(--stroke-serious-base);
           color: var(--text-colorful-serious);
 
@@ -1017,7 +1017,7 @@ describe("SearchInput h5_css", () => {
         }
 
         &.ant-input:not([disabled]),
-        &.ant-input-number:not([disabled]) {
+        &.ant-input-number:not([disabled]):not(.ant-input-number-disabled) {
           &:hover,
           &.__pseudo-states-hover {
             border-color: var(--stroke-neutral-trans-4);
@@ -1037,7 +1037,7 @@ describe("SearchInput h5_css", () => {
 
         &.ant-input.error:not([disabled]),
         &.ant-picker.error:not([disabled]),
-        &.ant-input-number.error:not([disabled]) {
+        &.ant-input-number.error:not([disabled]):not(.ant-input-number-disabled) {
           border-color: var(--stroke-serious-base);
           color: var(--text-colorful-serious);
 
