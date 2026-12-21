@@ -7,7 +7,7 @@ import {
 import { cx } from "@linaria/core";
 import { styled } from "@linaria/react";
 import Icon from "@src/core/Icon";
-import { StatusColorMap } from "@src/core/Progress/progress.const";
+import { StatusTextColorMap } from "@src/core/Progress/progress.const";
 import { DescriptionStyle } from "@src/core/Progress/progress.style";
 import { IconFieldProps, InfoProps } from "@src/core/Progress/progress.type";
 import { Typo } from "@src/core/Typo";
@@ -47,8 +47,7 @@ export const IconField: React.FC<IconFieldProps> = ({
   ) : src ? (
     <Icon src={src} />
   ) : null;
-  const color =
-    status && status !== "active" ? StatusColorMap[status] : undefined;
+  const color = status ? StatusTextColorMap[status] : undefined;
 
   return (
     <IconFieldWrapper
