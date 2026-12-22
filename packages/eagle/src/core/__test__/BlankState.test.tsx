@@ -1,4 +1,6 @@
 import { render, screen } from "@testing-library/react";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import React from "react";
 
 import BlankState from "../BlankState";
@@ -55,4 +57,17 @@ it("defaults to light without a Provider even when the document root is dark", (
     <BlankState data-testid="blank" title="No data" backgroundColor="gray" />,
   );
   expect(screen.getByTestId("blank")).not.toHaveClass(BlankStateDarkBackground);
+});
+
+it("uses the Style Guide v4 empty-state text tokens", () => {
+  const styleSource = readFileSync(
+    resolve(__dirname, "../BlankState/style.ts"),
+    "utf8",
+  );
+
+  expect(styleSource).toContain("color: var(--text-neutral-secondary)");
+  expect(styleSource).toMatch(
+    /\.desc\s*\{[\s\S]*?color: var\(--text-neutral-tertiary\);/,
+  );
+  expect(styleSource).not.toContain("var(--text-neutral-quaternary)");
 });

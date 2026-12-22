@@ -8,7 +8,7 @@ export const BlankStateWrapper = css`
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  color: var(--text-neutral-quaternary);
+  color: var(--text-neutral-secondary);
   &.large {
     max-width: 648px;
   }
@@ -30,6 +30,7 @@ export const BlankStateWrapper = css`
   }
   .title {
     margin-bottom: 4px;
+    color: var(--text-neutral-secondary);
   }
   &.small .title,
   &.area .title {
@@ -39,6 +40,9 @@ export const BlankStateWrapper = css`
   .desc {
     word-break: break-all;
     text-align: center;
+  }
+  .desc {
+    color: var(--text-neutral-tertiary);
   }
   .action-button.middle {
     margin-top: 16px;
