@@ -515,6 +515,9 @@ exports[`table form render > default data is undefined 1`] = `
       line-height: inherit;
       color: inherit;
     }
+    .ant-input::placeholder {
+      color: var(--text-neutral-quaternary);
+    }
     transition:
       height 240ms ease 8ms,
       border 160ms ease 8ms,
@@ -890,6 +893,9 @@ exports[`table form render > default data is undefined 1`] = `
       line-height: inherit;
       color: inherit;
     }
+    .ant-input::placeholder {
+      color: var(--text-neutral-quaternary);
+    }
     transition:
       height 240ms ease 8ms,
       border 160ms ease 8ms,
@@ -1264,6 +1270,9 @@ exports[`table form render > default data is undefined 1`] = `
       font-size: inherit;
       line-height: inherit;
       color: inherit;
+    }
+    .ant-input::placeholder {
+      color: var(--text-neutral-quaternary);
     }
     transition:
       height 240ms ease 8ms,

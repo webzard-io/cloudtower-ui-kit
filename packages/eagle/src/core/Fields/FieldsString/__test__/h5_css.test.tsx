@@ -205,6 +205,9 @@ describe("Input h5_css", () => {
             line-height: inherit;
             color: inherit;
           }
+          .ant-input::placeholder {
+            color: var(--text-neutral-quaternary);
+          }
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -871,6 +874,9 @@ describe("Input h5_css", () => {
             font-size: inherit;
             line-height: inherit;
             color: inherit;
+          }
+          .ant-input::placeholder {
+            color: var(--text-neutral-quaternary);
           }
           transition:
             height 240ms ease 8ms,
