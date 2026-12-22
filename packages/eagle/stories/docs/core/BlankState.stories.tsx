@@ -1,3 +1,4 @@
+// Style Guide v4 (2026-12-22): default title = text-neutral-secondary (≥4.5:1), description = text-neutral-tertiary (≥3:1).
 import BlankState from "@src/core/BlankState";
 import { CoreMeta } from "@stories/types";
 import { StoryObj } from "@storybook/react";
@@ -10,6 +11,12 @@ const meta = {
     design: {
       type: "figma",
       url: "https://www.figma.com/design/6ojVUQ97WttmbAFc0PXueC/%E7%A9%BA%E7%99%BD%E7%8A%B6%E6%80%81?node-id=2093-22032&t=3iPTQ7Npwfgt43o0-0",
+    },
+    docs: {
+      description: {
+        component:
+          "Style Guide v4（2026-12-22）：标题使用 text-neutral-secondary（≥4.5:1），描述使用 text-neutral-tertiary（≥3:1）。不再使用 text-neutral-quaternary 承载空态信息文案。",
+      },
     },
   },
 } satisfies CoreMeta<typeof BlankState>;
