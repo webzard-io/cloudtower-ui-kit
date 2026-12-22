@@ -10,6 +10,20 @@ const Segment = css`
   .${Antd5PrefixCls}-segmented-item:not(:last-child) {
     margin-right: 2px;
   }
+
+  /* Icon options are rendered as an inline SVG next to the text baseline;
+     center both the label and its icon vertically inside the segment pill. */
+  .${Antd5PrefixCls}-segmented-item-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .${Antd5PrefixCls}-segmented-item-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
 `;
 
 const SmallSegment = css`
