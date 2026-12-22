@@ -93,7 +93,7 @@ export const CustomContentOverlay = styled.div`
 
 export const SearchInputStyle = css`
   background-color: var(--fill-neutral-tooltip);
-  border-radius: 5px 0 0 5px;
+  border-radius: 8px 8px 0 0;
   .ant-input {
     background-color: var(--fill-neutral-tooltip);
     color: var(--text-neutral-ontint);
@@ -106,6 +106,9 @@ export const SearchInputStyle = css`
      on .ant-input-affix-wrapper, so this selector must stay one step stronger. */
   &.ant-input-affix-wrapper.ant-input-affix-wrapper {
     background-color: var(--fill-neutral-tooltip);
+    /* Match LogViewContainer's 8px radius so the search border follows the
+       container corner instead of showing an inner 5px curve. */
+    border-radius: 8px 8px 0 0;
     border-bottom-right-radius: 0px;
     border-bottom-left-radius: 0px;
   }
