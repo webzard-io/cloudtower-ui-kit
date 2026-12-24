@@ -142,6 +142,25 @@ const RadioButtonStyle = css`
     background: var(--fill-outstanding-light);
   }
 
+  // Style Guide Select Group selected state: antd 4's dark theme derives the
+  // checked text and border from the primary/base color (#0f6cdd), which is
+  // much darker than text-colorful-outstanding (#80bcff) on dark surfaces.
+  // Light already lands on the semantic token values, so only remap dark.
+  :root[data-theme="dark"]
+    &.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: var(--text-colorful-outstanding);
+    border-color: var(--stroke-outstanding-base);
+  }
+
+  // antd also colors a hovered unchecked option with @radio-dot-color
+  // (#0f6cdd in dark), which loses contrast against dark surfaces.
+  :root[data-theme="dark"]
+    &.ant-radio-button-wrapper:not(.ant-radio-button-wrapper-checked):not(
+      .ant-radio-button-wrapper-disabled
+    ):hover {
+    color: var(--text-colorful-outstanding);
+  }
+
   &.ant-radio-button-wrapper-disabled {
     background: var(--fill-neutral-trans-3);
     border-color: var(--stroke-neutral-opaque-3);
