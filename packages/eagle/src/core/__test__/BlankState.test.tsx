@@ -6,6 +6,7 @@ import React from "react";
 import BlankState from "../BlankState";
 import { BlankStateDarkBackground } from "../BlankState/style";
 import { ConfigProvider } from "../ConfigProvider";
+import { Typo } from "../Typo";
 
 afterEach(() => {
   delete document.documentElement.dataset.theme;
@@ -70,4 +71,23 @@ it("uses the Style Guide v4 empty-state text tokens", () => {
     /\.desc\s*\{[\s\S]*?color: var\(--text-neutral-tertiary\);/,
   );
   expect(styleSource).not.toContain("var(--text-neutral-quaternary)");
+});
+
+it("uses regular title weight for small and area variants", () => {
+  const { rerender } = render(
+    <BlankState size="small" title="Small empty state" />,
+  );
+  expect(screen.getByText("Small empty state")).toHaveClass(
+    Typo.Heading.h2_regular_title,
+  );
+
+  rerender(<BlankState size="area" title="Area empty state" />);
+  expect(screen.getByText("Area empty state")).toHaveClass(
+    Typo.Heading.h2_regular_title,
+  );
+
+  rerender(<BlankState size="large" title="Large empty state" />);
+  expect(screen.getByText("Large empty state")).toHaveClass(
+    Typo.Display.d2_bold_title,
+  );
 });
