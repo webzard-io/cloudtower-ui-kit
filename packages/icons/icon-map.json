@@ -12992,5 +12992,19 @@
     "svgFileName": "light-mode-16-ontint.svg",
     "hash": "4211dbca1d9f6b7adff6a5d1705760aa",
     "lastUpdated": "2026-12-13T11:24:30.279Z"
+  },
+  "20391:57": {
+    "componentSetName": "Icon / host",
+    "name": "Style=Outlined, Size=16, Fill=Red",
+    "svgFileName": "host-16-red-outlined.svg",
+    "hash": "bdf1f61607e343571d3f2ef4a2b59b75",
+    "lastUpdated": "2026-12-25T04:23:44.379Z"
+  },
+  "20391:2869": {
+    "componentSetName": "Icon / host",
+    "name": "Style=Outlined, Size=16, Fill=Tertiary",
+    "svgFileName": "host-16-tertiary-outlined.svg",
+    "hash": "724d9c1636d9de8d7db2108cfab9d037",
+    "lastUpdated": "2026-12-25T04:23:44.380Z"
   }
 }
