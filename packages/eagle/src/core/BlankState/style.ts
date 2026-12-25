@@ -38,7 +38,8 @@ export const BlankStateWrapper = css`
   }
   .title,
   .desc {
-    word-break: break-all;
+    word-break: normal;
+    overflow-wrap: break-word;
     text-align: center;
   }
   .desc {
