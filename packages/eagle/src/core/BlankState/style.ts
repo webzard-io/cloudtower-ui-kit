@@ -44,10 +44,15 @@ export const BlankStateWrapper = css`
   .desc {
     color: var(--text-neutral-tertiary);
   }
-  .action-button.middle {
+  /*
+   * Keep these modifiers component-specific: a bare middle class is also used
+   * by descendant selectors such as WizardBody's middle flex column and
+   * ImmersiveDialog's body, which would otherwise stretch the action button.
+   */
+  .action-button.action-button-middle {
     margin-top: 16px;
   }
-  .action-button.small {
+  .action-button.action-button-small {
     margin-top: 8px;
   }
 `;

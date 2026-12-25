@@ -80,7 +80,7 @@ const BlankState = ({
         <Button
           type="ordinary"
           size={buttonSize}
-          className={cx("action-button", buttonSize)}
+          className={cx("action-button", `action-button-${buttonSize}`)}
           data-testid={dataTestId ? `${dataTestId}-action` : undefined}
           onClick={action.onClick}
         >
