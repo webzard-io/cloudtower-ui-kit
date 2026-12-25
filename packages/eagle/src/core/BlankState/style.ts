@@ -8,31 +8,58 @@ export const BlankStateWrapper = css`
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  color: $gray-a30-10;
+  color: var(--text-neutral-secondary);
   &.large {
     max-width: 648px;
   }
   &.medium {
     max-width: 412px;
   }
+  &.small {
+    max-width: 592px;
+  }
+  &.area {
+    padding: 24px 32px;
+    border-radius: 8px;
+  }
   &.gray {
-    background-color: $fills-trans-primary-light;
+    background-color: var(--fill-neutral-trans-1);
   }
   &.white {
-    background-color: $fills-light-light-white;
+    background-color: var(--fill-neutral-lightwhite);
   }
   .title {
     margin-bottom: 4px;
+    color: var(--text-neutral-secondary);
+  }
+  &.small .title,
+  &.area .title {
+    margin-bottom: 2px;
   }
   .title,
   .desc {
-    word-break: break-all;
+    word-break: normal;
+    overflow-wrap: break-word;
     text-align: center;
   }
-  .action-button.middle {
+  .desc {
+    color: var(--text-neutral-tertiary);
+  }
+  /*
+   * Keep these modifiers component-specific: a bare middle class is also used
+   * by descendant selectors such as WizardBody's middle flex column and
+   * ImmersiveDialog's body, which would otherwise stretch the action button.
+   */
+  .action-button.action-button-middle {
     margin-top: 16px;
   }
-  .action-button.small {
+  .action-button.action-button-small {
     margin-top: 8px;
+  }
+`;
+
+export const BlankStateDarkBackground = css`
+  &.gray {
+    background-color: var(--fill-neutral-lightwhite);
   }
 `;

@@ -1,10 +1,13 @@
 import { cx } from "@linaria/core";
+import { useEagleTheme } from "@src/core/ConfigProvider";
 import { Typo } from "@src/core/Typo";
 import React from "react";
 
 import { Button } from "..";
-import { BlankStateWrapper } from "./style";
+import { BlankStateDarkBackground, BlankStateWrapper } from "./style";
 import { IBlankStateProps, SizeType } from "./type";
+
+const COMPACT_TITLE_CLASS = Typo.Heading.h2_regular_title;
 
 const SIZE_FONT_MAP: Record<
   SizeType,
@@ -22,11 +25,11 @@ const SIZE_FONT_MAP: Record<
     desc: Typo.Label.l3_regular,
   },
   small: {
-    title: Typo.Heading.h2_bold_title,
+    title: COMPACT_TITLE_CLASS,
     desc: Typo.Label.l4_regular,
   },
   area: {
-    title: Typo.Heading.h2_bold_title,
+    title: COMPACT_TITLE_CLASS,
     desc: Typo.Label.l4_regular,
   },
   xSmall: {
@@ -46,13 +49,23 @@ const BlankState = ({
   size = "medium",
   "data-testid": dataTestId,
 }: IBlankStateProps) => {
+  const theme = useEagleTheme();
   const fontStyle = SIZE_FONT_MAP[size];
   const buttonSize = size === "large" || size === "medium" ? "middle" : "small";
 
   return (
     <div
+      data-empty-state="true"
       data-testid={dataTestId}
-      className={cx(className, BlankStateWrapper, size, backgroundColor)}
+      className={cx(
+        className,
+        BlankStateWrapper,
+        size,
+        backgroundColor,
+        backgroundColor === "gray" &&
+          theme === "dark" &&
+          BlankStateDarkBackground,
+      )}
       style={{
         width: typeof width === "number" ? `${width}px` : width,
         height: typeof height === "number" ? `${height}px` : height,
@@ -67,7 +80,7 @@ const BlankState = ({
         <Button
           type="ordinary"
           size={buttonSize}
-          className={cx("action-button", buttonSize)}
+          className={cx("action-button", `action-button-${buttonSize}`)}
           data-testid={dataTestId ? `${dataTestId}-action` : undefined}
           onClick={action.onClick}
         >
