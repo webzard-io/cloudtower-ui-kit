@@ -91,3 +91,30 @@ it("uses regular title weight for small and area variants", () => {
     Typo.Display.d2_bold_title,
   );
 });
+
+it("does not expose generic size classes on the action button", () => {
+  // WizardBody and ImmersiveDialog have descendant `.middle` layout rules.
+  // A bare `middle` class on the action button would make it a 58% flex column.
+  const onClick = () => {};
+  const { rerender } = render(
+    <BlankState
+      size="medium"
+      title="No matching virtual machines"
+      action={{ label: "Clear filter", onClick }}
+    />,
+  );
+  const mediumAction = screen.getByRole("button", { name: "Clear filter" });
+  expect(mediumAction).toHaveClass("action-button-middle");
+  expect(mediumAction).not.toHaveClass("middle");
+
+  rerender(
+    <BlankState
+      size="small"
+      title="No matching virtual machines"
+      action={{ label: "Clear filter", onClick }}
+    />,
+  );
+  const smallAction = screen.getByRole("button", { name: "Clear filter" });
+  expect(smallAction).toHaveClass("action-button-small");
+  expect(smallAction).not.toHaveClass("small");
+});
