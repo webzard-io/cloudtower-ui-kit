@@ -7,6 +7,8 @@ import { Button } from "..";
 import { BlankStateDarkBackground, BlankStateWrapper } from "./style";
 import { IBlankStateProps, SizeType } from "./type";
 
+const COMPACT_TITLE_CLASS = Typo.Heading.h2_regular_title;
+
 const SIZE_FONT_MAP: Record<
   SizeType,
   {
@@ -23,11 +25,11 @@ const SIZE_FONT_MAP: Record<
     desc: Typo.Label.l3_regular,
   },
   small: {
-    title: Typo.Heading.h2_bold_title,
+    title: COMPACT_TITLE_CLASS,
     desc: Typo.Label.l4_regular,
   },
   area: {
-    title: Typo.Heading.h2_bold_title,
+    title: COMPACT_TITLE_CLASS,
     desc: Typo.Label.l4_regular,
   },
   xSmall: {
