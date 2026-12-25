@@ -73,6 +73,18 @@ it("uses the Style Guide v4 empty-state text tokens", () => {
   expect(styleSource).not.toContain("var(--text-neutral-quaternary)");
 });
 
+it("wraps empty-state copy at word boundaries", () => {
+  const styleSource = readFileSync(
+    resolve(__dirname, "../BlankState/style.ts"),
+    "utf8",
+  );
+
+  expect(styleSource).not.toMatch(/word-break:\s*break-all/);
+  expect(styleSource).toMatch(
+    /\.title,\s*\.desc\s*\{[\s\S]*?word-break:\s*normal;[\s\S]*?overflow-wrap:\s*break-word;/,
+  );
+});
+
 it("uses regular title weight for small and area variants", () => {
   const { rerender } = render(
     <BlankState size="small" title="Small empty state" />,
