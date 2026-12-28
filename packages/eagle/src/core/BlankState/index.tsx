@@ -32,9 +32,6 @@ const SIZE_FONT_MAP: Record<
     title: COMPACT_TITLE_CLASS,
     desc: Typo.Label.l4_regular,
   },
-  xSmall: {
-    title: Typo.Heading.h2_regular_title,
-  },
 };
 
 const BlankState = ({
@@ -73,7 +70,7 @@ const BlankState = ({
       }}
     >
       <div className={cx("title", fontStyle.title)}>{title}</div>
-      {size !== "xSmall" && description ? (
+      {description ? (
         <div className={cx("desc", fontStyle.desc)}>{description}</div>
       ) : null}
       {action ? (

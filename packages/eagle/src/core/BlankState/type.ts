@@ -1,6 +1,6 @@
 import { CSSProperties } from "react";
 
-export type SizeType = "large" | "medium" | "small" | "area" | "xSmall";
+export type SizeType = "large" | "medium" | "small" | "area";
 
 export interface IBlankStateProps {
   /**
