@@ -32,7 +32,8 @@ export const KubeConfigContentStyle = css`
   min-height: 0;
   flex: 1;
   padding: 16px;
-  background-color: var(--fill-neutral-opaque-8);
+  /* OnTint content needs a fixed deep surface in both themes. */
+  background-color: var(--fill-neutral-tooltip);
   color: var(--text-neutral-ontint);
   overflow: auto;
   max-width: 100%;
