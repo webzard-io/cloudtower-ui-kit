@@ -83,6 +83,20 @@ it("wraps empty-state copy at word boundaries", () => {
   expect(styleSource).toMatch(
     /\.title,\s*\.desc\s*\{[\s\S]*?word-break:\s*normal;[\s\S]*?overflow-wrap:\s*break-word;/,
   );
+  expect(styleSource).not.toContain("max-width: 592px");
+});
+
+it("renders description for the small size", () => {
+  render(
+    <BlankState
+      size="small"
+      title="No matching resources"
+      description="Try another filter."
+    />,
+  );
+
+  expect(screen.getByText("No matching resources")).toBeInTheDocument();
+  expect(screen.getByText("Try another filter.")).toBeInTheDocument();
 });
 
 it("uses regular title weight for small and area variants", () => {

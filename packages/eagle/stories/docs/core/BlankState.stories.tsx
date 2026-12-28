@@ -184,18 +184,17 @@ export const AreaBlankStateWithWhiteBackground: Story = {
 };
 
 /**
- * XSmall size 不含描述
+ * Small size without description (Menu / Popover)
  */
-export const XSmallBlankState: Story = {
-  name: "size: xSmall",
+export const SmallBlankStateWithoutDescription: Story = {
+  name: "size: small (title only)",
   render: (args) => {
     return (
       <div style={commonContainerStyle}>
         <BlankState
           {...args}
-          size="xSmall"
+          size="small"
           title="Title"
-          description="ReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReasonReason"
           action={{
             label: "Action",
             onClick: () => {

@@ -15,9 +15,6 @@ export const BlankStateWrapper = css`
   &.medium {
     max-width: 412px;
   }
-  &.small {
-    max-width: 592px;
-  }
   &.area {
     padding: 24px 32px;
     border-radius: 8px;
