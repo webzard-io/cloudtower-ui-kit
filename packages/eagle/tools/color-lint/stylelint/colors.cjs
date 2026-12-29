@@ -1,6 +1,10 @@
+const path = require('node:path');
+
 module.exports = {
   defaultSeverity: 'error',
+  plugins: [path.resolve(__dirname, './no-ontint-inverting-background.mjs')],
   rules: {
+    'cloudtower/no-ontint-inverting-background': true,
     'color-no-hex': true,
     'color-named': 'never',
     'declaration-property-value-disallowed-list': {
