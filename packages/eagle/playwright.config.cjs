@@ -2,7 +2,10 @@ const { defineConfig } = require("@playwright/test");
 
 module.exports = defineConfig({
   testDir: "./__test__/computed-style",
-  testMatch: "*.pw.cjs",
+  projects: [
+    { name: "storybook-ready", testMatch: "storybook.setup.cjs" },
+    { name: "styles", testMatch: "*.pw.cjs", dependencies: ["storybook-ready"] },
+  ],
   snapshotPathTemplate: "{testDir}/snapshots/{arg}{ext}",
   workers: 1,
   updateSnapshots: "none",
