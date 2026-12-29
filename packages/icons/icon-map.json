@@ -13006,5 +13006,89 @@
     "svgFileName": "host-16-tertiary-outlined.svg",
     "hash": "724d9c1636d9de8d7db2108cfab9d037",
     "lastUpdated": "2026-12-25T04:23:44.380Z"
+  },
+  "20393:58": {
+    "componentSetName": "Icon / cluster.folder",
+    "name": "Style=Solid, Size=16, Fill=Ontint",
+    "svgFileName": "cluster-folder-16-ontint-solid.svg",
+    "hash": "dc84ebef8f47150d56fa0bf7009b2a2c",
+    "lastUpdated": "2026-12-29T05:44:16.217Z"
+  },
+  "20393:60": {
+    "componentSetName": "Icon / cluster.folder",
+    "name": "Style=Outlined, Size=16, Fill=Ontint",
+    "svgFileName": "cluster-folder-16-ontint-outlined.svg",
+    "hash": "0dadb09a66d246afcec370716573c2e5",
+    "lastUpdated": "2026-12-29T05:44:16.217Z"
+  },
+  "20393:62": {
+    "componentSetName": "Icon / cluster.folder",
+    "name": "Style=Outlined, Size=16, Fill=Gradient - Blue",
+    "svgFileName": "cluster-folder-16-gradient-blue-outlined.svg",
+    "hash": "3cafe28b153549af5d903df1f3c760e7",
+    "lastUpdated": "2026-12-29T05:44:16.217Z"
+  },
+  "20393:64": {
+    "componentSetName": "Icon / cluster.folder",
+    "name": "Style=Outlined, Size=16, Fill=Gradient - Gray",
+    "svgFileName": "cluster-folder-16-gradient-gray-outlined.svg",
+    "hash": "083b124504f3ed196139dd0185ff16b5",
+    "lastUpdated": "2026-12-29T05:44:16.218Z"
+  },
+  "20393:66": {
+    "componentSetName": "Icon / cluster.folder",
+    "name": "Style=Outlined, Size=24, Fill=Gradient - Blue",
+    "svgFileName": "cluster-folder-24-gradient-blue-outlined.svg",
+    "hash": "e44c4eba65d814afd218d7d2583584bf",
+    "lastUpdated": "2026-12-29T05:44:16.218Z"
+  },
+  "20393:68": {
+    "componentSetName": "Icon / cluster.folder",
+    "name": "Style=Outlined, Size=24, Fill=Gradient - Gray",
+    "svgFileName": "cluster-folder-24-gradient-gray-outlined.svg",
+    "hash": "2453ed5fb203fa554e6d2e8f829d5f1e",
+    "lastUpdated": "2026-12-29T05:44:16.218Z"
+  },
+  "20401:58": {
+    "componentSetName": "Icon / available.zone",
+    "name": "Style=Outlined, Size=24, Fill=Gradient - Blue",
+    "svgFileName": "available-zone-24-gradient-blue-outlined.svg",
+    "hash": "75d93f2baa59372c273dbed4ce2c1f90",
+    "lastUpdated": "2026-12-29T05:44:16.218Z"
+  },
+  "20401:60": {
+    "componentSetName": "Icon / available.zone",
+    "name": "Style=Outlined, Size=16, Fill=Gradient - Blue",
+    "svgFileName": "available-zone-16-gradient-blue-outlined.svg",
+    "hash": "8612a110c1d30b425a0f6cbb3eaddba9",
+    "lastUpdated": "2026-12-29T05:44:16.218Z"
+  },
+  "20401:62": {
+    "componentSetName": "Icon / available.zone",
+    "name": "Style=Outlined, Size=16, Fill=Gradient - Gray",
+    "svgFileName": "available-zone-16-gradient-gray-outlined.svg",
+    "hash": "3965606c1d7cb962f74b9c14f032bdbe",
+    "lastUpdated": "2026-12-29T05:44:16.218Z"
+  },
+  "20401:64": {
+    "componentSetName": "Icon / available.zone",
+    "name": "Style=Outlined, Size=16, Fill=Ontint",
+    "svgFileName": "available-zone-16-ontint-outlined.svg",
+    "hash": "5c2a9b12b3519d7b496d59ee113d2618",
+    "lastUpdated": "2026-12-29T05:44:16.218Z"
+  },
+  "20401:66": {
+    "componentSetName": "Icon / available.zone",
+    "name": "Style=Solid, Size=16, Fill=Ontint",
+    "svgFileName": "available-zone-16-ontint-solid.svg",
+    "hash": "deb7bd567c5832ce14176ac31d33f6b5",
+    "lastUpdated": "2026-12-29T05:44:16.218Z"
+  },
+  "20400:2402": {
+    "componentSetName": "Icon / minus.circle",
+    "name": "Size=18, Fill=Gray - 40",
+    "svgFileName": "minus-circle-18-gray-40.svg",
+    "hash": "24296262a1c0a10c68b6c559b3973188",
+    "lastUpdated": "2026-12-29T05:44:16.221Z"
   }
 }
