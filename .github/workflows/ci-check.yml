@@ -1,6 +1,11 @@
 name: "CI Check"
 
 on:
+  push:
+    branches:
+      - main
+      - "v[0-9]*"
+      - "release/**"
   pull_request:
     branches:
       - "**"
@@ -35,8 +40,10 @@ jobs:
       - name: Build
         run: yarn build
       - name: Bundlewatch
+        if: github.event_name == 'pull_request'
         run: yarn bundlewatch
       - name: Test
+        if: github.event_name == 'pull_request'
         run: yarn test:ci
       - name: Cache test browser
         uses: actions/cache@v4
@@ -46,4 +53,15 @@ jobs:
       - name: Install test browser
         run: yarn workspace @cloudtower/eagle test:browser:install
       - name: Ant Design theme browser test
+        if: github.event_name == 'pull_request'
         run: yarn workspace @cloudtower/eagle test:antd-theme
+      - name: Eagle dark theme component regression
+        id: dark-theme
+        run: yarn workspace @cloudtower/eagle test:dark-theme
+      - name: Upload dark theme failures
+        if: failure() && steps.dark-theme.outcome == 'failure'
+        uses: actions/upload-artifact@v4
+        with:
+          name: eagle-dark-theme-failures
+          path: packages/eagle/test-results
+          if-no-files-found: ignore

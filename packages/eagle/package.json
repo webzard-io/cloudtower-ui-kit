@@ -38,6 +38,7 @@
     "test:colors": "node __test__/color-lint/color-lint.test.cjs && ast-grep test --skip-snapshot-tests",
     "posttest:ci": "yarn test:colors && yarn lint:colors && yarn lint:colors:ts",
     "postbuild": "node -e \"for (const file of ['dist/variables.scss', 'dist/linaria.merged.scss']) require('fs').rmSync(file, { force: true })\"",
+    "test:dark-theme": "playwright test --config playwright.config.cjs dark-surfaces.pw.cjs theme-icons.pw.cjs",
     "test:styles": "playwright test --config playwright.config.cjs",
     "test:styles:update": "yarn test:styles --update-snapshots"
   },

@@ -9,6 +9,7 @@ module.exports = defineConfig({
   timeout: 90000,
   expect: { timeout: 30000 },
   use: {
+    screenshot: "only-on-failure",
     browserName: "chromium",
     viewport: { width: 1280, height: 1000 },
     locale: "zh-CN",
