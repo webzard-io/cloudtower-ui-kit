@@ -8,7 +8,7 @@ export const Container: React.FC = (props) => {
       className={css`
         border-radius: 12px;
         border: 1px solid #ccd4e3;
-        background: #fff;
+        background: var(--pagebackground-primary);
         margin-top: 16px;
         margin-bottom: 32px;
         padding: 40px 100px;

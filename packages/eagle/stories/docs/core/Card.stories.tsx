@@ -9,9 +9,14 @@ const meta = {
 
 export default meta;
 
+const containerStyle = {
+  padding: "20px",
+  backgroundColor: "var(--pagebackground-grouped)",
+};
+
 export const DefaultCard = (args: CardProps) => {
   return (
-    <div style={{ padding: "20px", backgroundColor: "#EDF0F7" }}>
+    <div style={containerStyle}>
       <Card {...args}>Hello World</Card>
     </div>
   );
@@ -19,7 +24,7 @@ export const DefaultCard = (args: CardProps) => {
 
 export const WithTitle = (args: CardProps) => {
   return (
-    <div style={{ padding: "20px", backgroundColor: "#EDF0F7" }}>
+    <div style={containerStyle}>
       <Card title={"hello"} {...args}>
         Hello World
       </Card>
@@ -29,7 +34,7 @@ export const WithTitle = (args: CardProps) => {
 
 export const Collapsible = (args: CardProps) => {
   return (
-    <div style={{ padding: "20px", backgroundColor: "#EDF0F7" }}>
+    <div style={containerStyle}>
       <Card title={"hello"} collapsible={true} {...args}>
         Hello World
       </Card>
@@ -39,7 +44,7 @@ export const Collapsible = (args: CardProps) => {
 
 export const NoShadow = (args: CardProps) => {
   return (
-    <div style={{ padding: "20px", backgroundColor: "#EDF0F7" }}>
+    <div style={containerStyle}>
       <Card shadow={false} {...args}>
         Hello World
       </Card>
@@ -49,7 +54,7 @@ export const NoShadow = (args: CardProps) => {
 
 export const Hoverable = (args: CardProps) => {
   return (
-    <div style={{ padding: "20px", backgroundColor: "#EDF0F7" }}>
+    <div style={containerStyle}>
       <Card
         hoverable={true}
         {...args}

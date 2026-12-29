@@ -1,0 +1,94 @@
+{
+  "core-antd5anchor--basic": {
+    "story a contrast #105fbf on #182230 < 4.5": 1
+  },
+  "core-autocomplete-自动完成--basic": {
+    "story span contrast #505864 on #182230 < 4.5": 1
+  },
+  "core-banner-通知横幅--error": {
+    "story span contrast #ffffff on #cc5555 < 4.5": 1
+  },
+  "core-calendar--basic": {
+    "story span contrast #0f6cdd on #182230 < 4.5": 1,
+    "story div contrast #4b607c on #182230 < 4.5": 11
+  },
+  "core-cascader-级联组件--size": {
+    "story span contrast #4b607c on #182230 < 4.5": 1
+  },
+  "core-input--input-story": {
+    "story input contrast #4b607c on #182230 < 4.5": 72,
+    "story input contrast #4b607c on #293545 < 4.5": 9,
+    "story textarea contrast #4b607c on #182230 < 4.5": 3
+  },
+  "core-legacyselect--basic": {
+    "story span contrast #717883 on #182230 < 4.5": 36,
+    "story span contrast #37465b on #293545 < 4.5": 4,
+    "portal div contrast #888e98 on #1e2837 < 4.5": 4
+  },
+  "core-localupload-本地文件上传--single-file-validating": {
+    "story span contrast #4b607c on #1e2837 < 4.5": 1
+  },
+  "core-logview-日志查看器--basic": {
+    "story input contrast #4b607c on #27364b < 4.5": 1
+  },
+  "core-metric--primary": {
+    "story span contrast #4b607c on #182230 < 4.5": 2
+  },
+  "core-select-选择器--multiple": {
+    "story span contrast #4b607c on #182230 < 4.5": 1
+  },
+  "core-sider-侧边栏--default": {
+    "story span contrast #4b607c on #101722 < 4.5": 1
+  },
+  "core-statuscapsule-状态胶囊--basic": {
+    "story span contrast #93a4ba on #1e3c62 < 4.5": 1,
+    "story span contrast #93a4ba on #4d4630 < 4.5": 1,
+    "story span contrast #93a4ba on #1d4c45 < 4.5": 1,
+    "story span contrast #93a4ba on #323e4e < 4.5": 2
+  },
+  "core-timezoneselect--time-zone-select-story": {
+    "story span contrast #717883 on #182230 < 4.5": 4,
+    "story button contrast #f7faff on #efefef < 4.5": 2,
+    "story span contrast #37465b on #293545 < 4.5": 1
+  },
+  "core-token--basic": {
+    "story span contrast #ffffff on #6f819a < 4.5": 12
+  },
+  "core-tooltip-悬浮提示--tooltip-with-button": {
+    "story button white #efefef": 1,
+    "story button contrast #f7faff on #efefef < 4.5": 1
+  },
+  "corex-croncalendar--basic": {
+    "story div contrast #626d7e on #242d3e < 4.5": 11
+  },
+  "corex-cronplan--basic": {
+    "story span contrast #1473e6 on #182230 < 4.5": 1
+  },
+  "corex-daterangepicker--demo": {
+    "story span contrast #4b607c on #182230 < 4.5": 1,
+    "portal input contrast #f7faff on #ffffff < 4.5": 6
+  },
+  "corex-deprecateddonutchart--demo": {
+    "story tspan contrast #808080 on #182230 < 4.5": 16
+  },
+  "regression-computedstylecomponents--antd": {
+    "AntdOption span contrast #717883 on #182230 < 4.5": 1,
+    "AntdSelectOptGroup span contrast #717883 on #182230 < 4.5": 1,
+    "Menu li contrast #0f6cdd on #14253f < 4.5": 1,
+    "Tabs div contrast #0f6cdd on #182230 < 4.5": 1,
+    "TabsTabPane div contrast #0f6cdd on #182230 < 4.5": 1
+  },
+  "regression-computedstylecomponents--compound": {
+    "AntdTreeSelect.TreeNode span contrast #717883 on #182230 < 4.5": 1,
+    "Menu div contrast #0f6cdd on #182230 < 4.5": 1,
+    "Menu li contrast #0f6cdd on #14253f < 4.5": 1
+  },
+  "regression-computedstylecomponents--parts": {
+    "AbsoluteDate input contrast #f7faff on #ffffff < 4.5": 6,
+    "InputTime input contrast #f7faff on #ffffff < 4.5": 3,
+    "RelativeTime input contrast #4b607c on #182230 < 4.5": 1
+  },
+  "regression-computedstylecomponents--styled": {
+    "TertiaryText div contrast #4b607c on #182230 < 4.5": 1
+  }
+}

@@ -50,10 +50,10 @@ jobs:
       - name: Eagle dark theme component regression
         id: dark-theme
         run: yarn workspace @cloudtower/eagle test:dark-theme
-      - name: Upload dark theme failures
-        if: failure() && steps.dark-theme.outcome == 'failure'
+      - name: Upload dark theme reports and failure screenshots
+        if: ${{ !cancelled() && steps.dark-theme.outcome != 'skipped' }}
         uses: actions/upload-artifact@v4
         with:
-          name: eagle-dark-theme-failures
+          name: eagle-dark-theme-results
           path: packages/eagle/test-results
           if-no-files-found: ignore
