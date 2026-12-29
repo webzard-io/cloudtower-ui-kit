@@ -53,6 +53,49 @@ async function run() {
   assert.ok(exception.errored, "The next declaration must still fail lint");
   const broken = await lint('const S = css`color: "unterminated`;', "tsx");
   assert.ok(broken.errored, "Syntax errors must remain errors");
+
+  // cloudtower/no-ontint-inverting-background checks (TOWER-26819 / TOWER-26820)
+  for (const bg of [
+    "background-color: var(--fill-neutral-opaque-8);",
+    "background: var(--text-neutral-primary);",
+    "background: var(--fill-neutral-trans-8);",
+  ]) {
+    const badOntint = await lint(
+      `const S = css\`\n  ${bg}\n  color: var(--text-neutral-ontint);\n\`;`,
+      "tsx",
+    );
+    assert.ok(
+      badOntint.results[0].warnings.some(
+        (item) => item.rule === "cloudtower/no-ontint-inverting-background",
+      ),
+      `Expected ontint-inverting-background error for: ${bg}`,
+    );
+    assert.ok(badOntint.errored);
+  }
+
+  const badNested = await lint(
+    "const S = css`\n  .slot {\n    background: linear-gradient(90deg, var(--fill-neutral-opaque-7) 0%, var(--fill-neutral-opaque-8) 100%);\n    .label {\n      color: var(--text-neutral-ontint);\n    }\n  }\n`;",
+    "tsx",
+  );
+  assert.ok(
+    badNested.results[0].warnings.some(
+      (item) => item.rule === "cloudtower/no-ontint-inverting-background",
+    ),
+    "Expected nested ancestor ontint error",
+  );
+
+  const validFixedDark = await lint(
+    "const S = css`\n  .logs {\n    background-color: var(--fill-neutral-tooltip);\n    color: var(--text-neutral-ontint);\n  }\n  .slot {\n    background: var(--fill-neutral-tooltip);\n    background: linear-gradient(90deg, color-mix(in srgb, var(--text-neutral-ontint) 18%, var(--fill-neutral-tooltip)) 0%, var(--fill-neutral-tooltip) 100%);\n    .label {\n      color: var(--text-neutral-ontint);\n    }\n  }\n  .card {\n    background: var(--fill-neutral-white);\n    &.active {\n      background: var(--gradient-blue-2);\n      .name { color: var(--text-neutral-ontint); }\n    }\n  }\n`;",
+    "tsx",
+  );
+  assert.equal(validFixedDark.results[0].warnings.length, 0);
+
+  const suppressedOntint = await lint(
+    "const S = css`\n  /* stylelint-disable-next-line cloudtower/no-ontint-inverting-background -- Intentional test exception. */\n  background-color: var(--fill-neutral-opaque-8);\n  color: var(--text-neutral-ontint);\n`;",
+    "tsx",
+  );
+  assert.equal(suppressedOntint.results[0].warnings.length, 0);
+
   console.log(`Color lint checks passed (${version.trim()})`);
 }
 run().catch((error) => {
