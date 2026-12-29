@@ -6,9 +6,13 @@ function channels(cssColor) {
 
 function contrastRatio(fill, background) {
   const [r, g, b, alpha = 1] = channels(fill);
-  const backdrop = Array.isArray(background)
-    ? background
-    : channels(background);
+  const color = Array.isArray(background) ? background : channels(background);
+  if (color.length !== 3 && !(color.length === 4 && color[3] === 1)) {
+    throw new Error(
+      "Composite the background over an opaque surface before measuring contrast",
+    );
+  }
+  const backdrop = color.slice(0, 3);
   const composite = [r, g, b].map(
     (value, i) => value * alpha + backdrop[i] * (1 - alpha),
   );

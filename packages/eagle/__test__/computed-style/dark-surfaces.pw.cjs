@@ -67,50 +67,53 @@ for (const name of [...Object.keys(fixed), ...Object.keys(adaptive)]) {
   const [id, scenario] = Object.entries(scenarios).find(
     ([, item]) => item.name === name,
   );
-  test(`${name} • ${id}`, async ({ page }) => {
-    let lightLuma;
+  async function openStory(page, theme) {
+    await page.goto(
+      `/iframe.html?id=${id}&viewMode=story&globals=locale:zh-CN;theme:${theme}`,
+    );
+    await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
+    if (name === "BlankState") {
+      // The transparent story needs a themed host instead of Storybook's white canvas.
+      await page.addStyleTag({
+        content:
+          "#storybook-root { background-color: var(--pagebackground-primary); }",
+      });
+    }
+    await scenario.prepare?.(page);
+    return page.locator(scenario.targets[name]).first();
+  }
+
+  if (fixed[name]) {
     for (const theme of ["light", "dark"]) {
-      await test.step(theme, async () => {
-        await page.goto(
-          `/iframe.html?id=${id}&viewMode=story&globals=locale:zh-CN;theme:${theme}`,
-        );
-        await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
-        if (name === "BlankState") {
-          // The transparent story needs a themed host instead of Storybook's white canvas.
-          await page.addStyleTag({
-            content:
-              "#storybook-root { background-color: var(--pagebackground-primary); }",
-          });
-        }
-        await scenario.prepare?.(page);
-        const root = page.locator(scenario.targets[name]).first();
-        const surface = fixed[name] ? fixed[name](root) : root;
+      test(`${name} • ${theme} • ${id}`, async ({ page }) => {
+        const surface = fixed[name](await openStory(page, theme));
+        await expect(surface).toHaveText(/\S/);
         const metrics = await measure(surface);
         const info = `${name} ${theme} ${JSON.stringify(metrics)}`;
-        if (fixed[name]) {
-          await expect(surface).toHaveText(/\S/);
-          expect.soft(metrics.luma, info).toBeLessThanOrEqual(90);
-          expect.soft(metrics.ratio, info).toBeGreaterThanOrEqual(4.5);
-        } else if (theme === "light") {
-          lightLuma = metrics.luma;
-        } else {
-          expect.soft(metrics.luma, info).toBeLessThanOrEqual(65);
-          expect
-            .soft(lightLuma - metrics.luma, info)
-            .toBeGreaterThanOrEqual(120);
-          for (const selector of adaptive[name]) {
-            const text = root.locator(selector).first();
-            await expect(text).toHaveText(/\S/);
-            const sample = await measure(text);
-            const detail = `${name} ${theme} ${selector} ${JSON.stringify(sample)}`;
-            // The destructive action has its own colored fill.
-            if (!selector.startsWith("button")) {
-              expect.soft(sample.luma, detail).toBeLessThanOrEqual(65);
-            }
-            expect.soft(sample.ratio, detail).toBeGreaterThanOrEqual(4.5);
-          }
-        }
+        expect.soft(metrics.luma, info).toBeLessThanOrEqual(90);
+        expect.soft(metrics.ratio, info).toBeGreaterThanOrEqual(4.5);
       });
+    }
+    continue;
+  }
+
+  test(`${name} • ${id}`, async ({ page }) => {
+    const { luma: lightLuma } = await measure(await openStory(page, "light"));
+    const root = await openStory(page, "dark");
+    const metrics = await measure(root);
+    const info = `${name} dark ${JSON.stringify(metrics)}`;
+    expect.soft(metrics.luma, info).toBeLessThanOrEqual(65);
+    expect.soft(lightLuma - metrics.luma, info).toBeGreaterThanOrEqual(120);
+    for (const selector of adaptive[name]) {
+      const text = root.locator(selector).first();
+      await expect(text).toHaveText(/\S/);
+      const sample = await measure(text);
+      const detail = `${name} dark ${selector} ${JSON.stringify(sample)}`;
+      // The destructive action has its own colored fill.
+      if (!selector.startsWith("button")) {
+        expect.soft(sample.luma, detail).toBeLessThanOrEqual(65);
+      }
+      expect.soft(sample.ratio, detail).toBeGreaterThanOrEqual(4.5);
     }
   });
 }
