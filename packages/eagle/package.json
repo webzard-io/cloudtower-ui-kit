@@ -39,6 +39,7 @@
     "posttest:ci": "yarn test:colors && yarn lint:colors && yarn lint:colors:ts",
     "postbuild": "node -e \"for (const file of ['dist/variables.scss', 'dist/linaria.merged.scss']) require('fs').rmSync(file, { force: true })\"",
     "test:dark-theme": "playwright test --config playwright.config.cjs --workers=2 dark-surfaces.pw.cjs theme-icons.pw.cjs dark-audit.pw.cjs",
+    "report:dark-theme": "node __test__/computed-style/dark-audit-summary.cjs",
     "test:styles": "playwright test --config playwright.config.cjs",
     "test:styles:update": "yarn test:styles --update-snapshots"
   },

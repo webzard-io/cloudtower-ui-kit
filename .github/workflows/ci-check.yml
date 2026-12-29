@@ -50,6 +50,9 @@ jobs:
       - name: Eagle dark theme component regression
         id: dark-theme
         run: yarn workspace @cloudtower/eagle test:dark-theme
+      - name: Summarize dark theme coverage
+        if: ${{ !cancelled() && steps.dark-theme.outcome != 'skipped' }}
+        run: yarn workspace @cloudtower/eagle report:dark-theme
       - name: Upload dark theme reports and failure screenshots
         if: ${{ !cancelled() && steps.dark-theme.outcome != 'skipped' }}
         uses: actions/upload-artifact@v4
