@@ -36,3 +36,12 @@ yarn workspace @cloudtower/eagle test:styles
 源码搜索未发现 Eagle 直接调用 Canvas getContext 的业务组件。xterm 自身的渲染实现和内部画布由依赖管理，外层 DOM 样式快照无法证明终端文字、搜索装饰和 overview ruler 的绘制色一致。此处先记录影响入口，未新增渲染器配置测试。
 
 TableForm 和 Timeline 改用直接导入，解除 Storybook 循环依赖；快照仍使用颜色迁移前的组件样式。
+
+## 暗色回归
+
+在仓库根目录执行 `yarn workspace @cloudtower/eagle test:dark-theme`。除了固定深底、弹窗和图标专项，Playwright 还会遍历 `component-scenarios.cjs`，使用各个 Story 登记的视口和交互打开浮层，检查目标可见性及预期为空的节点。
+
+- 扫描 Story 和挂在 body 上的 Portal。对 DOM 文字、输入值、占位符和 SVG 文字，逐层合成背景色和透明度。对于挂在 body 下的弹窗、抽屉、下拉菜单和提示框，还会检查从浮层内容到页面之间是否缺少背景。普通文字对比度下限为 4.5:1，24px 及以上或 18.667px 及以上的粗体为 3:1。
+- 检查至少 40 × 20 CSS 像素、面积至少 2000 平方像素的背景。合成后亮度达到 230（0–255），且 RGB 最大与最小通道差不超过 30 时，标记为疑似白块。
+- CI 产物 `eagle-dark-theme-results` 包含各 Story 的 `dark-audit.json` 和失败截图。`issues` 保留所有命中，`added` 列出本次新增。图片或渐变挡住底色时，相关采样记入 `unresolved`。扫描不读取 Canvas 像素，也不判断兄弟节点之间的遮挡。
+- `dark-audit-baseline.json` 记录已有命中，按 Story、样例或浮层、元素类型、颜色及次数比对。新增配色或超出已有次数会导致测试失败。基线不代表设计认可。修复存量问题时应同步删除对应条目或减少次数，避免后续回归被旧记录抵消。原有专项断言不使用这份基线。

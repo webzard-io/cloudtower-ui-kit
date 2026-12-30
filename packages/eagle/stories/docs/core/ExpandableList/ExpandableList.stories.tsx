@@ -10,7 +10,9 @@ const values = [1, 2, 3, 4];
 
 export const Template: StoryFn<typeof ExpandableContainer> = (args) => {
   return (
-    <div style={{ padding: "20px", background: "#EDF0F7" }}>
+    <div
+      style={{ padding: "20px", background: "var(--pagebackground-grouped)" }}
+    >
       <ExpandableContainer {...args}>
         {values.map((v, index) => {
           return (

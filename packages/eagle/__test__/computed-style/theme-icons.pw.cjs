@@ -4,20 +4,7 @@ const light = "rgba(44, 56, 82, 0.6)";
 const dark = "rgb(168, 184, 205)";
 const story = "/iframe.html?id=core-themeicons-主题图标--";
 
-const channels = (cssColor) => cssColor.match(/[\d.]+/g).map(Number);
-
-function contrastRatio(fill, background) {
-  const [r, g, b, alpha = 1] = channels(fill);
-  const backdrop = channels(background);
-  const composite = [r, g, b].map((value, i) => value * alpha + backdrop[i] * (1 - alpha));
-  const luminance = (rgb) => rgb.reduce((sum, channel, index) => {
-    const value = channel / 255;
-    const linear = value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
-    return sum + linear * [0.2126, 0.7152, 0.0722][index];
-  }, 0);
-  const levels = [luminance(composite), luminance(backdrop)];
-  return (Math.max(...levels) + 0.05) / (Math.min(...levels) + 0.05);
-}
+const { contrastRatio } = require("./contrast.cjs");
 
 test("inherited icon paints match their original fallback in light mode", async ({ page }) => {
   await page.goto(story + "palette&viewMode=story");
