@@ -46,7 +46,7 @@ const ContentWrapper = styled.div`
 `;
 
 const NullText = styled.div`
-  color: $text-light-tertiary;
+  color: var(--text-neutral-quaternary);
 `;
 
 export const InfoRowList = React.forwardRef<HTMLDivElement, InfoListProps>(

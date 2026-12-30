@@ -229,3 +229,15 @@ export const CTError: Story = {
     );
   },
 };
+
+export const Message: Story = {
+  name: "消息内容为空",
+  args: {
+    message: {
+      batch: batchHelper,
+    },
+  },
+  render: (args) => {
+    return <MessageButton {...args} infoContent="" />;
+  },
+};

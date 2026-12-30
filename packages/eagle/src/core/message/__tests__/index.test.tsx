@@ -1,9 +1,10 @@
 /* eslint-disable testing-library/no-node-access */
 import { SmileOutlined } from "@ant-design/icons";
-import { render } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import React from "react";
 import { vi } from "vitest";
 
+import { createBatchMessageMethods } from "../../message-group";
 import message from "../message";
 
 describe("message", () => {
@@ -172,5 +173,29 @@ describe("message", () => {
 
   it("should not throw error when pass null", () => {
     message.error(null);
+  });
+
+  it.each([null, undefined, "", 0, false])(
+    "accepts %j as the content of a message config",
+    (content) => {
+      message.error({ content, duration: 0, className: "falsy-content" });
+
+      const notices = document.querySelectorAll(".ant-message-notice");
+      const notice = notices[notices.length - 1];
+      expect(notice).toHaveClass("falsy-content");
+      expect(notice?.textContent).toBe(content === 0 ? "0" : "");
+    },
+  );
+
+  it("renders another error after a null message with batching enabled", () => {
+    const batchMessage = createBatchMessageMethods(message, {
+      getBatchKey: () => undefined,
+      getBatchContent: () => null,
+    });
+
+    batchMessage.error(null);
+    batchMessage.error("Deployment blocked");
+
+    expect(screen.getByText("Deployment blocked")).toBeInTheDocument();
   });
 });

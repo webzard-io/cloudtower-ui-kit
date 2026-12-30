@@ -8,8 +8,8 @@ const RoundedOrderStyle = css`
     height: 24px;
     width: 24px;
     border-radius: 20px;
-    color: $text-light-general;
-    background: $fill-light-element-container-outstanding;
+    color: var(--text-colorful-outstanding);
+    background: var(--fill-outstanding-light);
     display: flex;
     align-items: center;
     justify-content: center;

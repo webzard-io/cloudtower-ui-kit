@@ -12,7 +12,12 @@ const Empty = ({
   "data-testid": dataTestId,
 }: IEmptyProps) => {
   return (
-    <span data-testid={dataTestId} className={className} style={style}>
+    <span
+      data-empty-state="true"
+      data-testid={dataTestId}
+      className={className}
+      style={style}
+    >
       -
     </span>
   );

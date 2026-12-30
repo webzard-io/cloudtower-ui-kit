@@ -5,8 +5,8 @@ const InputTagItem = styled.span`
   line-height: 18px;
   padding: 0 4px;
   border-radius: 4px;
-  background: rgba(235, 239, 245, 0.6);
-  border: 1px solid rgba(223, 228, 235, 0.6);
+  background: var(--fill-neutral-trans-1);
+  border: 1px solid var(--stroke-neutral-trans-1);
   display: flex;
   align-items: center;
   white-space: nowrap;

@@ -29,6 +29,7 @@ export const AntdInputNumberStyled = styled(AntdInputNumber)<{
     flex: none;
     align-items: center;
     margin-left: 4px;
+    color: var(--text-neutral-secondary);
   }
 
   .ant-input-number-input-wrap::before {
@@ -38,6 +39,7 @@ export const AntdInputNumberStyled = styled(AntdInputNumber)<{
     align-items: center;
     margin-right: 4px;
     cursor: auto;
+    color: var(--text-neutral-tertiary);
   }
 
   .ant-input-number-input {

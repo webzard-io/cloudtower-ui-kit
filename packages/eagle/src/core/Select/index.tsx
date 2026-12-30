@@ -23,7 +23,9 @@ import {
 import { SelectComponentType } from "./select.type";
 
 const Select: SelectComponentType<any, HTMLElement> = (props) => {
-  const { size = "middle", isLoadingValue } = props;
+  // isLoadingValue 只在这里使用，不能透传给 LegacySelect，否则会落到 DOM 上产生 React 告警
+  const { isLoadingValue, ...restProps } = props;
+  const { size = "middle" } = restProps;
   const { t } = useParrotTranslation();
   const typo = {
     large: Typo.Label.l2_regular,
@@ -33,7 +35,7 @@ const Select: SelectComponentType<any, HTMLElement> = (props) => {
 
   return (
     <LegacySelect
-      {...props}
+      {...restProps}
       className={cs(
         SelectStyle,
         SelectIconStyle,

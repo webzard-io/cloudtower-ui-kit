@@ -10,6 +10,20 @@ const Segment = css`
   .${Antd5PrefixCls}-segmented-item:not(:last-child) {
     margin-right: 2px;
   }
+
+  /* Icon options are rendered as an inline SVG next to the text baseline;
+     center both the label and its icon vertically inside the segment pill. */
+  .${Antd5PrefixCls}-segmented-item-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .${Antd5PrefixCls}-segmented-item-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
 `;
 
 const SmallSegment = css`
@@ -39,13 +53,13 @@ const MediumSegment = css`
 `;
 
 const ColorSegment = css`
-  background-color: $fill-neutral-trans-2;
+  background-color: var(--fill-neutral-trans-2);
   &.${Antd5PrefixCls}-segmented
     .${Antd5PrefixCls}-segmented-item:hover:not(.${Antd5PrefixCls}-segmented-item-selected):not(
       .${Antd5PrefixCls}-segmented-item-disabled
     ) {
-    background-color: $fill-neutral-light-white;
-    color: $text-neutral-secondary-light;
+    background-color: var(--fill-neutral-lightwhite);
+    color: var(--text-neutral-secondary);
   }
   // on animate remove hover bg color
   &.${Antd5PrefixCls}-segmented
@@ -64,6 +78,66 @@ const ColorSegment = css`
   }
 `;
 
+// Style Guide 2026-12-17 dark remap: fill-neutral-white and
+// pagebackground-primary are the same value in dark, so the selected pill
+// needs an explicit lighter surface instead of relying on the light token.
+// Keep the :root prefix: tower's unifiedPrefixer only recognises :root-led
+// theme selectors and would turn :where(:root...) into a non-matching
+// `.global-scope :where(...)` selector.
+const DarkColorSegment = css`
+  :root[data-theme="dark"] & {
+    background-color: var(--fill-neutral-opaque-2);
+    box-shadow: inset 0 0 0 1px var(--stroke-neutral-trans-2);
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    .${Antd5PrefixCls}-segmented-item:not(.${Antd5PrefixCls}-segmented-item-disabled) {
+    color: var(--text-neutral-tertiary);
+    opacity: 1;
+  }
+
+  // Page-level overrides may pin the label colour/opacity for the light design;
+  // let the segment state drive both in dark mode.
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    :where(
+      .${Antd5PrefixCls}-segmented-item:not(.${Antd5PrefixCls}-segmented-item-disabled)
+    )
+    .${Antd5PrefixCls}-segmented-item-label {
+    color: inherit;
+    opacity: 1;
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    .${Antd5PrefixCls}-segmented-item.${Antd5PrefixCls}-segmented-item-selected:not(
+      .${Antd5PrefixCls}-segmented-item-disabled
+    ) {
+    background-color: var(--fill-neutral-opaque-5);
+    box-shadow: 0 1px 2px var(--dim-undermenu);
+    color: var(--text-neutral-primary);
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented .${Antd5PrefixCls}-segmented-thumb {
+    background-color: var(--fill-neutral-opaque-5);
+    box-shadow: 0 1px 2px var(--dim-undermenu);
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    .${Antd5PrefixCls}-segmented-item:hover:not(.${Antd5PrefixCls}-segmented-item-selected):not(
+      .${Antd5PrefixCls}-segmented-item-disabled
+    ) {
+    background-color: var(--fill-neutral-opaque-3);
+    color: var(--text-neutral-secondary);
+  }
+
+  :root[data-theme="dark"] &.${Antd5PrefixCls}-segmented
+    .${Antd5PrefixCls}-segmented-thumb
+    ~ .${Antd5PrefixCls}-segmented-item:hover:not(.${Antd5PrefixCls}-segmented-item-selected):not(
+      .${Antd5PrefixCls}-segmented-item-disabled
+    ) {
+    background-color: transparent;
+  }
+`;
+
 const SegmentControl = (props: ISegmentedControlProps) => {
   const { size = "middle", className } = props;
 
@@ -77,6 +151,7 @@ const SegmentControl = (props: ISegmentedControlProps) => {
         },
         Segment,
         ColorSegment,
+        DarkColorSegment,
       )}
       size={size}
       prefixCls={`${Antd5PrefixCls}-segmented`}

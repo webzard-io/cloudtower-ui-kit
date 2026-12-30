@@ -11,6 +11,20 @@ import { isElement } from "react-is";
 import { SelectStyle } from "./select.style";
 import { LegacySelectComponentType } from "./select.type";
 
+// placeholder 可能是包裹文字的元素（如 Select），取其中的文字作为 data-testid
+const getNodeText = (node: React.ReactNode): string => {
+  if (typeof node === "string" || typeof node === "number") {
+    return String(node);
+  }
+  if (Array.isArray(node)) {
+    return node.map(getNodeText).join("");
+  }
+  if (isElement(node)) {
+    return getNodeText(node.props.children);
+  }
+  return "";
+};
+
 const LegacySelect: LegacySelectComponentType<any, HTMLElement> = ({
   input,
   multiple,
@@ -50,6 +64,7 @@ const LegacySelect: LegacySelectComponentType<any, HTMLElement> = ({
   }, [danger, meta]);
 
   const selectRef = useRef(null);
+  const placeholderText = getNodeText(placeholder);
   // recommended by antd https://github.com/ant-design/ant-design/issues/26269#issuecomment-675818652
   useEffect(() => {
     if (!selectRef.current) {
@@ -64,20 +79,20 @@ const LegacySelect: LegacySelectComponentType<any, HTMLElement> = ({
         "ant-select-selection-item",
       )[0];
       inputDom &&
-        (placeholder || item) &&
+        (placeholderText || item) &&
         inputDom.setAttribute(
           "data-testid",
-          String(placeholder || item.textContent),
+          String(placeholderText || item.textContent),
         );
       // legacy
       inputDom &&
-        (placeholder || item) &&
+        (placeholderText || item) &&
         inputDom.setAttribute(
           "data-test",
-          String(placeholder || item.textContent),
+          String(placeholderText || item.textContent),
         );
     }
-  }, [selectRef, placeholder]);
+  }, [selectRef, placeholderText]);
 
   useEffect(() => {
     if (!selectRef.current) return;

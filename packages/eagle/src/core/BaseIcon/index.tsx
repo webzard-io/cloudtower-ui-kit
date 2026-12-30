@@ -1,7 +1,8 @@
 import * as SVG from "@cloudtower/icons-react";
 import _ from "lodash";
 import React from "react";
-import { SVGUniqueID } from "react-svg-unique-id";
+
+import { SvgUniqueId } from "./SvgUniqueId";
 
 export type SrcType = string | (typeof SVG)[keyof typeof SVG];
 export interface IBaseIconProps extends React.HTMLAttributes<HTMLSpanElement> {
@@ -43,7 +44,7 @@ const BaseIcon = React.forwardRef<HTMLSpanElement, IBaseIconProps>(
           {typeof Src === "string" ? (
             <img alt={alt} src={Src} width={width} height={height} />
           ) : (
-            <SVGUniqueID>{Src({ width, height })}</SVGUniqueID>
+            <SvgUniqueId>{Src({ width, height })}</SvgUniqueId>
           )}
         </span>
         {children && <span className="icon-children">{children}</span>}
@@ -52,13 +53,13 @@ const BaseIcon = React.forwardRef<HTMLSpanElement, IBaseIconProps>(
             {typeof SuffixSrc === "string" ? (
               <img alt={alt} src={SuffixSrc} width={width} height={height} />
             ) : (
-              <SVGUniqueID>{SuffixSrc({ width, height })}</SVGUniqueID>
+              <SvgUniqueId>{SuffixSrc({ width, height })}</SvgUniqueId>
             )}
           </span>
         )}
       </span>
     );
-  }
+  },
 );
 
 export default BaseIcon;
