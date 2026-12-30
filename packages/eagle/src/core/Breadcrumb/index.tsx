@@ -6,11 +6,11 @@ import React from "react";
 import { IBreadcrumbProps } from "./breadcrumb.type";
 
 export const BreadWrapper = styled.div`
-  color: var(--gray-gray-a60-7);
+  color: var(--text-neutral-tertiary);
   margin-bottom: 4px;
 
   .breadcrumb-link {
-    color: var(--gray-gray-a60-7);
+    color: var(--text-neutral-tertiary);
     cursor: pointer;
     transition: color 160ms ease;
 
