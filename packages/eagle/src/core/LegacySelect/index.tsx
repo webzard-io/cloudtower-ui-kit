@@ -2,6 +2,7 @@ import Loading from "@src/core/Loading";
 import { Typo } from "@src/core/Typo";
 import useLegacyComponentWarning from "@src/hooks/useLegacyComponentWarning";
 import { Select as AntdSelect } from "antd";
+import type { SelectProps as AntdSelectProps } from "antd/lib/select";
 import cs from "classnames";
 import _ from "lodash";
 import React, { useEffect, useMemo, useRef } from "react";
@@ -95,7 +96,7 @@ const LegacySelect: LegacySelectComponentType<any, HTMLElement> = ({
   );
 
   return (
-    <AntdSelect
+    <AntdSelect<string | string[]>
       {...input}
       ref={selectRef}
       size={size}
@@ -157,7 +158,7 @@ const LegacySelect: LegacySelectComponentType<any, HTMLElement> = ({
       dropdownRender={(menu) => <>{error || menu}</>}
       loading={loading}
       placeholder={placeholder}
-      {...restProps}
+      {...(restProps as AntdSelectProps<string | string[]>)}
     >
       {React.Children.map(children, (child) => {
         return isElement(child)

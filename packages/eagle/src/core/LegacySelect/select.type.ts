@@ -3,7 +3,7 @@ import { SelectProps as AntdSelectProps } from "antd/lib/select";
 import { FieldRenderProps } from "../Fields/fields.type";
 
 export type KitLegacySelectProps = {
-  defaultValue?: string;
+  defaultValue?: string | string[];
   error?: unknown | React.ReactNode;
   danger?: boolean;
   multiple?: boolean;
@@ -15,7 +15,7 @@ export type KitLegacySelectProps = {
    * @deprecated 使用 `data-testid` 代替。
    */
   "data-test"?: string;
-} & AntdSelectProps<string>;
+} & Omit<AntdSelectProps<string>, "defaultValue">;
 
 export interface LooseFieldRenderProps<V, T extends HTMLElement> {
   input: {
