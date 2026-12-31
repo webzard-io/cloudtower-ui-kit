@@ -13090,5 +13090,19 @@
     "svgFileName": "minus-circle-18-gray-40.svg",
     "hash": "24296262a1c0a10c68b6c559b3973188",
     "lastUpdated": "2026-12-29T05:44:16.221Z"
+  },
+  "20416:67": {
+    "componentSetName": "Icon / checkmark.added.circle.fill",
+    "name": "Size=24, Fill=Secondary",
+    "svgFileName": "checkmark-added-circle-fill-24-secondary.svg",
+    "hash": "23ad5093bbb7f4ff4b0133d4b3d3d02b",
+    "lastUpdated": "2026-12-31T04:50:11.003Z"
+  },
+  "20416:62": {
+    "componentSetName": "Icon / plus.add.circle",
+    "name": "Size=24, Fill=Disabled",
+    "svgFileName": "plus-add-circle-24-disabled.svg",
+    "hash": "f39606a23d651f11b0f3f1294c1a2535",
+    "lastUpdated": "2026-12-31T04:50:11.004Z"
   }
 }
