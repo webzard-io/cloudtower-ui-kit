@@ -12984,5 +12984,20 @@
     "svgFileName": "light-mode-16-ontint.svg",
     "hash": "4211dbca1d9f6b7adff6a5d1705760aa",
     "lastUpdated": "2026-12-13T11:24:30.279Z"
+  },
+  "20416:62": {
+    "componentSetName": "Icon / plus.add.circle",
+    "name": "Size=24, Fill=Disabled",
+    "svgFileName": "plus-add-circle-24-disabled.svg",
+    "existingSvgFileName": "plus-add-circle-disabled-24-gray-secondary.svg",
+    "hash": "",
+    "lastUpdated": "2026-12-30T09:54:25.025Z"
+  },
+  "20416:67": {
+    "componentSetName": "Icon / checkmark.added.circle.fill",
+    "name": "Size=24, Fill=Secondary",
+    "svgFileName": "checkmark-added-circle-fill-24-secondary.svg",
+    "hash": "",
+    "lastUpdated": "2026-12-30T09:54:25.025Z"
   }
 }
