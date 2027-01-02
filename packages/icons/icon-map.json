@@ -13104,5 +13104,19 @@
     "svgFileName": "plus-add-circle-24-disabled.svg",
     "hash": "f39606a23d651f11b0f3f1294c1a2535",
     "lastUpdated": "2026-12-31T04:50:11.004Z"
+  },
+  "20424:43047": {
+    "componentSetName": "Icon / execution.record.retention",
+    "name": "Size=24, Fill=Gradient - Blue",
+    "svgFileName": "execution-record-retention-24-gradient-blue.svg",
+    "hash": "3a99e83853562a53a3647ed257532101",
+    "lastUpdated": "2027-01-02T04:39:13.569Z"
+  },
+  "20424:43049": {
+    "componentSetName": "Icon / execution.record.retention",
+    "name": "Size=24, Fill=Ontint",
+    "svgFileName": "execution-record-retention-24-ontint.svg",
+    "hash": "9d0324342dfe6dc94b92dc7ae0745f8d",
+    "lastUpdated": "2027-01-02T04:39:13.570Z"
   }
 }
